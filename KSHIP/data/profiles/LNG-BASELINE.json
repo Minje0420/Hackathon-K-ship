@@ -1,0 +1,150 @@
+{
+  "profile_id": "LNG-BASELINE",
+  "name": "LNG Project / Yard A / approved Baseline A",
+  "profile_role": "BASELINE",
+  "display_label": "LNG Project / Yard A / approved Baseline A",
+  "applicable_context": {
+    "fuel": "LNG",
+    "project_type": "NEW_BUILD",
+    "ship_type": "COMMERCIAL",
+    "customer": "DEMO Owner",
+    "contract_or_work_item": "DEMO-COMMERCIAL-01",
+    "explicit_selection_required": true
+  },
+  "standard_set": [
+    "DEMO-LNG-SOP",
+    "DEMO-MAPPING-01"
+  ],
+  "standard_precedence": [
+    "명시적 계약 적용성 확인",
+    "DEMO-LNG-SOP",
+    "DEMO Yard 절차"
+  ],
+  "unit_convention": {
+    "temperature": "degC",
+    "pressure": "bar",
+    "length": "mm"
+  },
+  "material_rules": {
+    "grade": {
+      "value": "DEMO-CS-A",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-MATERIAL-A"
+      ]
+    }
+  },
+  "pipe_size_rules": {
+    "nominal_size": {
+      "value": "DN100",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-SIZE-A"
+      ]
+    },
+    "schedule": {
+      "value": "40",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-SIZE-A"
+      ]
+    },
+    "outer_diameter": {
+      "value": 114.3,
+      "unit": "mm",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-SIZE-A"
+      ]
+    },
+    "wall_thickness": {
+      "value": 6.02,
+      "unit": "mm",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-SIZE-A"
+      ]
+    }
+  },
+  "welding_rules": {
+    "preheat_temperature": {
+      "value": 40,
+      "unit": "degC",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-PREHEAT-A"
+      ]
+    },
+    "wps": {
+      "id": "DEMO-WPS-LNG-BASELINE",
+      "base_material": "DEMO-CS-A",
+      "thickness_min": 3,
+      "thickness_max": 12,
+      "joint_type": "BUTT",
+      "position": "2G",
+      "process": "GTAW",
+      "filler": "DEMO-FILLER-A",
+      "gas": "Ar",
+      "qualification": "DEMO Yard A 승인 조합",
+      "inspection": "VT+RT",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-WPS-A"
+      ]
+    }
+  },
+  "inspection_rules": {
+    "extent": {
+      "value": 10,
+      "unit": "percent",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-NDT-A"
+      ]
+    },
+    "hold_points": {
+      "value": [
+        "Yard 내부 fit-up 확인"
+      ],
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-HOLD-A"
+      ]
+    },
+    "qa_records": {
+      "value": "Yard 내부 작업일지 및 NDT 성적서",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-QA-A"
+      ]
+    }
+  },
+  "safety_rules": {
+    "secondary_containment": {
+      "value": "DEMO LNG 배관 경로 및 기존 밀폐 상태 확인",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-CONTAIN-A"
+      ]
+    },
+    "gas_free": {
+      "value": "LNG 가연성 가스 및 산소 확인, 퍼지 승인",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-GASFREE-A"
+      ]
+    },
+    "ppe": {
+      "value": "LNG 작업 PPE 및 저온 노출 대응 확인",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-PPE-A"
+      ]
+    },
+    "gas_detection": {
+      "value": "CH4 검지기 기능 시험 및 LNG 경보 기록",
+      "evidence_ids": [
+        "DEMO-LNG-BASELINE-DETECTION-A"
+      ]
+    }
+  },
+  "approval_policy": {
+    "production_authority": false,
+    "red_requires_engineer_qa": true,
+    "approved_demo_revision": "A",
+    "source_type": "DEMO_MOCK"
+  },
+  "versions": {
+    "DEMO-LNG-SOP": "A"
+  },
+  "effective_dates": {
+    "DEMO-LNG-SOP": "2026-09-01"
+  }
+}

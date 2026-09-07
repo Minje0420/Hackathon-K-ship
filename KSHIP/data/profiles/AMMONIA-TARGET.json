@@ -1,0 +1,150 @@
+{
+  "profile_id": "AMMONIA-TARGET",
+  "name": "Ammonia Project / DEMO fuel-system Target B",
+  "profile_role": "TARGET",
+  "display_label": "Ammonia Project / DEMO fuel-system Target B",
+  "applicable_context": {
+    "fuel": "AMMONIA",
+    "project_type": "NEW_BUILD",
+    "ship_type": "COMMERCIAL",
+    "customer": "DEMO Owner",
+    "contract_or_work_item": "DEMO-AMMONIA-01",
+    "explicit_selection_required": true
+  },
+  "standard_set": [
+    "DEMO-AMMONIA-SOP",
+    "DEMO-MAPPING-01"
+  ],
+  "standard_precedence": [
+    "명시적 계약 적용성 확인",
+    "DEMO-AMMONIA-SOP",
+    "DEMO Yard 절차"
+  ],
+  "unit_convention": {
+    "temperature": "degC",
+    "pressure": "bar",
+    "length": "mm"
+  },
+  "material_rules": {
+    "grade": {
+      "value": "DEMO-CS-A",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-MATERIAL-B"
+      ]
+    }
+  },
+  "pipe_size_rules": {
+    "nominal_size": {
+      "value": "DN100",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-SIZE-B"
+      ]
+    },
+    "schedule": {
+      "value": "40",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-SIZE-B"
+      ]
+    },
+    "outer_diameter": {
+      "value": 114.3,
+      "unit": "mm",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-SIZE-B"
+      ]
+    },
+    "wall_thickness": {
+      "value": 6.02,
+      "unit": "mm",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-SIZE-B"
+      ]
+    }
+  },
+  "welding_rules": {
+    "preheat_temperature": {
+      "value": 65,
+      "unit": "degC",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-PREHEAT-B"
+      ]
+    },
+    "wps": {
+      "id": "DEMO-WPS-AMMONIA-TARGET",
+      "base_material": "DEMO-CS-A",
+      "thickness_min": 3,
+      "thickness_max": 12,
+      "joint_type": "BUTT",
+      "position": "2G",
+      "process": "GTAW",
+      "filler": "DEMO-FILLER-A",
+      "gas": "Ar",
+      "qualification": "DEMO ammonia service 적용성 승인",
+      "inspection": "VT+RT",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-WPS-B"
+      ]
+    }
+  },
+  "inspection_rules": {
+    "extent": {
+      "value": 100,
+      "unit": "percent",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-NDT-B"
+      ]
+    },
+    "hold_points": {
+      "value": [
+        "독성가스 대응 준비 및 QA hold 해제"
+      ],
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-HOLD-B"
+      ]
+    },
+    "qa_records": {
+      "value": "누설·가스검지·차단 연동 기록 + QA 인계",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-QA-B"
+      ]
+    }
+  },
+  "safety_rules": {
+    "secondary_containment": {
+      "value": "폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-CONTAIN-B"
+      ]
+    },
+    "gas_free": {
+      "value": "암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-GASFREE-B"
+      ]
+    },
+    "ppe": {
+      "value": "암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-PPE-B"
+      ]
+    },
+    "gas_detection": {
+      "value": "NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인",
+      "evidence_ids": [
+        "DEMO-AMMONIA-TARGET-DETECTION-B"
+      ]
+    }
+  },
+  "approval_policy": {
+    "production_authority": false,
+    "red_requires_engineer_qa": true,
+    "approved_demo_revision": "B",
+    "source_type": "DEMO_MOCK"
+  },
+  "versions": {
+    "DEMO-AMMONIA-SOP": "B"
+  },
+  "effective_dates": {
+    "DEMO-AMMONIA-SOP": "2026-09-01"
+  }
+}
