@@ -8,7 +8,10 @@ font = "sans serif"
 
 [browser]
 gatherUsageStats = false
+serverAddress = "127.0.0.1"
+serverPort = 18501
 
 [server]
 headless = true
 address = "127.0.0.1"
+runOnSave = true

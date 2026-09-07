@@ -16,18 +16,43 @@ CARD_SECTION_ORDER = (
 DRAFT_WARNING = "근거 기반 사전 작업 Difference Brief 초안 · 현장 승인 문서가 아닙니다."
 SEVERITY_COLORS = {"RED": "#e45b5b", "YELLOW": "#c58d19", "BLUE": "#4f86cb", "GREEN": "#369176"}
 TOPIC_LABELS = {
-    "preheat_temperature": "예열온도", "inspection_extent": "검사 범위", "hold_points": "Hold Point와 승인 단계",
-    "qa_records": "검사·QA 증빙", "wps_applicability": "WPS 적용성", "material_grade": "재료 식별자",
+    "preheat_temperature": "예열온도", "inspection_extent": "Inspection Extent(검사 범위)", "hold_points": "Hold Point와 승인 단계",
+    "qa_records": "검사·QA 증빙", "wps_applicability": "용접 방식·WPS 적용성", "material_grade": "재료 식별자",
     "contract_applicability": "계약 적용 여부", "cmmc_contract_review": "CMMC 계약 조건 확인",
     "process_control_procedure": "공정관리 절차", "quality_management": "품질관리 체계",
     "technical_data_handling_review": "기술자료 취급 조건", "welding_qualification_review": "용접 자격 적용 조건",
-    "nominal_pipe_size": "배관 호칭 크기", "material_compatibility": "재료 적합성", "toxic_gas_detection": "독성 가스 감지",
+    "nominal_pipe_size": "배관 호칭 크기", "nominal_size": "배관 호칭 크기", "pipe_schedule": "배관 Schedule",
+    "material_compatibility": "재료 적합성", "toxic_gas_detection": "독성 가스 감지",
+    "gas_free": "Gas-free 절차", "ppe": "보호구(PPE)", "secondary_containment": "이중 격리·누출 방지",
+    "secondary_enclosure_review": "이중 외피 적용 조건", "toxic_detection_review": "독성 가스 감지 적용 조건",
+    "TEAM_HANDOVER_CHECKLIST_IDEA": "작업 인계 체크리스트",
 }
 
 
+def normalized_topic(topic: str) -> str:
+    return topic.removeprefix("external_review:").strip().lower().replace("-", "_").replace(" ", "_")
+
+
 def topic_label(topic: str) -> str:
-    label = TOPIC_LABELS.get(topic)
-    return f"{label} · {topic}" if label else topic
+    normalized = normalized_topic(topic)
+    return TOPIC_LABELS.get(normalized, topic)
+
+
+def concise_topic_label(topic: str) -> str:
+    """Human-facing label for the numbered, collapsible result outline."""
+    normalized = normalized_topic(topic)
+    return TOPIC_LABELS.get(normalized, normalized.replace("_", " ").strip().title())
+
+
+def numbered_result_title(number: int, difference: dict[str, Any], review: bool = False) -> str:
+    label = concise_topic_label(str(difference.get("field_or_topic") or "Difference"))
+    if review:
+        suffix = "검토"
+    else:
+        suffix = {"NEW": "추가", "REMOVED": "제거", "CHANGED": "변화"}.get(
+            str(difference.get("change_kind")), "변화"
+        )
+    return f"{number}. {label} {suffix}"
 
 
 def plain(value: Any) -> Any:
@@ -50,7 +75,8 @@ def display_value(value: Any) -> str:
     if isinstance(value, dict):
         if "value" in value and "unit" in value:
             unit = {"degC": "°C", "degree_Celsius": "°C", "degF": "°F", "percent": "%"}.get(value["unit"], value["unit"])
-            return f"{value['value']} {unit}"
+            separator = "" if unit == "%" else " "
+            return f"{value['value']}{separator}{unit}"
         return " · ".join(f"{k}: {display_value(v)}" for k, v in value.items())
     if isinstance(value, list):
         return " / ".join(display_value(v) for v in value)
@@ -153,6 +179,25 @@ html, body, [class*="css"], .stApp { font-family: 'Noto Sans KR', 'Malgun Gothic
 .context-tile { background:white; border:1px solid var(--line); padding:18px; border-radius:12px; margin:8px 0 16px; min-height:100px; }
 .context-tile strong { display:block; font-size:13px; color:var(--muted); margin-bottom:8px; }
 .context-tile p { margin:0; line-height:1.7; }
+.profile-card { background:white; border:1px solid var(--line); border-top:4px solid var(--teal); border-radius:14px; padding:20px 22px; min-height:165px; }
+.profile-card .profile-role { color:var(--teal); font-size:11px; letter-spacing:.08em; font-weight:700; }
+.profile-card h3 { color:var(--ink); font-size:18px; margin:9px 0 12px; padding:0; }
+.profile-card p { color:var(--ink); font-size:13px; line-height:1.7; margin:0 0 12px; }
+.profile-card small { color:var(--muted); line-height:1.7; }
+.profile-arrow { display:flex; align-items:center; justify-content:center; min-height:165px; color:var(--teal); font-size:28px; font-weight:700; }
+.result-overview { background:white; border:1px solid var(--line); border-left:5px solid var(--teal); border-radius:12px; padding:16px 20px; margin:12px 0 14px; }
+.result-overview span { display:block; color:var(--muted); font-size:12px; margin-bottom:4px; }
+.result-overview strong { color:var(--ink); font-size:22px; }
+.result-overview p { color:var(--muted); font-size:13px; margin:5px 0 0; }
+.change-brief { background:#edf7f5; border:1px solid #d4e9e5; border-radius:10px; padding:14px 16px; margin:2px 0 14px; }
+.change-brief strong { display:block; color:var(--teal); font-size:12px; margin-bottom:6px; }
+.change-brief p { margin:0; color:var(--ink); font-size:14px; line-height:1.7; }
+.change-brief .impact { color:var(--muted); margin-top:5px; }
+.review-brief { background:#fff2ef; border-color:#f2d7d1; }
+.review-brief strong { color:#a03931; }
+.evidence-brief { background:#f7fafc; border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:2px 0 14px; }
+.evidence-brief strong { display:block; color:var(--teal); font-size:12px; margin-bottom:7px; }
+.evidence-brief p { color:var(--ink); font-size:13px; line-height:1.65; margin:3px 0; }
 .difference-card { background:white; border:1px solid var(--line); border-left:5px solid var(--severity); border-radius:14px; padding:21px 24px; margin:16px 0 26px; box-shadow:0 3px 12px #152f4910; }
 .card-top { display:flex; justify-content:space-between; align-items:center; gap:12px; font-size:12px; color:var(--muted); }
 .severity { color:var(--severity); font-weight:700; letter-spacing:.1em; }

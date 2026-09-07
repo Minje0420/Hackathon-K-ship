@@ -17,15 +17,34 @@ import streamlit as st
 from dotenv import load_dotenv
 
 from kship.ui.client import DemoClient, DemoClientError
-from kship.ui.components import CSS, DRAFT_WARNING, difference_card_html, display_value, fingerprint, plain, safe, topic_label
+from kship.ui.components import (
+    CSS, DRAFT_WARNING, concise_topic_label, difference_card_html, display_value, fingerprint,
+    normalized_topic, numbered_result_title, plain, safe, topic_label,
+)
 
 
-ANALYZERS = {
-    "numeric_unit_analyzer": "수치 · 단위",
-    "engineering_mapping_analyzer": "Engineering Mapping",
-    "llamaindex_requirement_retriever": "LlamaIndex · 근거 검색",
-    "work_impact_analyzer": "작업 절차 · 영향",
-    "external_idea_analyzers": "외부 아이디어 모듈",
+QUICK_COMPARISONS = (
+    ("numeric_unit_analyzer", "수치·단위"),
+    ("engineering_mapping_analyzer", "매핑"),
+    ("work_impact_analyzer", "작업 절차·영향"),
+    ("llamaindex_requirement_retriever", "규정·요구사항"),
+)
+
+OBJECT_TYPE_LABELS = {
+    "PIPE": "파이프",
+    "VALVE": "밸브",
+    "WELD": "용접부",
+    "PLATE": "강판",
+    "EQUIPMENT": "장비",
+    "DETECTOR": "감지기",
+}
+
+INSPECTION_METHOD_LABELS = {
+    "VT": "VT(육안)",
+    "RT": "RT(방사선 투과)",
+    "UT": "UT(초음파)",
+    "MT": "MT(자분 탐상)",
+    "PT": "PT(침투 탐상)",
 }
 
 
@@ -42,17 +61,10 @@ def option_index(items: list[dict[str, Any]], field: str, preferred: str | None)
     return next((i for i, item in enumerate(items) if item.get(field) == preferred), 0)
 
 
-def show_context(package: dict[str, Any], obj: dict[str, Any], scope: dict[str, Any], baseline: dict[str, Any], target: dict[str, Any]) -> None:
-    st.markdown('<div class="step-label">02 / 비교 맥락 확인</div>', unsafe_allow_html=True)
+def show_context_details(package: dict[str, Any], obj: dict[str, Any], scope: dict[str, Any], baseline: dict[str, Any], target: dict[str, Any]) -> None:
+    """Keep full engineering context available without crowding the main flow."""
     context = package["project_context"]
-    c1, c2, c3 = st.columns([1, 1, 1.2])
-    with c1:
-        st.markdown(f'<div class="context-tile"><strong>Current Object</strong><p><b>{safe(obj["object_id"])}</b> · {safe(obj["object_type"])}<br>{safe(obj["location"])}<br>{safe(obj["material"])}</p></div>', unsafe_allow_html=True)
-    with c2:
-        st.markdown(f'<div class="context-tile"><strong>Object Work Scope</strong><p><b>{safe(scope["task_name"])}</b><br>{safe(scope["work_scope_id"])}<br>WPS · {safe(scope.get("wps_id"))}</p></div>', unsafe_allow_html=True)
-    with c3:
-        st.markdown(f'<div class="context-tile"><strong>Project Context</strong><p><b>{safe(context["customer"])} · {safe(context["project_type"])}</b><br>{safe(context["ship_type"])} · {safe(context["fuel"])}<br>{safe(context["contract_or_work_item"])}</p></div>', unsafe_allow_html=True)
-    with st.expander("Work Package · source documents · revision · provenance", expanded=False):
+    with st.expander("전체 입력 상세 · Project Context · source provenance", expanded=False):
         st.write(f"**{package['work_package_id']}** · revision **{package['revision']}** · {package['status']}")
         st.caption(f"Extraction: {package['extraction_status']} · Updated: {package['updated_at']}")
         st.dataframe(package["source_documents"], hide_index=True, width="stretch")
@@ -74,19 +86,105 @@ def show_context(package: dict[str, Any], obj: dict[str, Any], scope: dict[str, 
             st.json(target)
 
 
-def analyzer_rows(result: dict[str, Any]) -> list[dict[str, Any]]:
-    values = result.get("analyzer_states") or result.get("analyzer_results") or result.get("contributions") or result.get("analyzer_contributions") or []
+def profile_card(profile: dict[str, Any], heading: str, caption: str, context: dict[str, Any] | None = None) -> str:
+    """Render a compact saved-profile summary; detailed JSON stays collapsed."""
+    values = context or profile.get("applicable_context") or {}
+    details = [
+        values.get("company") or values.get("customer"),
+        values.get("build_country") or values.get("customer_country"),
+        values.get("ship_type"), values.get("fuel"), values.get("project_type"),
+        values.get("contract_or_work_item"),
+    ]
+    detail_line = " · ".join(safe(value) for value in details if value not in (None, ""))
+    versions = profile.get("versions") or {}
+    version_line = " · ".join(f"{safe(key)} {safe(value)}" for key, value in versions.items()) or "판본 확인 필요"
+    return (
+        '<div class="profile-card">'
+        f'<span class="profile-role">{safe(heading)}</span>'
+        f'<h3>{safe(profile.get("display_label") or profile.get("name"))}</h3>'
+        f'<p>{detail_line or "적용 조건 확인 필요"}</p>'
+        f'<small>{safe(caption)}<br>{version_line}</small>'
+        '</div>'
+    )
+
+
+def quick_comparison_summary(result: dict[str, Any], analyzer_id: str) -> dict[str, Any]:
+    """Translate an internal analyzer result into a worker-facing yes/no comparison."""
+    differences = result.get("differences") or []
+    related = [
+        difference for difference in differences
+        if analyzer_id in (difference.get("analyzer_contributions") or [])
+    ]
+    changed = [difference for difference in related if difference.get("change_kind") != "SAME"]
+    values = result.get("analyzer_states") or []
     if isinstance(values, dict):
-        states = {key: value if isinstance(value, dict) else {"status": value} for key, value in values.items()}
+        raw_state = values.get(analyzer_id, {})
+        state = raw_state if isinstance(raw_state, dict) else {"status": raw_state}
     else:
-        states = {item.get("analyzer_id") or item.get("contributor_id") or item.get("name"): item for item in values if isinstance(item, dict)}
-    rows = []
-    for name, label in ANALYZERS.items():
-        state = states.get(name, {})
-        errors = state.get("errors") or []
-        status = state.get("status") or ("ERROR" if errors else "COMPLETED" if state else "기록 없음")
-        rows.append({"분석기": label, "상태": status, "소요 시간 (ms)": round(state.get("elapsed_ms") or state.get("duration_ms") or 0, 2), "오류 / 경고": display_value(errors or state.get("warnings") or "—")})
-    return rows
+        state = next(
+            (item for item in values if isinstance(item, dict) and item.get("analyzer_id") == analyzer_id),
+            {},
+        )
+    errors = state.get("errors") or []
+    if errors or state.get("status") == "ERROR":
+        status = "확인 필요"
+    elif changed:
+        status = f"변경 {len(changed)}건"
+    elif related:
+        status = "동일"
+    else:
+        status = "비교 대상 없음"
+    return {"status": status, "related": related, "changed": changed, "errors": errors}
+
+
+def quick_comparison_line(
+    difference: dict[str, Any],
+    obj: dict[str, Any] | None = None,
+    scope: dict[str, Any] | None = None,
+) -> str:
+    """One short path such as '기관실 / 파이프 / 검사 범위: 10% → 100%'."""
+    topic = str(difference.get("field_or_topic") or "Difference")
+    label = concise_topic_label(topic)
+    context = obj or {}
+    object_type = str(context.get("object_type") or "")
+    object_name = OBJECT_TYPE_LABELS.get(object_type, object_type)
+    object_id = str(context.get("tag") or context.get("object_id") or "")
+    object_display = " ".join(filter(None, (object_name, object_id)))
+    if normalized_topic(topic) == "inspection_extent":
+        methods = (scope or {}).get("inspection_methods") or []
+        method_display = "·".join(INSPECTION_METHOD_LABELS.get(str(method), str(method)) for method in methods)
+        if method_display:
+            label = f"{method_display} {label}"
+    subject = " / ".join(filter(None, (
+        str(context.get("location") or ""),
+        object_display,
+        label,
+    )))
+    kind = difference.get("change_kind")
+    baseline_value = difference.get("baseline_value_or_requirement")
+    target_value = difference.get("target_value_or_requirement")
+
+    def compact(value: Any) -> str | None:
+        if isinstance(value, (str, int, float, bool)) or value is None:
+            rendered = display_value(value)
+            return rendered if len(rendered) <= 55 else None
+        if isinstance(value, dict) and "value" in value and "unit" in value:
+            return display_value(value)
+        return None
+
+    baseline_text, target_text = compact(baseline_value), compact(target_value)
+    if kind == "SAME":
+        return f"{subject}: 동일" + (f" · {baseline_text}" if baseline_text and baseline_text != "미확인" else "")
+    if kind == "NEW":
+        return f"{subject}: 신규 추가" + (f" · {target_text}" if target_text else "")
+    if kind == "REMOVED":
+        return f"{subject}: 기존 요구 제거" + (f" · {baseline_text}" if baseline_text else "")
+    if baseline_text and target_text:
+        return f"{subject}: {baseline_text} → {target_text}"
+    summary = display_value(difference.get("difference_summary"))
+    if len(summary) > 100:
+        summary = summary[:97].rstrip() + "…"
+    return f"{subject}: {summary}"
 
 
 def show_result(result: dict[str, Any], package: dict[str, Any], obj: dict[str, Any], scope: dict[str, Any], baseline: dict[str, Any], target: dict[str, Any], client: DemoClient) -> None:
@@ -94,52 +192,72 @@ def show_result(result: dict[str, Any], package: dict[str, Any], obj: dict[str, 
     brief = result.get("worker_brief") or result.get("brief") or {}
     if isinstance(brief, str):
         brief = {"summary": brief}
-    counts = result.get("counts") or brief.get("summary_counts") or brief.get("counts") or {}
-    if not counts:
-        counts = {kind: sum(d.get("change_kind") == kind for d in differences) for kind in ("SAME", "CHANGED", "NEW")}
-        counts["REVIEW"] = sum(bool(d.get("human_review_reason")) or d.get("decision_status") in {"CONFLICT", "UNKNOWN", "CONDITIONAL", "HUMAN_REVIEW_REQUIRED"} for d in differences)
-    st.markdown('<div class="step-label">03 / 분석 완료 · WORKER DIFFERENCE BRIEF</div>', unsafe_allow_html=True)
+    review_statuses = {"CONFLICT", "UNKNOWN", "CONDITIONAL", "HUMAN_REVIEW_REQUIRED"}
+    review_differences = [
+        difference for difference in differences
+        if difference.get("human_review_reason") or difference.get("decision_status") in review_statuses
+    ]
+    changed_differences = [
+        difference for difference in differences
+        if difference.get("change_kind") != "SAME"
+        and not (difference.get("human_review_reason") or difference.get("decision_status") in review_statuses)
+    ]
+    all_changes = [difference for difference in differences if difference.get("change_kind") != "SAME"]
+    changed_or_review = [
+        difference for difference in differences
+        if difference.get("change_kind") != "SAME"
+        or difference.get("human_review_reason")
+        or difference.get("decision_status") in review_statuses
+    ]
+    nodes = result.get("retrieved_nodes") or result.get("retrieval_nodes") or result.get("evidence_nodes") or []
+    requirements = result.get("requirements") or result.get("retrieved_requirements") or []
+
+    st.markdown('<div class="step-label">05 / 분석 결과 · WORKER DIFFERENCE BRIEF</div>', unsafe_allow_html=True)
     st.subheader("평소와 무엇이 달라지는가")
-    st.caption(f"Run {result.get('run_id', '—')} · {package['work_package_id']} / {package['revision']} · {obj['object_id']} / {scope['work_scope_id']} · {obj['location']}")
-    st.caption(f"Baseline: {baseline['display_label']} → Target: {target['display_label']}")
-    st.warning(DRAFT_WARNING)
-    metrics = st.columns(4)
-    for column, name, label in zip(metrics, ["SAME", "CHANGED", "NEW", "REVIEW"], ["SAME · 확인된 동일", "CHANGED · 변경", "NEW · 추가", "REVIEW · 검토 필요"]):
-        column.metric(label, counts.get(name, 0))
+    st.caption(f"※ {DRAFT_WARNING}")
+    comparison_status = "변경 있음" if all_changes else "같음"
+    review_status = f"검토 필요 {len(review_differences)}건" if review_differences else "추가 검토 없음"
+    st.markdown(
+        '<div class="result-overview"><span>전체 비교 결과</span>'
+        f'<strong>{safe(comparison_status)}</strong><p>확정 변경 {len(changed_differences)}건 · {safe(review_status)}</p></div>',
+        unsafe_allow_html=True,
+    )
     if brief.get("summary"):
         if brief.get("llm_provider", "offline") != "offline":
             st.caption("LLM 보조 설명 · 비교 판정과 작업 행동은 검증된 근거와 규칙으로 생성한 아래 카드가 기준입니다.")
         st.info(display_value(brief["summary"]))
     if brief.get("generation_mode") or brief.get("llm_provider") or result.get("llm_mode"):
         st.caption(f"설명 생성: {brief.get('generation_mode') or brief.get('llm_provider') or result.get('llm_mode')}")
-    with st.expander("병렬 분석 상태 · 실행 시간", expanded=True):
-        st.dataframe(analyzer_rows(result), hide_index=True, width="stretch")
-        st.caption("독립 분석기를 병렬 실행한 뒤 근거를 통합합니다. 한 모듈의 실패와 근거 없는 의견은 검토 대상으로 분리합니다.")
-        if result.get("warnings"):
-            st.warning(display_value(result["warnings"]))
-    nodes = result.get("retrieved_nodes") or result.get("retrieval_nodes") or result.get("evidence_nodes") or []
-    requirements = result.get("requirements") or result.get("retrieved_requirements") or []
-    with st.expander(f"검색 Node {len(nodes)}개 · 원문 요약과 source metadata", expanded=False):
-        for node in nodes:
-            st.write(f"**Node · {node.get('node_id', node.get('requirement_id', 'evidence'))} · score {node.get('score', '—')}**")
-            st.write(node.get("text") or node.get("content") or "")
-            st.json(node.get("metadata") or node)
-            st.divider()
-        if not nodes:
-            st.caption("검색 Node가 없습니다. 근거 부족 항목은 Engineer Review를 확인하세요.")
-    if requirements:
-        with st.expander(f"검색된 Requirement Cards {len(requirements)}개"):
-            st.json(requirements)
-    st.write("**Object별 비교 표**")
-    rows = [{"중요도": d.get("severity"), "Topic": d.get("field_or_topic"), "Baseline": display_value(d.get("baseline_value_or_requirement")), "Target": display_value(d.get("target_value_or_requirement")), "판정": d.get("decision_status"), "변경": d.get("change_kind")} for d in differences]
-    st.dataframe(rows, hide_index=True, width="stretch")
-    st.caption("RED: Engineer / QA 승인 또는 Hold Point 확인 필요 · YELLOW: 조건 주의 · BLUE: 표기 차이 · GREEN: 검증 범위에서 동일")
-    card_options = {d["difference_id"]: f"{d.get('severity')} · {topic_label(d.get('field_or_topic', 'Difference'))}" for d in differences}
-    selected_card = st.selectbox("Difference 카드 빠르게 찾기", ["전체", *card_options], format_func=lambda key: "전체 Difference Cards" if key == "전체" else card_options[key], key=f"card_filter_{result.get('run_id')}")
-    for difference in differences:
-        if selected_card != "전체" and difference["difference_id"] != selected_card:
-            continue
-        st.markdown(difference_card_html(difference), unsafe_allow_html=True)
+
+    st.subheader("초간단 비교 분석")
+    st.caption("변경 건수 또는 동일 여부만 먼저 보여줍니다. 누르면 항목과 값의 변화만 한 줄로 확인할 수 있습니다.")
+    for analyzer_id, label in QUICK_COMPARISONS:
+        comparison = quick_comparison_summary(result, analyzer_id)
+        with st.expander(f"{label} · {comparison['status']}", expanded=False):
+            if comparison["changed"]:
+                for difference in comparison["changed"]:
+                    st.write(quick_comparison_line(difference, obj, scope))
+            elif comparison["status"] == "동일":
+                for difference in comparison["related"]:
+                    st.write(quick_comparison_line(difference, obj, scope))
+            elif comparison["status"] == "비교 대상 없음":
+                st.write("현재 선택한 작업 부위에는 이 비교 항목이 없습니다.")
+            else:
+                st.write("분석 상태를 확인해야 합니다. 작업 조건을 확정하지 마세요.")
+
+    st.subheader("구간별 변경 요약")
+    st.caption("변경 항목을 누르면 간단 요약 뒤에 작업 전·중·후와 사용 근거가 포함된 상세 카드를 확인할 수 있습니다.")
+    if not changed_differences:
+        st.info("근거로 확정된 작업 변경은 없습니다. 아래 검토 필요 사항을 먼저 확인하세요.")
+    for number, difference in enumerate(changed_differences, start=1):
+        with st.expander(numbered_result_title(number, difference), expanded=False):
+            st.markdown(
+                '<div class="change-brief"><strong>한눈에 보는 변경</strong>'
+                f'<p>{safe(difference.get("difference_summary"))}</p>'
+                f'<p class="impact">작업자 영향 · {safe(difference.get("worker_impact"))}</p></div>',
+                unsafe_allow_html=True,
+            )
+            st.markdown(difference_card_html(difference), unsafe_allow_html=True)
     left, right = st.columns(2)
     with left:
         st.write("**Hold Point · 승인 확인**")
@@ -153,23 +271,65 @@ def show_result(result: dict[str, Any], package: dict[str, Any], obj: dict[str, 
         safety = brief.get("safety_ppe") or brief.get("safety_ppe_checks") or brief.get("safety_requirements") or result.get("safety_checks") or [*scope.get("safety_requirements", []), *scope.get("ppe_requirements", [])]
         for item in safety:
             st.write(f"• {display_value(item)}")
-    st.subheader("Engineer Review Queue")
-    if brief.get("uncertainties"):
-        st.warning(display_value(brief["uncertainties"]))
+    st.subheader("검토가 필요한 사항")
+    st.caption("확정된 변경과 별도로 다시 1번부터 표시합니다. Engineer/QA 확인 전에는 해당 조건으로 작업하지 않습니다.")
     reviews = result.get("reviews") or []
     if not reviews:
         try:
             reviews = [r for r in client.list_reviews() if r.get("run_id") == result.get("run_id")]
         except DemoClientError as exc:
             st.warning(str(exc))
-    if reviews:
-        for review in reviews:
+    review_number = 1
+    for difference in review_differences:
+        with st.expander(numbered_result_title(review_number, difference, review=True), expanded=False):
+            st.markdown(
+                '<div class="change-brief review-brief"><strong>검토 요약</strong>'
+                f'<p>{safe(difference.get("difference_summary"))}</p>'
+                f'<p class="impact">검토 사유 · {safe(difference.get("human_review_reason") or "적용 조건 및 근거 확인")}</p></div>',
+                unsafe_allow_html=True,
+            )
+            st.markdown(difference_card_html(difference), unsafe_allow_html=True)
+        review_number += 1
+    represented_review_ids = {
+        difference.get("difference_id") for difference in review_differences if difference.get("difference_id")
+    }
+    extra_reviews = [review for review in reviews if not review.get("difference_id") or review.get("difference_id") not in represented_review_ids]
+    for review in extra_reviews:
+        with st.expander(f"{review_number}. 추가 적용 조건 검토", expanded=False):
             reason = review.get("reason") or review.get("human_review_reason") or review.get("reasons") or "적용 조건 및 근거 확인"
-            st.error(f"{review.get('difference_id', review.get('review_id', 'Review'))} · {display_value(reason)}")
-        with st.expander("검토 큐 상세"):
-            st.json(reviews)
-    else:
+            st.markdown(
+                '<div class="change-brief review-brief"><strong>검토 요약</strong>'
+                f'<p>{safe(reason)}</p></div>',
+                unsafe_allow_html=True,
+            )
+        review_number += 1
+    if review_number == 1:
         st.info("현재 실행의 추가 검토 큐 항목이 없습니다. 이 초안은 현장 승인을 대체하지 않습니다.")
+
+    st.subheader("전체 근거 및 판정 자료")
+    st.caption("변경별 상세 근거는 위 항목 안에 표시됩니다. 아래에는 전체 판정과 검색 원문만 모았습니다.")
+    with st.expander("전체 변경·검토 판정표", expanded=False):
+        rows = [{"중요도": d.get("severity"), "Topic": topic_label(d.get("field_or_topic", "Difference")), "Baseline": display_value(d.get("baseline_value_or_requirement")), "Target": display_value(d.get("target_value_or_requirement")), "판정": d.get("decision_status"), "변경": d.get("change_kind")} for d in changed_or_review]
+        st.dataframe(rows, hide_index=True, width="stretch")
+        st.caption("SAME 항목은 제외하고 실제 변경 또는 검토 대상만 표시합니다.")
+    if requirements:
+        with st.expander(f"적용 요구사항 원문 카드 · {len(requirements)}개", expanded=False):
+            st.json(requirements)
+    with st.expander(f"검색된 원문 근거 상세 · {len(nodes)}개", expanded=False):
+        for node in nodes:
+            st.write(f"**근거 · {node.get('node_id', node.get('requirement_id', 'evidence'))} · score {node.get('score', '—')}**")
+            st.write(node.get("text") or node.get("content") or "")
+            st.json(node.get("metadata") or node)
+            st.divider()
+        if not nodes:
+            st.caption("검색된 원문 근거가 없습니다. 근거 부족 항목은 검토 필요 사항을 확인하세요.")
+    if brief.get("uncertainties") or reviews or result.get("warnings"):
+        with st.expander("전체 검토 사유와 Queue 원문", expanded=False):
+            if brief.get("uncertainties"):
+                st.write(display_value(brief["uncertainties"]))
+            if result.get("warnings"):
+                st.write(display_value(result["warnings"]))
+            st.json(reviews)
     st.download_button("분석 결과와 근거 JSON 다운로드", json.dumps(result, ensure_ascii=False, indent=2), file_name=f"kship-{result.get('run_id', 'run')}.json", mime="application/json", key="download_result")
 
 
@@ -192,7 +352,7 @@ def main() -> None:
         st.stop()
 
     with st.sidebar:
-        st.markdown("### 비교할 작업 선택")
+        st.markdown("### 분석 시작")
         st.caption(client.mode_label)
         scenario = st.radio("Demo Scenario", ["A · Korea Commercial → US Navy MRO", "B · LNG → Ammonia", "Integrated Work Package JSON 업로드"], key="scenario")
         st.caption("A는 주 시연, B는 선종·연료 변화로 확장하는 보조 시연입니다.")
@@ -220,33 +380,75 @@ def main() -> None:
             marker = "A" if scenario.startswith("A") else "B"
             candidates = [p for p in packages if (marker == "A" and (p["project_context"]["project_type"] in ["MRO", "REPAIR"] or "navy" in p["title"].lower())) or (marker == "B" and "ammonia" in p["project_context"]["fuel"].lower())]
             candidates = candidates or packages
-            package = st.selectbox("Integrated Work Package", candidates, format_func=lambda p: f"{p['work_package_id']} · {p['title']}", key=f"package_{marker}")
-        st.caption(f"Revision {package['revision']} · {len(package['ship_objects'])} Objects · {len(package['source_documents'])} Sources")
-        package_key = fingerprint(package)[:12]
-        objects = package["ship_objects"]
-        obj = st.selectbox("Current Object", objects, index=option_index(objects, "object_id", "WELD-301" if scenario.startswith("A") else "PIPE-101"), format_func=lambda item: f"{item['object_id']} · {item['object_type']} · {item['location']}", key=f"object_{package_key}")
-        scopes = [s for s in package["object_work_scopes"] if obj["object_id"] in s["object_ids"] and s["work_scope_id"] in obj["work_scope_ids"]]
-        if not scopes:
-            st.error("선택 Object에 연결된 ObjectWorkScope가 없습니다.")
-            st.stop()
-        scope = st.selectbox("Object Work Scope", scopes, format_func=lambda item: f"{item['work_scope_id']} · {item['task_name']}", key=f"scope_{package_key}_{obj['object_id']}")
+            package = candidates[0] if len(candidates) == 1 else st.selectbox("Integrated Work Package", candidates, format_func=lambda p: f"{p['work_package_id']} · {p['title']}", key=f"package_{marker}")
+        st.success(f"{package['work_package_id']} · Revision {package['revision']}")
+        st.caption(f"{len(package['ship_objects'])} Objects · {len(package['source_documents'])} Sources")
         st.divider()
-        baseline_options = [p for p in profiles if p["profile_role"] == "BASELINE"]
-        target_options = [p for p in profiles if p["profile_role"] == "TARGET"]
-        if not baseline_options or not target_options:
-            st.error("BASELINE과 TARGET 역할의 승인된 Profile이 모두 필요합니다.")
-            st.stop()
-        if package["baseline_profile_id"] not in {p["profile_id"] for p in baseline_options} or package["target_profile_id"] not in {p["profile_id"] for p in target_options}:
-            st.warning("Work Package에 지정된 Profile이 저장소에 없습니다. 아래에서 이번 비교에 사용할 승인된 Profile을 직접 확인해 선택하세요.")
-        baseline = st.selectbox("Baseline Engineering Profile (기존 적용 작업 기준)", baseline_options, index=option_index(baseline_options, "profile_id", package["baseline_profile_id"]), format_func=lambda p: p["display_label"], key=f"baseline_{package_key}")
-        target = st.selectbox("Target Engineering Profile (이번 프로젝트 적용 기준)", target_options, index=option_index(target_options, "profile_id", package["target_profile_id"]), format_func=lambda p: p["display_label"], key=f"target_{package_key}")
-        st.caption("Baseline은 기존 조직·프로젝트의 승인 기준입니다. 개인의 이력·숙련도·습관을 수집하지 않습니다.")
+        st.caption("입력 모드만 선택하세요. 비교 조건과 작업 부위는 본문에서 순서대로 확인합니다.")
 
-    st.markdown('<div class="step-label">01 / 승인된 기준 사이의 변화</div>', unsafe_allow_html=True)
-    st.subheader("US Navy MRO 작업 전, 달라지는 조건 확인" if scenario.startswith("A") else "연료·프로젝트가 바뀌어도 같은 비교 흐름" if scenario.startswith("B") else "업로드한 작업 묶음 비교")
-    st.write(f"**{baseline['display_label']}** → **{target['display_label']}**")
-    st.caption("국가명만으로 규정을 확정하지 않습니다. Project Context, 계약, 선택한 문서 revision과 적용 조건을 함께 검토합니다.")
-    show_context(package, obj, scope, baseline, target)
+    package_key = fingerprint(package)[:12]
+    baseline_options = [p for p in profiles if p["profile_role"] == "BASELINE"]
+    target_options = [p for p in profiles if p["profile_role"] == "TARGET"]
+    if not baseline_options or not target_options:
+        st.error("BASELINE과 TARGET 역할의 승인된 Profile이 모두 필요합니다.")
+        st.stop()
+    baseline_default = baseline_options[option_index(baseline_options, "profile_id", package["baseline_profile_id"])]
+    target_default = target_options[option_index(target_options, "profile_id", package["target_profile_id"])]
+
+    st.markdown('<div class="step-label">01 / 비교 조건</div>', unsafe_allow_html=True)
+    st.subheader("기존 적용 기준과 이번 프로젝트 기준")
+    profile_override = st.toggle("고급 설정 · Profile 직접 변경", value=False, key=f"profile_override_{package_key}")
+    if profile_override:
+        left_select, right_select = st.columns(2)
+        with left_select:
+            baseline = st.selectbox("Baseline Engineering Profile", baseline_options, index=option_index(baseline_options, "profile_id", package["baseline_profile_id"]), format_func=lambda p: p["display_label"], key=f"baseline_{package_key}")
+        with right_select:
+            target = st.selectbox("Target Engineering Profile", target_options, index=option_index(target_options, "profile_id", package["target_profile_id"]), format_func=lambda p: p["display_label"], key=f"target_{package_key}")
+    else:
+        baseline, target = baseline_default, target_default
+    left_profile, arrow, right_profile = st.columns([1, .12, 1])
+    with left_profile:
+        st.markdown(profile_card(baseline, "BASELINE · 기존 적용 작업 기준", "승인된 기존 Yard / Company / Project 기준"), unsafe_allow_html=True)
+    with arrow:
+        st.markdown('<div class="profile-arrow">→</div>', unsafe_allow_html=True)
+    with right_profile:
+        st.markdown(profile_card(target, "TARGET · 이번 프로젝트 적용 기준", "선종·연료·Flag·Class·Customer·계약 조건", package["project_context"]), unsafe_allow_html=True)
+    st.caption("국가나 회사명만으로 규정을 확정하지 않습니다. 저장된 Profile과 Project Context의 적용 조건·판본을 함께 확인합니다.")
+
+    st.markdown('<div class="step-label">02 / 설계 · 작업 패키지</div>', unsafe_allow_html=True)
+    st.subheader("이번 분석에 사용할 통합 설계 기준")
+    wp1, wp2, wp3 = st.columns(3)
+    wp1.metric("Work Package", package["work_package_id"])
+    wp2.metric("Revision", package["revision"])
+    wp3.metric("Source documents", len(package["source_documents"]))
+    with st.expander("P&ID · Isometric · WPS · BOM 출처 확인", expanded=False):
+        st.dataframe(package["source_documents"], hide_index=True, width="stretch")
+        st.caption("문서는 개별 선택하지 않습니다. 통합된 Work Package의 revision과 provenance를 기준으로 함께 검증합니다.")
+
+    st.markdown('<div class="step-label">03 / 작업 부위</div>', unsafe_allow_html=True)
+    st.subheader("어디에서 어떤 작업을 비교할지 선택")
+    objects = package["ship_objects"]
+    object_col, scope_col = st.columns(2)
+    with object_col:
+        obj = st.selectbox("작업 부위 · Current Object", objects, index=option_index(objects, "object_id", "WELD-301" if scenario.startswith("A") else "PIPE-101"), format_func=lambda item: f"{item['object_id']} · {item['object_type']} · {item['location']}", key=f"object_{package_key}")
+    scopes = [s for s in package["object_work_scopes"] if obj["object_id"] in s["object_ids"] and s["work_scope_id"] in obj["work_scope_ids"]]
+    if not scopes:
+        st.error("선택 Object에 연결된 ObjectWorkScope가 없습니다.")
+        st.stop()
+    with scope_col:
+        if len(scopes) == 1:
+            scope = scopes[0]
+            st.text_input("작업 종류 · Object Work Scope", value=f"{scope['work_scope_id']} · {scope['task_name']}", disabled=True, key=f"scope_display_{package_key}_{obj['object_id']}")
+        else:
+            scope = st.selectbox("작업 종류 · Object Work Scope", scopes, format_func=lambda item: f"{item['work_scope_id']} · {item['task_name']}", key=f"scope_{package_key}_{obj['object_id']}")
+    object_summary, scope_summary = st.columns(2)
+    with object_summary:
+        st.markdown(f'<div class="context-tile"><strong>Current Object</strong><p><b>{safe(obj["object_id"])}</b> · {safe(obj["object_type"])}<br>{safe(obj["location"])} · {safe(obj["material"])}</p></div>', unsafe_allow_html=True)
+    with scope_summary:
+        st.markdown(f'<div class="context-tile"><strong>Object Work Scope</strong><p><b>{safe(scope["task_name"])}</b><br>{safe(scope["task_type"])} · WPS {safe(scope.get("wps_id"))}</p></div>', unsafe_allow_html=True)
+    show_context_details(package, obj, scope, baseline, target)
+
+    st.markdown('<div class="step-label">04 / 차이 분석</div>', unsafe_allow_html=True)
     request = {"work_package_id": package["work_package_id"], "object_id": obj["object_id"], "work_scope_id": scope["work_scope_id"], "baseline_profile_id": baseline["profile_id"], "target_profile_id": target["profile_id"]}
     if scenario.startswith("Integrated"):
         request.pop("work_package_id")
