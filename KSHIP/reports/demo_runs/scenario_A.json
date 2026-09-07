@@ -1,0 +1,3715 @@
+{
+  "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+  "work_package_id": "WP-A",
+  "work_package_revision": "R1",
+  "object_id": "WELD-301",
+  "work_scope_id": "SCOPE-A-WELD",
+  "baseline_profile_id": "KR-COMMERCIAL",
+  "target_profile_id": "US-NAVY-MRO",
+  "work_package": {
+    "work_package_id": "WP-A",
+    "title": "Scenario A — Korea Commercial → US Navy MRO",
+    "revision": "R1",
+    "status": "DEMO_DRAFT",
+    "project_context": {
+      "project_id": "DEMO-PROJECT-A",
+      "build_country": "KR",
+      "customer_country": "US",
+      "company": "DEMO Yard A",
+      "customer": "US Navy (DEMO)",
+      "ship_type": "SUPPORT_VESSEL",
+      "fuel": "DIESEL",
+      "cargo": "N/A",
+      "flag": "US",
+      "class_society": "Contract-specific / DEMO",
+      "project_type": "MRO",
+      "contract_or_work_item": "DEMO-WI-17",
+      "owner_spec": "DEMO-NAVY-WI-17",
+      "yard_standard": "DEMO-YARD-A",
+      "reference_date": "2026-09-07"
+    },
+    "baseline_profile_id": "KR-COMMERCIAL",
+    "target_profile_id": "US-NAVY-MRO",
+    "source_documents": [
+      {
+        "document_id": "DEMO-A-PID",
+        "document_type": "PID",
+        "title": "Scenario A P&ID extracted sample",
+        "revision": "A",
+        "source_uri": "data/documents/demo_mock/DEMO-A-PID.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:dd0e2cc2262cb478cb77daa8c139915b9a15f446638ea866b53432143285f3d9",
+        "verification_status": "VERIFIED"
+      },
+      {
+        "document_id": "DEMO-A-ISO",
+        "document_type": "PIPING_ISOMETRIC",
+        "title": "Scenario A Isometric extracted sample",
+        "revision": "A",
+        "source_uri": "data/documents/demo_mock/DEMO-A-ISO.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:66133e52bbd945e6635512a7421c18f80a289f48a19122cb640da9beb4ad6b1e",
+        "verification_status": "VERIFIED"
+      },
+      {
+        "document_id": "DEMO-A-WPS",
+        "document_type": "WPS",
+        "title": "Scenario A Baseline WPS extracted sample",
+        "revision": "A",
+        "source_uri": "data/documents/demo_mock/DEMO-A-WPS.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:0a3b7f9b439aeb2bdab8d626d26dfd00820b053e87de3c76969f09d812aed205",
+        "verification_status": "VERIFIED"
+      },
+      {
+        "document_id": "DEMO-A-BOM",
+        "document_type": "BOM",
+        "title": "Scenario A BOM extracted sample",
+        "revision": "A",
+        "source_uri": "data/documents/demo_mock/DEMO-A-BOM.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:c5b90272bc4b5206ab2bb47af2520e28f24cf39d58eb437713e7348403dc3c5f",
+        "verification_status": "VERIFIED"
+      },
+      {
+        "document_id": "DEMO-YARD-A",
+        "document_type": "SOP",
+        "title": "Baseline DEMO profile procedure",
+        "revision": "A",
+        "source_uri": "data/documents/demo_mock/DEMO-YARD-A.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:2f87dffb2358c0fef7488a289279b9ddd91cd01dd00abe47baaecf01bd6c805c",
+        "verification_status": "VERIFIED"
+      },
+      {
+        "document_id": "DEMO-NAVY-WI-17",
+        "document_type": "SOP",
+        "title": "Target DEMO profile procedure",
+        "revision": "B",
+        "source_uri": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:149cbececc6dabd7c03c753512dea5977efd19e2bed870265f7ec99a9cb61310",
+        "verification_status": "VERIFIED"
+      }
+    ],
+    "ship_objects": [
+      {
+        "object_id": "WELD-301",
+        "object_type": "WELD",
+        "system": "AUXILIARY_SEAWATER",
+        "tag": "WELD-301",
+        "line_id": "LINE-100",
+        "weld_id": "WELD-301",
+        "location": "기관실 / SW-01",
+        "connected_object_ids": [
+          "PIPE-101"
+        ],
+        "material": "DEMO-CS-A",
+        "dimensions": {
+          "nominal_size": "DN100",
+          "schedule": "40",
+          "outer_diameter": {
+            "value": 114.3,
+            "unit": "mm"
+          },
+          "wall_thickness": {
+            "value": 6.02,
+            "unit": "mm"
+          },
+          "thickness": {
+            "value": 6.02,
+            "unit": "mm"
+          }
+        },
+        "design_pressure": {
+          "value": 10.0,
+          "unit": "bar"
+        },
+        "design_temperature": {
+          "value": 40.0,
+          "unit": "degC"
+        },
+        "joint_type": "BUTT",
+        "work_scope_ids": [
+          "SCOPE-A-WELD"
+        ],
+        "source_links": [
+          "DEMO-A-PID",
+          "DEMO-A-ISO",
+          "DEMO-A-BOM"
+        ],
+        "field_provenance": {
+          "object_id": [
+            {
+              "document_id": "DEMO-A-PID",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Object ID",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "material": [
+            {
+              "document_id": "DEMO-A-BOM",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Material",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "dimensions": [
+            {
+              "document_id": "DEMO-A-ISO",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Dimensions",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "location": [
+            {
+              "document_id": "DEMO-A-ISO",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Location",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "design_pressure": [
+            {
+              "document_id": "DEMO-A-PID",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Design pressure",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ]
+        },
+        "entity_link_confidence": 0.99
+      },
+      {
+        "object_id": "PIPE-101",
+        "object_type": "PIPE",
+        "system": "AUXILIARY_SEAWATER",
+        "tag": "PIPE-101",
+        "line_id": "LINE-100",
+        "weld_id": null,
+        "location": "기관실 / SW-01",
+        "connected_object_ids": [
+          "WELD-301"
+        ],
+        "material": "DEMO-CS-A",
+        "dimensions": {
+          "nominal_size": "DN100",
+          "schedule": "40",
+          "outer_diameter": {
+            "value": 114.3,
+            "unit": "mm"
+          },
+          "wall_thickness": {
+            "value": 6.02,
+            "unit": "mm"
+          },
+          "thickness": {
+            "value": 6.02,
+            "unit": "mm"
+          }
+        },
+        "design_pressure": {
+          "value": 10.0,
+          "unit": "bar"
+        },
+        "design_temperature": {
+          "value": 40.0,
+          "unit": "degC"
+        },
+        "joint_type": null,
+        "work_scope_ids": [
+          "SCOPE-A-PIPE"
+        ],
+        "source_links": [
+          "DEMO-A-PID",
+          "DEMO-A-ISO",
+          "DEMO-A-BOM"
+        ],
+        "field_provenance": {
+          "object_id": [
+            {
+              "document_id": "DEMO-A-PID",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Object ID",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "material": [
+            {
+              "document_id": "DEMO-A-BOM",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Material",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "dimensions": [
+            {
+              "document_id": "DEMO-A-ISO",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Dimensions",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "location": [
+            {
+              "document_id": "DEMO-A-ISO",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Location",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "design_pressure": [
+            {
+              "document_id": "DEMO-A-PID",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Design pressure",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ]
+        },
+        "entity_link_confidence": 0.99
+      }
+    ],
+    "object_work_scopes": [
+      {
+        "work_scope_id": "SCOPE-A-WELD",
+        "object_ids": [
+          "WELD-301"
+        ],
+        "task_type": "WELDING",
+        "task_name": "가상 맞대기 용접",
+        "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+        "work_sequence": [
+          "문서 및 격리 상태 확인",
+          "fit-up 및 내부 확인",
+          "작업 수행",
+          "검사 및 기록 인계"
+        ],
+        "welding_process": "GTAW",
+        "wps_id": "DEMO-WPS-KR-COMMERCIAL",
+        "filler_metal": "DEMO-FILLER-A",
+        "shielding_gas": "Ar",
+        "current_range": {
+          "min": 90,
+          "max": 110,
+          "unit": "A"
+        },
+        "voltage_range": {
+          "min": 10,
+          "max": 12,
+          "unit": "V"
+        },
+        "travel_speed_range": {
+          "min": 80,
+          "max": 100,
+          "unit": "mm/min"
+        },
+        "preheat_temperature": {
+          "value": 40.0,
+          "unit": "degC"
+        },
+        "interpass_temperature": {
+          "value": 150.0,
+          "unit": "degC"
+        },
+        "welding_position": "2G",
+        "qualification_requirements": [
+          "DEMO Yard A 승인 조합"
+        ],
+        "inspection_methods": [
+          "VT",
+          "RT"
+        ],
+        "inspection_extent": {
+          "value": 10.0,
+          "unit": "percent"
+        },
+        "acceptance_criteria": [
+          "DEMO Baseline 절차의 승인 확인"
+        ],
+        "safety_requirements": [
+          "격리·작업허가 및 현장 위험성 평가 확인"
+        ],
+        "ppe_requirements": [
+          "선택된 Baseline DEMO SOP PPE 확인"
+        ],
+        "hold_points": [
+          "Yard 내부 fit-up 확인"
+        ],
+        "evidence_requirements": [
+          "작업일지",
+          "검사 성적서"
+        ],
+        "procedure_refs": [
+          "DEMO-A-WPS",
+          "DEMO-YARD-A"
+        ],
+        "field_provenance": {
+          "current_method": [
+            {
+              "document_id": "DEMO-YARD-A",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Procedure",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "inspection_extent": [
+            {
+              "document_id": "DEMO-YARD-A",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Inspection extent",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "welding_process": [
+            {
+              "document_id": "DEMO-A-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "welding_process",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "wps_id": [
+            {
+              "document_id": "DEMO-A-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "wps_id",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "filler_metal": [
+            {
+              "document_id": "DEMO-A-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "filler_metal",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "shielding_gas": [
+            {
+              "document_id": "DEMO-A-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "shielding_gas",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "preheat_temperature": [
+            {
+              "document_id": "DEMO-A-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "preheat_temperature",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "interpass_temperature": [
+            {
+              "document_id": "DEMO-A-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "interpass_temperature",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "welding_position": [
+            {
+              "document_id": "DEMO-A-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "welding_position",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "current_range": [
+            {
+              "document_id": "DEMO-A-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "current_range",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "voltage_range": [
+            {
+              "document_id": "DEMO-A-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "voltage_range",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "travel_speed_range": [
+            {
+              "document_id": "DEMO-A-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "travel_speed_range",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "work_scope_id": "SCOPE-A-PIPE",
+        "object_ids": [
+          "PIPE-101"
+        ],
+        "task_type": "INSTALLATION",
+        "task_name": "가상 배관 설치 및 검사",
+        "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+        "work_sequence": [
+          "문서 및 격리 상태 확인",
+          "fit-up 및 내부 확인",
+          "작업 수행",
+          "검사 및 기록 인계"
+        ],
+        "welding_process": null,
+        "wps_id": null,
+        "filler_metal": null,
+        "shielding_gas": null,
+        "current_range": null,
+        "voltage_range": null,
+        "travel_speed_range": null,
+        "preheat_temperature": null,
+        "interpass_temperature": null,
+        "welding_position": null,
+        "qualification_requirements": [
+          "DEMO Yard A 승인 조합"
+        ],
+        "inspection_methods": [
+          "VT",
+          "RT"
+        ],
+        "inspection_extent": {
+          "value": 10.0,
+          "unit": "percent"
+        },
+        "acceptance_criteria": [
+          "DEMO Baseline 절차의 승인 확인"
+        ],
+        "safety_requirements": [
+          "격리·작업허가 및 현장 위험성 평가 확인"
+        ],
+        "ppe_requirements": [
+          "선택된 Baseline DEMO SOP PPE 확인"
+        ],
+        "hold_points": [
+          "Yard 내부 fit-up 확인"
+        ],
+        "evidence_requirements": [
+          "작업일지",
+          "검사 성적서"
+        ],
+        "procedure_refs": [
+          "DEMO-YARD-A"
+        ],
+        "field_provenance": {
+          "current_method": [
+            {
+              "document_id": "DEMO-YARD-A",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Procedure",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "inspection_extent": [
+            {
+              "document_id": "DEMO-YARD-A",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Inspection extent",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ]
+        }
+      }
+    ],
+    "planned_tasks": [
+      "Object별 Baseline/Target 변경사항 사전 검토",
+      "현장 Engineer/QA 승인 확인"
+    ],
+    "existing_work_sequence": [
+      "문서 확인",
+      "fit-up",
+      "작업 수행",
+      "검사",
+      "내부 QA 기록"
+    ],
+    "inspection_plan": [
+      "Baseline RT 10% (DEMO)",
+      "Target 절차 비교 후 Engineer 승인"
+    ],
+    "safety_requirements": [
+      "DEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.",
+      "승인된 생산 작업지시서가 아님"
+    ],
+    "created_at": "2026-09-07T00:00:00Z",
+    "updated_at": "2026-09-07T00:00:00Z",
+    "extraction_status": "DEMO_PREINTEGRATED",
+    "unresolved_source_conflicts": []
+  },
+  "current_object": {
+    "object_id": "WELD-301",
+    "object_type": "WELD",
+    "system": "AUXILIARY_SEAWATER",
+    "tag": "WELD-301",
+    "line_id": "LINE-100",
+    "weld_id": "WELD-301",
+    "location": "기관실 / SW-01",
+    "connected_object_ids": [
+      "PIPE-101"
+    ],
+    "material": "DEMO-CS-A",
+    "dimensions": {
+      "nominal_size": "DN100",
+      "schedule": "40",
+      "outer_diameter": {
+        "value": 114.3,
+        "unit": "mm"
+      },
+      "wall_thickness": {
+        "value": 6.02,
+        "unit": "mm"
+      },
+      "thickness": {
+        "value": 6.02,
+        "unit": "mm"
+      }
+    },
+    "design_pressure": {
+      "value": 10.0,
+      "unit": "bar"
+    },
+    "design_temperature": {
+      "value": 40.0,
+      "unit": "degC"
+    },
+    "joint_type": "BUTT",
+    "work_scope_ids": [
+      "SCOPE-A-WELD"
+    ],
+    "source_links": [
+      "DEMO-A-PID",
+      "DEMO-A-ISO",
+      "DEMO-A-BOM"
+    ],
+    "field_provenance": {
+      "object_id": [
+        {
+          "document_id": "DEMO-A-PID",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Object ID",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "material": [
+        {
+          "document_id": "DEMO-A-BOM",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Material",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "dimensions": [
+        {
+          "document_id": "DEMO-A-ISO",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Dimensions",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "location": [
+        {
+          "document_id": "DEMO-A-ISO",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Location",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "design_pressure": [
+        {
+          "document_id": "DEMO-A-PID",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Design pressure",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "entity_link_confidence": 0.99
+  },
+  "work_scope": {
+    "work_scope_id": "SCOPE-A-WELD",
+    "object_ids": [
+      "WELD-301"
+    ],
+    "task_type": "WELDING",
+    "task_name": "가상 맞대기 용접",
+    "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+    "work_sequence": [
+      "문서 및 격리 상태 확인",
+      "fit-up 및 내부 확인",
+      "작업 수행",
+      "검사 및 기록 인계"
+    ],
+    "welding_process": "GTAW",
+    "wps_id": "DEMO-WPS-KR-COMMERCIAL",
+    "filler_metal": "DEMO-FILLER-A",
+    "shielding_gas": "Ar",
+    "current_range": {
+      "min": 90,
+      "max": 110,
+      "unit": "A"
+    },
+    "voltage_range": {
+      "min": 10,
+      "max": 12,
+      "unit": "V"
+    },
+    "travel_speed_range": {
+      "min": 80,
+      "max": 100,
+      "unit": "mm/min"
+    },
+    "preheat_temperature": {
+      "value": 40.0,
+      "unit": "degC"
+    },
+    "interpass_temperature": {
+      "value": 150.0,
+      "unit": "degC"
+    },
+    "welding_position": "2G",
+    "qualification_requirements": [
+      "DEMO Yard A 승인 조합"
+    ],
+    "inspection_methods": [
+      "VT",
+      "RT"
+    ],
+    "inspection_extent": {
+      "value": 10.0,
+      "unit": "percent"
+    },
+    "acceptance_criteria": [
+      "DEMO Baseline 절차의 승인 확인"
+    ],
+    "safety_requirements": [
+      "격리·작업허가 및 현장 위험성 평가 확인"
+    ],
+    "ppe_requirements": [
+      "선택된 Baseline DEMO SOP PPE 확인"
+    ],
+    "hold_points": [
+      "Yard 내부 fit-up 확인"
+    ],
+    "evidence_requirements": [
+      "작업일지",
+      "검사 성적서"
+    ],
+    "procedure_refs": [
+      "DEMO-A-WPS",
+      "DEMO-YARD-A"
+    ],
+    "field_provenance": {
+      "current_method": [
+        {
+          "document_id": "DEMO-YARD-A",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Procedure",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "inspection_extent": [
+        {
+          "document_id": "DEMO-YARD-A",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Inspection extent",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "welding_process": [
+        {
+          "document_id": "DEMO-A-WPS",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "welding_process",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "wps_id": [
+        {
+          "document_id": "DEMO-A-WPS",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "wps_id",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "filler_metal": [
+        {
+          "document_id": "DEMO-A-WPS",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "filler_metal",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "shielding_gas": [
+        {
+          "document_id": "DEMO-A-WPS",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "shielding_gas",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "preheat_temperature": [
+        {
+          "document_id": "DEMO-A-WPS",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "preheat_temperature",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "interpass_temperature": [
+        {
+          "document_id": "DEMO-A-WPS",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "interpass_temperature",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "welding_position": [
+        {
+          "document_id": "DEMO-A-WPS",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "welding_position",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "current_range": [
+        {
+          "document_id": "DEMO-A-WPS",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "current_range",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "voltage_range": [
+        {
+          "document_id": "DEMO-A-WPS",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "voltage_range",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "travel_speed_range": [
+        {
+          "document_id": "DEMO-A-WPS",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "travel_speed_range",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "baseline_profile": {
+    "profile_id": "KR-COMMERCIAL",
+    "name": "Korea Commercial / Yard A / approved Baseline A",
+    "profile_role": "BASELINE",
+    "display_label": "Korea Commercial / Yard A / approved Baseline A",
+    "applicable_context": {
+      "fuel": "DIESEL",
+      "project_type": "NEW_BUILD",
+      "ship_type": "COMMERCIAL",
+      "customer": "DEMO Owner",
+      "contract_or_work_item": "DEMO-COMMERCIAL-01",
+      "explicit_selection_required": true
+    },
+    "standard_set": [
+      "DEMO-YARD-A",
+      "DEMO-MAPPING-01"
+    ],
+    "standard_precedence": [
+      "명시적 계약 적용성 확인",
+      "DEMO-YARD-A",
+      "DEMO Yard 절차"
+    ],
+    "unit_convention": {
+      "temperature": "degC",
+      "pressure": "bar",
+      "length": "mm"
+    },
+    "material_rules": {
+      "grade": {
+        "value": "DEMO-CS-A",
+        "evidence_ids": [
+          "DEMO-KR-COMMERCIAL-MATERIAL-A"
+        ]
+      }
+    },
+    "pipe_size_rules": {
+      "nominal_size": {
+        "value": "DN100",
+        "evidence_ids": [
+          "DEMO-KR-COMMERCIAL-SIZE-A"
+        ]
+      },
+      "schedule": {
+        "value": "40",
+        "evidence_ids": [
+          "DEMO-KR-COMMERCIAL-SIZE-A"
+        ]
+      },
+      "outer_diameter": {
+        "value": 114.3,
+        "unit": "mm",
+        "evidence_ids": [
+          "DEMO-KR-COMMERCIAL-SIZE-A"
+        ]
+      },
+      "wall_thickness": {
+        "value": 6.02,
+        "unit": "mm",
+        "evidence_ids": [
+          "DEMO-KR-COMMERCIAL-SIZE-A"
+        ]
+      }
+    },
+    "welding_rules": {
+      "preheat_temperature": {
+        "value": 40,
+        "unit": "degC",
+        "evidence_ids": [
+          "DEMO-KR-COMMERCIAL-PREHEAT-A"
+        ]
+      },
+      "wps": {
+        "id": "DEMO-WPS-KR-COMMERCIAL",
+        "base_material": "DEMO-CS-A",
+        "thickness_min": 3,
+        "thickness_max": 12,
+        "joint_type": "BUTT",
+        "position": "2G",
+        "process": "GTAW",
+        "filler": "DEMO-FILLER-A",
+        "gas": "Ar",
+        "qualification": "DEMO Yard A 승인 조합",
+        "inspection": "VT+RT",
+        "evidence_ids": [
+          "DEMO-KR-COMMERCIAL-WPS-A"
+        ]
+      }
+    },
+    "inspection_rules": {
+      "extent": {
+        "value": 10,
+        "unit": "percent",
+        "evidence_ids": [
+          "DEMO-KR-COMMERCIAL-NDT-A"
+        ]
+      },
+      "hold_points": {
+        "value": [
+          "Yard 내부 fit-up 확인"
+        ],
+        "evidence_ids": [
+          "DEMO-KR-COMMERCIAL-HOLD-A"
+        ]
+      },
+      "qa_records": {
+        "value": "Yard 내부 작업일지 및 NDT 성적서",
+        "evidence_ids": [
+          "DEMO-KR-COMMERCIAL-QA-A"
+        ]
+      }
+    },
+    "safety_rules": {},
+    "approval_policy": {
+      "production_authority": false,
+      "red_requires_engineer_qa": true,
+      "approved_demo_revision": "A",
+      "source_type": "DEMO_MOCK"
+    },
+    "versions": {
+      "DEMO-YARD-A": "A"
+    },
+    "effective_dates": {
+      "DEMO-YARD-A": "2026-09-01"
+    }
+  },
+  "target_profile": {
+    "profile_id": "US-NAVY-MRO",
+    "name": "US Navy MRO / DEMO Contract WI-17 / Target B",
+    "profile_role": "TARGET",
+    "display_label": "US Navy MRO / DEMO Contract WI-17 / Target B",
+    "applicable_context": {
+      "fuel": "DIESEL",
+      "project_type": "MRO",
+      "ship_type": "SUPPORT_VESSEL",
+      "customer": "US Navy (DEMO)",
+      "contract_or_work_item": "DEMO-WI-17",
+      "explicit_selection_required": true
+    },
+    "standard_set": [
+      "DEMO-NAVY-WI-17",
+      "DEMO-MAPPING-01"
+    ],
+    "standard_precedence": [
+      "명시적 계약 적용성 확인",
+      "DEMO-NAVY-WI-17",
+      "DEMO Yard 절차"
+    ],
+    "unit_convention": {
+      "temperature": "degC",
+      "pressure": "psi",
+      "length": "inch"
+    },
+    "material_rules": {
+      "grade": {
+        "value": "DEMO-CS-A",
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-MATERIAL-B"
+        ]
+      }
+    },
+    "pipe_size_rules": {
+      "nominal_size": {
+        "value": "NPS 4",
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-SIZE-B"
+        ]
+      },
+      "schedule": {
+        "value": "40",
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-SIZE-B"
+        ]
+      },
+      "outer_diameter": {
+        "value": 114.3,
+        "unit": "mm",
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-SIZE-B"
+        ]
+      },
+      "wall_thickness": {
+        "value": 6.02,
+        "unit": "mm",
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-SIZE-B"
+        ]
+      }
+    },
+    "welding_rules": {
+      "preheat_temperature": {
+        "value": 65,
+        "unit": "degC",
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-PREHEAT-B"
+        ]
+      },
+      "wps": {
+        "id": "DEMO-WPS-US-NAVY-MRO",
+        "base_material": "DEMO-CS-A",
+        "thickness_min": 3,
+        "thickness_max": 12,
+        "joint_type": "BUTT",
+        "position": "2G",
+        "process": "GTAW",
+        "filler": "DEMO-FILLER-A",
+        "gas": "Ar",
+        "qualification": "DEMO Contract WI-17 수리작업 범위 승인",
+        "inspection": "VT+RT",
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-WPS-B"
+        ]
+      }
+    },
+    "inspection_rules": {
+      "extent": {
+        "value": 100,
+        "unit": "percent",
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-NDT-B"
+        ]
+      },
+      "hold_points": {
+        "value": [
+          "QA fit-up 확인",
+          "고객 입회 hold point 해제 후 작업"
+        ],
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-HOLD-B"
+        ]
+      },
+      "qa_records": {
+        "value": "작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지",
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-QA-B"
+        ]
+      }
+    },
+    "safety_rules": {
+      "contract_applicability": {
+        "value": "실제 계약 Work Item 및 기술자료 취급 조건은 담당 Engineer/계약팀 확인 필요",
+        "evidence_ids": [
+          "DEMO-US-NAVY-MRO-CONTRACT-B"
+        ]
+      }
+    },
+    "approval_policy": {
+      "production_authority": false,
+      "red_requires_engineer_qa": true,
+      "approved_demo_revision": "B",
+      "source_type": "DEMO_MOCK"
+    },
+    "versions": {
+      "DEMO-NAVY-WI-17": "B"
+    },
+    "effective_dates": {
+      "DEMO-NAVY-WI-17": "2026-09-01"
+    }
+  },
+  "differences": [
+    {
+      "difference_id": "DIFF-fe65106849ad69e3",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "contract_applicability",
+      "baseline_value_or_requirement": "검증된 Baseline 확인 필요",
+      "target_value_or_requirement": "검증된 Target 확인 필요",
+      "difference_summary": "확정되지 않은 차이 후보 — Engineer Review",
+      "why_it_matters": "근거 또는 적용조건이 충분하지 않아 작업 변경을 확정할 수 없습니다.",
+      "decision_status": "CONDITIONAL",
+      "change_kind": "NEW",
+      "severity": "RED",
+      "worker_impact": "운영 조건 확정 전 Engineer/QA 검토가 필요합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "검증된 원문 조항·판본 및 적용성 승인"
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-US-NAVY-MRO-CONTRACT-B",
+          "source_document": "DEMO-NAVY-WI-17",
+          "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+          "source_clause": "8",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.49,
+      "analyzer_contributions": [
+        "work_impact_analyzer"
+      ],
+      "human_review_reason": "BASELINE_CLAIM_NOT_BOUND_TO_PROFILE_EVIDENCE; DEMO 계약은 실제 계약 요건의 근거가 아닙니다. Work Item·자료 분류·적용 조항은 담당자 확인 필요."
+    },
+    {
+      "difference_id": "DIFF-7bdb827e11e8b58a",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "hold_points",
+      "baseline_value_or_requirement": [
+        "Yard 내부 fit-up 확인"
+      ],
+      "target_value_or_requirement": [
+        "QA fit-up 확인",
+        "고객 입회 hold point 해제 후 작업"
+      ],
+      "difference_summary": "hold_points: Yard 내부 fit-up 확인 → QA fit-up 확인; 고객 입회 hold point 해제 후 작업",
+      "why_it_matters": "가상 승인 단계: QA fit-up 확인; 고객 입회 hold point 해제 후 작업.",
+      "decision_status": "CHANGED_REQUIREMENT",
+      "change_kind": "CHANGED",
+      "severity": "RED",
+      "worker_impact": "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.",
+      "before_during_after_actions": {
+        "before": [
+          "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다."
+        ],
+        "during": [
+          "미해제 hold point에 도달하면 다음 단계로 진행하지 않는다."
+        ],
+        "after": [
+          "hold point 해제 기록을 작업 결과와 함께 인계한다."
+        ]
+      },
+      "required_evidence": [
+        "hold point 해제 기록을 작업 결과와 함께 인계한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-KR-COMMERCIAL-HOLD-A",
+          "source_document": "DEMO-YARD-A",
+          "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+          "source_clause": "3",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-US-NAVY-MRO-HOLD-B",
+          "source_document": "DEMO-NAVY-WI-17",
+          "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+          "source_clause": "3",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.55,
+      "analyzer_contributions": [
+        "work_impact_analyzer"
+      ],
+      "human_review_reason": "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다."
+    },
+    {
+      "difference_id": "DIFF-c7c3d17aafb9381e",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "preheat_temperature",
+      "baseline_value_or_requirement": {
+        "value": 40,
+        "unit": "degC"
+      },
+      "target_value_or_requirement": {
+        "value": 65,
+        "unit": "degC"
+      },
+      "difference_summary": "preheat_temperature: 40 degC → 65 degC (차이 +25 degC, 허용오차 6.5e-05)",
+      "why_it_matters": "가상 DEMO-NAVY-WI-17의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.",
+      "decision_status": "CHANGED_REQUIREMENT",
+      "change_kind": "CHANGED",
+      "severity": "RED",
+      "worker_impact": "작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.",
+      "before_during_after_actions": {
+        "before": [
+          "작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다."
+        ],
+        "during": [
+          "DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다."
+        ],
+        "after": [
+          "예열 측정 기록과 검사자 확인을 작업 기록에 연결한다."
+        ]
+      },
+      "required_evidence": [
+        "예열 측정 기록과 검사자 확인을 작업 기록에 연결한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-KR-COMMERCIAL-PREHEAT-A",
+          "source_document": "DEMO-YARD-A",
+          "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+          "source_clause": "1",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-US-NAVY-MRO-PREHEAT-B",
+          "source_document": "DEMO-NAVY-WI-17",
+          "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+          "source_clause": "1",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.55,
+      "analyzer_contributions": [
+        "numeric_unit_analyzer"
+      ],
+      "human_review_reason": "Target 수치 변경은 Engineer/QA 승인 및 WPS hold point 확인 필요"
+    },
+    {
+      "difference_id": "DIFF-c782325ebf5a5b7e",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "wps_applicability",
+      "baseline_value_or_requirement": "검증된 Baseline 확인 필요",
+      "target_value_or_requirement": "검증된 Target 확인 필요",
+      "difference_summary": "확정되지 않은 차이 후보 — Engineer Review",
+      "why_it_matters": "근거 또는 적용조건이 충분하지 않아 작업 변경을 확정할 수 없습니다.",
+      "decision_status": "HUMAN_REVIEW_REQUIRED",
+      "change_kind": "CHANGED",
+      "severity": "RED",
+      "worker_impact": "운영 조건 확정 전 Engineer/QA 검토가 필요합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "검증된 원문 조항·판본 및 적용성 승인"
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-KR-COMMERCIAL-WPS-A",
+          "source_document": "DEMO-YARD-A",
+          "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+          "source_clause": "5",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-US-NAVY-MRO-WPS-B",
+          "source_document": "DEMO-NAVY-WI-17",
+          "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+          "source_clause": "5",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.49,
+      "analyzer_contributions": [
+        "engineering_mapping_analyzer"
+      ],
+      "human_review_reason": "WPS 복합 적용성 확인 필요: qualification"
+    },
+    {
+      "difference_id": "PUBLIC-7066b1f971e0",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "cmmc_contract_review",
+      "baseline_value_or_requirement": "기존 승인 Profile의 적용 문서",
+      "target_value_or_requirement": "해당 공개문서의 계약/설계 적용성 확인 필요",
+      "difference_summary": "공개 근거의 적용 여부를 추가 검토합니다.",
+      "why_it_matters": "조항이 포함된 계약의 지정 CMMC 수준과 FCI/CUI 처리 시스템 범위를 확인한다. 고객이 US Navy라는 사실만으로 특정 인증수준을 결정하지 않는다.",
+      "decision_status": "HUMAN_REVIEW_REQUIRED",
+      "change_kind": "NEW",
+      "severity": "YELLOW",
+      "worker_impact": "원문을 바탕으로 적용조건을 Engineer에게 확인합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "계약 또는 기국/선급 적용성 확인"
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "PUB-DFARS-2522047021",
+          "source_document": "DFARS-2522047021",
+          "source_url": "https://www.acquisition.gov/dfars/252.204-7021-contractor-compliance-cybersecurity-maturity-model-certification-level-requirements.",
+          "source_clause": "(d)(1)(i)",
+          "source_page": "HTML (unpaginated)",
+          "version": "Clause NOV 2025; site DFARS Change 05/07/2026",
+          "effective_date": null,
+          "source_type": "PUBLIC_PRIMARY",
+          "review_status": "CONDITIONAL"
+        }
+      ],
+      "confidence": 0.45,
+      "analyzer_contributions": [
+        "llamaindex_requirement_retriever"
+      ],
+      "human_review_reason": "SOURCE_REVIEW:PUB-DFARS-2522047021:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-DFARS-2522047021; UNVERIFIED_EFFECTIVE_DATE:PUB-DFARS-2522047021"
+    },
+    {
+      "difference_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16-plugin-checklist",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "external_review:TEAM_HANDOVER_CHECKLIST_IDEA",
+      "baseline_value_or_requirement": "검증된 Baseline 확인 필요",
+      "target_value_or_requirement": "검증된 Target 확인 필요",
+      "difference_summary": "확정되지 않은 차이 후보 — Engineer Review",
+      "why_it_matters": "근거 또는 적용조건이 충분하지 않아 작업 변경을 확정할 수 없습니다.",
+      "decision_status": "HUMAN_REVIEW_REQUIRED",
+      "change_kind": "NEW",
+      "severity": "YELLOW",
+      "worker_impact": "운영 조건 확정 전 Engineer/QA 검토가 필요합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "검증된 원문 조항·판본 및 적용성 승인"
+      ],
+      "source_citations": [],
+      "confidence": 0.25,
+      "analyzer_contributions": [
+        "external:sample_checklist"
+      ],
+      "human_review_reason": "NO_CITATION: 검색된 원문 근거가 없습니다."
+    },
+    {
+      "difference_id": "DIFF-f51b62baaa99cc10",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "inspection_extent",
+      "baseline_value_or_requirement": {
+        "value": 10,
+        "unit": "percent"
+      },
+      "target_value_or_requirement": {
+        "value": 100,
+        "unit": "percent"
+      },
+      "difference_summary": "inspection_extent: 10 percent → 100 percent (차이 +90 percent, 허용오차 0.0001)",
+      "why_it_matters": "가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.",
+      "decision_status": "CHANGED_REQUIREMENT",
+      "change_kind": "CHANGED",
+      "severity": "YELLOW",
+      "worker_impact": "작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.",
+      "before_during_after_actions": {
+        "before": [
+          "작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다."
+        ],
+        "during": [
+          "승인된 검사 절차와 대상 식별자를 유지한다."
+        ],
+        "after": [
+          "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다."
+        ]
+      },
+      "required_evidence": [
+        "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-KR-COMMERCIAL-NDT-A",
+          "source_document": "DEMO-YARD-A",
+          "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+          "source_clause": "2",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-US-NAVY-MRO-NDT-B",
+          "source_document": "DEMO-NAVY-WI-17",
+          "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+          "source_clause": "2",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.98,
+      "analyzer_contributions": [
+        "numeric_unit_analyzer"
+      ],
+      "human_review_reason": null
+    },
+    {
+      "difference_id": "PUBLIC-658361abcd37",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "process_control_procedure",
+      "baseline_value_or_requirement": "기존 승인 Profile의 적용 문서",
+      "target_value_or_requirement": "해당 공개문서의 계약/설계 적용성 확인 필요",
+      "difference_summary": "공개 근거의 적용 여부를 추가 검토합니다.",
+      "why_it_matters": "계약이 이 Category II 항목을 호출하면 PCP 승인·착수통보·작업브리핑을 확인한다. 착수 후 기술변경은 영향받는 단계 진행 전에 SUPERVISOR 승인이 필요하다.",
+      "decision_status": "HUMAN_REVIEW_REQUIRED",
+      "change_kind": "NEW",
+      "severity": "YELLOW",
+      "worker_impact": "원문을 바탕으로 적용조건을 Engineer에게 확인합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "계약 또는 기국/선급 적용성 확인"
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "PUB-NAVSEA-009-009-FY28",
+          "source_document": "NAVSEA-009-009-FY28",
+          "source_url": "https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D",
+          "source_clause": "3.2–3.3; 3.5–3.5.1",
+          "source_page": "Item pages 1–2 of 4; PDF pages 135–136",
+          "version": "FY-28; item dated 01 OCT 2025",
+          "effective_date": null,
+          "source_type": "PUBLIC_PRIMARY",
+          "review_status": "CONDITIONAL"
+        }
+      ],
+      "confidence": 0.45,
+      "analyzer_contributions": [
+        "llamaindex_requirement_retriever"
+      ],
+      "human_review_reason": "SOURCE_REVIEW:PUB-NAVSEA-009-009-FY28:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-NAVSEA-009-009-FY28; UNVERIFIED_EFFECTIVE_DATE:PUB-NAVSEA-009-009-FY28"
+    },
+    {
+      "difference_id": "DIFF-3439dadae85b9672",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "qa_records",
+      "baseline_value_or_requirement": "Yard 내부 작업일지 및 NDT 성적서",
+      "target_value_or_requirement": "작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지",
+      "difference_summary": "qa_records: Yard 내부 작업일지 및 NDT 성적서 → 작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지",
+      "why_it_matters": "가상 프로젝트의 완료 증빙은 '작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지'이다.",
+      "decision_status": "CHANGED_REQUIREMENT",
+      "change_kind": "CHANGED",
+      "severity": "YELLOW",
+      "worker_impact": "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.",
+      "before_during_after_actions": {
+        "before": [
+          "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다."
+        ],
+        "during": [
+          "각 작업과 검사 결과를 동일한 Object ID로 기록한다."
+        ],
+        "after": [
+          "작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다."
+        ]
+      },
+      "required_evidence": [
+        "작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-KR-COMMERCIAL-QA-A",
+          "source_document": "DEMO-YARD-A",
+          "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+          "source_clause": "4",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-US-NAVY-MRO-QA-B",
+          "source_document": "DEMO-NAVY-WI-17",
+          "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+          "source_clause": "4",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.98,
+      "analyzer_contributions": [
+        "work_impact_analyzer"
+      ],
+      "human_review_reason": null
+    },
+    {
+      "difference_id": "PUBLIC-40655ea508a5",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "quality_management",
+      "baseline_value_or_requirement": "기존 승인 Profile의 적용 문서",
+      "target_value_or_requirement": "해당 공개문서의 계약/설계 적용성 확인 필요",
+      "difference_summary": "공개 근거의 적용 여부를 추가 검토합니다.",
+      "why_it_matters": "FY-28를 해당 계약에 적용하는 경우 QMS를 문서화·유지하고 QMS Manual 및 지원 절차의 SUPERVISOR 검토·수락을 확인한다.",
+      "decision_status": "HUMAN_REVIEW_REQUIRED",
+      "change_kind": "NEW",
+      "severity": "YELLOW",
+      "worker_impact": "원문을 바탕으로 적용조건을 Engineer에게 확인합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "계약 또는 기국/선급 적용성 확인"
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "PUB-NAVSEA-009-004-FY28",
+          "source_document": "NAVSEA-009-004-FY28",
+          "source_url": "https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D",
+          "source_clause": "3.1–3.2",
+          "source_page": "Item page 1 of 42; PDF page 24",
+          "version": "FY-28; item dated 01 OCT 2025",
+          "effective_date": null,
+          "source_type": "PUBLIC_PRIMARY",
+          "review_status": "CONDITIONAL"
+        }
+      ],
+      "confidence": 0.45,
+      "analyzer_contributions": [
+        "llamaindex_requirement_retriever"
+      ],
+      "human_review_reason": "SOURCE_REVIEW:PUB-NAVSEA-009-004-FY28:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-NAVSEA-009-004-FY28; UNVERIFIED_EFFECTIVE_DATE:PUB-NAVSEA-009-004-FY28"
+    },
+    {
+      "difference_id": "PUBLIC-98d28482c151",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "technical_data_handling_review",
+      "baseline_value_or_requirement": "기존 승인 Profile의 적용 문서",
+      "target_value_or_requirement": "해당 공개문서의 계약/설계 적용성 확인 필요",
+      "difference_summary": "공개 근거의 적용 여부를 추가 검토합니다.",
+      "why_it_matters": "계약조항, covered defense information 및 이를 처리·저장·전송하는 시스템 범위를 확인하여 보호요건을 검토한다. 공개자료와 고객 국적만으로 CUI를 판정하지 않는다.",
+      "decision_status": "HUMAN_REVIEW_REQUIRED",
+      "change_kind": "NEW",
+      "severity": "YELLOW",
+      "worker_impact": "원문을 바탕으로 적용조건을 Engineer에게 확인합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "계약 또는 기국/선급 적용성 확인"
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "PUB-DFARS-2522047012",
+          "source_document": "DFARS-2522047012",
+          "source_url": "https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting.",
+          "source_clause": "(a) covered defense information; (b)(2)",
+          "source_page": "HTML (unpaginated)",
+          "version": "Clause MAY 2024; site DFARS Change 05/07/2026",
+          "effective_date": null,
+          "source_type": "PUBLIC_PRIMARY",
+          "review_status": "CONDITIONAL"
+        }
+      ],
+      "confidence": 0.45,
+      "analyzer_contributions": [
+        "llamaindex_requirement_retriever"
+      ],
+      "human_review_reason": "SOURCE_REVIEW:PUB-DFARS-2522047012:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-DFARS-2522047012; UNVERIFIED_EFFECTIVE_DATE:PUB-DFARS-2522047012"
+    },
+    {
+      "difference_id": "PUBLIC-3c9e4212e0bb",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "welding_qualification_review",
+      "baseline_value_or_requirement": "기존 승인 Profile의 적용 문서",
+      "target_value_or_requirement": "해당 공개문서의 계약/설계 적용성 확인 필요",
+      "difference_summary": "공개 근거의 적용 여부를 추가 검토합니다.",
+      "why_it_matters": "호출된 표·재료·배관등급에 맞는 자격·용접·검사·합격기준을 선택하고 작업 중 WPS를 현장에 비치한다. 이 요약은 NDT 비율을 지정하지 않는다.",
+      "decision_status": "HUMAN_REVIEW_REQUIRED",
+      "change_kind": "NEW",
+      "severity": "YELLOW",
+      "worker_impact": "원문을 바탕으로 적용조건을 Engineer에게 확인합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "계약 또는 기국/선급 적용성 확인"
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "PUB-NAVSEA-009-012-FY28",
+          "source_document": "NAVSEA-009-012-FY28",
+          "source_url": "https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D",
+          "source_clause": "3.1; 3.1.4",
+          "source_page": "Item page 2 of 30; PDF page 149",
+          "version": "FY-28; item dated 01 OCT 2025",
+          "effective_date": null,
+          "source_type": "PUBLIC_PRIMARY",
+          "review_status": "CONDITIONAL"
+        }
+      ],
+      "confidence": 0.45,
+      "analyzer_contributions": [
+        "llamaindex_requirement_retriever"
+      ],
+      "human_review_reason": "SOURCE_REVIEW:PUB-NAVSEA-009-012-FY28:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-NAVSEA-009-012-FY28; UNVERIFIED_EFFECTIVE_DATE:PUB-NAVSEA-009-012-FY28"
+    },
+    {
+      "difference_id": "DIFF-360d569d7570cc7a",
+      "work_package_id": "WP-A",
+      "object_id": "WELD-301",
+      "work_scope_id": "SCOPE-A-WELD",
+      "field_or_topic": "material_grade",
+      "baseline_value_or_requirement": "DEMO-CS-A",
+      "target_value_or_requirement": "DEMO-CS-A",
+      "difference_summary": "재료 식별자 DEMO-CS-A → DEMO-CS-A. 식별자 일치는 서비스 적합성의 자동 승인이 아닙니다.",
+      "why_it_matters": "가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.",
+      "decision_status": "EQUIVALENT",
+      "change_kind": "SAME",
+      "severity": "GREEN",
+      "worker_impact": "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.",
+      "before_during_after_actions": {
+        "before": [
+          "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다."
+        ],
+        "during": [
+          "추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다."
+        ],
+        "after": [
+          "재료 식별 추적 기록과 승인 결과를 보관한다."
+        ]
+      },
+      "required_evidence": [
+        "재료 식별 추적 기록과 승인 결과를 보관한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-KR-COMMERCIAL-MATERIAL-A",
+          "source_document": "DEMO-YARD-A",
+          "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+          "source_clause": "6",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-US-NAVY-MRO-MATERIAL-B",
+          "source_document": "DEMO-NAVY-WI-17",
+          "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+          "source_clause": "6",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.98,
+      "analyzer_contributions": [
+        "engineering_mapping_analyzer"
+      ],
+      "human_review_reason": null
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "DEMO-KR-COMMERCIAL-HOLD-A",
+      "title": "KR-COMMERCIAL hold_points (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "KR-COMMERCIAL"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE",
+        "DETECTOR"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 승인 단계: Yard 내부 fit-up 확인.",
+      "worker_action": "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.",
+      "inspection_or_evidence": "hold point 해제 기록을 작업 결과와 함께 인계한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": "Yard 내부 fit-up 확인",
+      "source_document": "DEMO-YARD-A",
+      "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+      "source_clause": "3",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "KR-COMMERCIAL"
+      ],
+      "topic": "hold_points",
+      "target_value": [
+        "Yard 내부 fit-up 확인"
+      ],
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다."
+        ],
+        "during": [
+          "미해제 hold point에 도달하면 다음 단계로 진행하지 않는다."
+        ],
+        "after": [
+          "hold point 해제 기록을 작업 결과와 함께 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-KR-COMMERCIAL-QA-A",
+      "title": "KR-COMMERCIAL qa_records (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "KR-COMMERCIAL"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE",
+        "DETECTOR"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.",
+      "worker_action": "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.",
+      "inspection_or_evidence": "Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-YARD-A",
+      "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+      "source_clause": "4",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "KR-COMMERCIAL"
+      ],
+      "topic": "qa_records",
+      "target_value": "Yard 내부 작업일지 및 NDT 성적서",
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다."
+        ],
+        "during": [
+          "각 작업과 검사 결과를 동일한 Object ID로 기록한다."
+        ],
+        "after": [
+          "Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-KR-COMMERCIAL-MATERIAL-A",
+      "title": "KR-COMMERCIAL material_grade (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "KR-COMMERCIAL"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.",
+      "worker_action": "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.",
+      "inspection_or_evidence": "재료 식별 추적 기록과 승인 결과를 보관한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-YARD-A",
+      "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+      "source_clause": "6",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "KR-COMMERCIAL"
+      ],
+      "topic": "material_grade",
+      "target_value": "DEMO-CS-A",
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다."
+        ],
+        "during": [
+          "추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다."
+        ],
+        "after": [
+          "재료 식별 추적 기록과 승인 결과를 보관한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-KR-COMMERCIAL-PREHEAT-A",
+      "title": "KR-COMMERCIAL preheat_temperature (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "KR-COMMERCIAL"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD"
+      ],
+      "condition": "WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합",
+      "requirement_text": "가상 DEMO-YARD-A의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.",
+      "worker_action": "작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.",
+      "inspection_or_evidence": "예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-YARD-A",
+      "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+      "source_clause": "1",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "KR-COMMERCIAL"
+      ],
+      "topic": "preheat_temperature",
+      "target_value": {
+        "value": 40,
+        "unit": "degC"
+      },
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다."
+        ],
+        "during": [
+          "DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다."
+        ],
+        "after": [
+          "예열 측정 기록과 검사자 확인을 작업 기록에 연결한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-KR-COMMERCIAL-WPS-A",
+      "title": "KR-COMMERCIAL wps_applicability (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "KR-COMMERCIAL"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.",
+      "worker_action": "모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.",
+      "inspection_or_evidence": "WPS applicability 확인표와 자격 확인 증빙을 저장한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-YARD-A",
+      "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+      "source_clause": "5",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "KR-COMMERCIAL"
+      ],
+      "topic": "wps_applicability",
+      "target_value": {
+        "id": "DEMO-WPS-KR-COMMERCIAL",
+        "base_material": "DEMO-CS-A",
+        "thickness_min": 3,
+        "thickness_max": 12,
+        "joint_type": "BUTT",
+        "position": "2G",
+        "process": "GTAW",
+        "filler": "DEMO-FILLER-A",
+        "gas": "Ar",
+        "qualification": "DEMO Yard A 승인 조합",
+        "inspection": "VT+RT"
+      },
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다."
+        ],
+        "during": [
+          "확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다."
+        ],
+        "after": [
+          "WPS applicability 확인표와 자격 확인 증빙을 저장한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-KR-COMMERCIAL-NDT-A",
+      "title": "KR-COMMERCIAL inspection_extent (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "KR-COMMERCIAL"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.",
+      "worker_action": "작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.",
+      "inspection_or_evidence": "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-YARD-A",
+      "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+      "source_clause": "2",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "KR-COMMERCIAL"
+      ],
+      "topic": "inspection_extent",
+      "target_value": {
+        "value": 10,
+        "unit": "percent"
+      },
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다."
+        ],
+        "during": [
+          "승인된 검사 절차와 대상 식별자를 유지한다."
+        ],
+        "after": [
+          "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-US-NAVY-MRO-HOLD-B",
+      "title": "US-NAVY-MRO hold_points (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE",
+        "DETECTOR"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 승인 단계: QA fit-up 확인; 고객 입회 hold point 해제 후 작업.",
+      "worker_action": "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.",
+      "inspection_or_evidence": "hold point 해제 기록을 작업 결과와 함께 인계한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": "고객 입회 hold point 해제 후 작업",
+      "source_document": "DEMO-NAVY-WI-17",
+      "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+      "source_clause": "3",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "hold_points",
+      "target_value": [
+        "QA fit-up 확인",
+        "고객 입회 hold point 해제 후 작업"
+      ],
+      "baseline_value": null,
+      "severity": "RED",
+      "before_during_after_actions": {
+        "before": [
+          "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다."
+        ],
+        "during": [
+          "미해제 hold point에 도달하면 다음 단계로 진행하지 않는다."
+        ],
+        "after": [
+          "hold point 해제 기록을 작업 결과와 함께 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-US-NAVY-MRO-QA-B",
+      "title": "US-NAVY-MRO qa_records (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE",
+        "DETECTOR"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 프로젝트의 완료 증빙은 '작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지'이다.",
+      "worker_action": "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.",
+      "inspection_or_evidence": "작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-NAVY-WI-17",
+      "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+      "source_clause": "4",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "qa_records",
+      "target_value": "작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지",
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다."
+        ],
+        "during": [
+          "각 작업과 검사 결과를 동일한 Object ID로 기록한다."
+        ],
+        "after": [
+          "작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "PUB-NAVSEA-009-012-FY28",
+      "title": "NAVSEA Standard Item 009-012 — Weld, Fabricate, and Inspect; accomplish",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "verification_date": "2026-09-07",
+        "applicability_confirmed": false,
+        "document_type": "REGULATION",
+        "customer": "US Navy",
+        "project_type": [
+          "MRO",
+          "REPAIR"
+        ]
+      },
+      "object_types": [
+        "PIPE",
+        "WELD"
+      ],
+      "condition": "계약의 FY-28 및 적용 Table/Column/Line, 배관등급을 확인해야 함. 상선 WPS의 자동 대체 승인 아님.",
+      "requirement_text": "호출된 표·재료·배관등급에 맞는 자격·용접·검사·합격기준을 선택하고 작업 중 WPS를 현장에 비치한다. 이 요약은 NDT 비율을 지정하지 않는다.",
+      "worker_action": "Engineer에게 적용조건과 승인 문서를 확인한다.",
+      "inspection_or_evidence": "계약/설계 적용성 확인서 및 승인 절차 식별자",
+      "safety_or_ppe": "프로젝트별 승인 안전절차를 확인한다.",
+      "hold_point": "적용성 미확정 시 Engineer Review",
+      "source_document": "NAVSEA-009-012-FY28",
+      "source_url": "https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D",
+      "source_clause": "3.1; 3.1.4",
+      "source_page": "Item page 2 of 30; PDF page 149",
+      "version": "FY-28; item dated 01 OCT 2025",
+      "effective_date": null,
+      "source_type": "PUBLIC_PRIMARY",
+      "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+      "review_status": "CONDITIONAL",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "welding_qualification_review",
+      "target_value": "적용성 확인 후 해당 문서 요구조건",
+      "baseline_value": "기존 승인 Profile의 적용 문서",
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer에게 적용조건과 승인 문서를 확인한다."
+        ],
+        "during": [
+          "확인된 절차와 Hold Point를 따른다."
+        ],
+        "after": [
+          "검토 결과와 승인 증빙을 기록한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-US-NAVY-MRO-MATERIAL-B",
+      "title": "US-NAVY-MRO material_grade (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.",
+      "worker_action": "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.",
+      "inspection_or_evidence": "재료 식별 추적 기록과 승인 결과를 보관한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-NAVY-WI-17",
+      "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+      "source_clause": "6",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "material_grade",
+      "target_value": "DEMO-CS-A",
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다."
+        ],
+        "during": [
+          "추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다."
+        ],
+        "after": [
+          "재료 식별 추적 기록과 승인 결과를 보관한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-US-NAVY-MRO-PREHEAT-B",
+      "title": "US-NAVY-MRO preheat_temperature (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD"
+      ],
+      "condition": "WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합",
+      "requirement_text": "가상 DEMO-NAVY-WI-17의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.",
+      "worker_action": "작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.",
+      "inspection_or_evidence": "예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": "Target WPS applicability 승인 후 용접 착수",
+      "source_document": "DEMO-NAVY-WI-17",
+      "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+      "source_clause": "1",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "preheat_temperature",
+      "target_value": {
+        "value": 65,
+        "unit": "degC"
+      },
+      "baseline_value": null,
+      "severity": "RED",
+      "before_during_after_actions": {
+        "before": [
+          "작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다."
+        ],
+        "during": [
+          "DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다."
+        ],
+        "after": [
+          "예열 측정 기록과 검사자 확인을 작업 기록에 연결한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-US-NAVY-MRO-CONTRACT-B",
+      "title": "US-NAVY-MRO contract_applicability (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "PIPE",
+        "WELD"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "DEMO Contract WI-17은 가상 계약이다. 실제 NAVSEA/JFMM/DFARS/CMMC/ITAR/CUI 요구사항의 적용을 확정하지 않는다. 실제 계약과 자료 분류를 담당자가 검토해야 한다.",
+      "worker_action": "실제 계약 Work Item과 적용 문서 목록, 자료 취급 지침을 담당자에게 확인한다.",
+      "inspection_or_evidence": "계약 적용성 검토 담당자와 확인 결과를 기록한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": "실제 계약 적용성 확인",
+      "source_document": "DEMO-NAVY-WI-17",
+      "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+      "source_clause": "8",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "contract_applicability",
+      "target_value": "실제 계약 Work Item 및 기술자료 취급 조건은 담당 Engineer/계약팀 확인 필요",
+      "baseline_value": null,
+      "severity": "RED",
+      "before_during_after_actions": {
+        "before": [
+          "실제 계약 Work Item과 적용 문서 목록, 자료 취급 지침을 담당자에게 확인한다."
+        ],
+        "during": [
+          "확인된 공개 DEMO 자료만 사용하며 미확인 계약 요건을 추정하지 않는다."
+        ],
+        "after": [
+          "계약 적용성 검토 담당자와 확인 결과를 기록한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-US-NAVY-MRO-WPS-B",
+      "title": "US-NAVY-MRO wps_applicability (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Contract WI-17 수리작업 범위 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.",
+      "worker_action": "모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.",
+      "inspection_or_evidence": "WPS applicability 확인표와 자격 확인 증빙을 저장한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": "Engineer가 WPS 적용성 승인",
+      "source_document": "DEMO-NAVY-WI-17",
+      "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+      "source_clause": "5",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "wps_applicability",
+      "target_value": {
+        "id": "DEMO-WPS-US-NAVY-MRO",
+        "base_material": "DEMO-CS-A",
+        "thickness_min": 3,
+        "thickness_max": 12,
+        "joint_type": "BUTT",
+        "position": "2G",
+        "process": "GTAW",
+        "filler": "DEMO-FILLER-A",
+        "gas": "Ar",
+        "qualification": "DEMO Contract WI-17 수리작업 범위 승인",
+        "inspection": "VT+RT"
+      },
+      "baseline_value": null,
+      "severity": "RED",
+      "before_during_after_actions": {
+        "before": [
+          "모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다."
+        ],
+        "during": [
+          "확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다."
+        ],
+        "after": [
+          "WPS applicability 확인표와 자격 확인 증빙을 저장한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-US-NAVY-MRO-NDT-B",
+      "title": "US-NAVY-MRO inspection_extent (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "fuel": "DIESEL"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.",
+      "worker_action": "작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.",
+      "inspection_or_evidence": "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-NAVY-WI-17",
+      "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+      "source_clause": "2",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "inspection_extent",
+      "target_value": {
+        "value": 100,
+        "unit": "percent"
+      },
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다."
+        ],
+        "during": [
+          "승인된 검사 절차와 대상 식별자를 유지한다."
+        ],
+        "after": [
+          "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "PUB-NAVSEA-009-009-FY28",
+      "title": "NAVSEA Standard Item 009-009 — Process Control Procedure (PCP); provide and accomplish",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "verification_date": "2026-09-07",
+        "applicability_confirmed": false,
+        "document_type": "REGULATION",
+        "customer": "US Navy",
+        "project_type": [
+          "MRO",
+          "REPAIR"
+        ]
+      },
+      "object_types": [
+        "PIPE",
+        "WELD"
+      ],
+      "condition": "해당 Work Item의 Category II 호출 및 FY-28 채택 확인. 특수 선박·소형 craft 예외는 별도 검토.",
+      "requirement_text": "계약이 이 Category II 항목을 호출하면 PCP 승인·착수통보·작업브리핑을 확인한다. 착수 후 기술변경은 영향받는 단계 진행 전에 SUPERVISOR 승인이 필요하다.",
+      "worker_action": "Engineer에게 적용조건과 승인 문서를 확인한다.",
+      "inspection_or_evidence": "계약/설계 적용성 확인서 및 승인 절차 식별자",
+      "safety_or_ppe": "프로젝트별 승인 안전절차를 확인한다.",
+      "hold_point": "적용성 미확정 시 Engineer Review",
+      "source_document": "NAVSEA-009-009-FY28",
+      "source_url": "https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D",
+      "source_clause": "3.2–3.3; 3.5–3.5.1",
+      "source_page": "Item pages 1–2 of 4; PDF pages 135–136",
+      "version": "FY-28; item dated 01 OCT 2025",
+      "effective_date": null,
+      "source_type": "PUBLIC_PRIMARY",
+      "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+      "review_status": "CONDITIONAL",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "process_control_procedure",
+      "target_value": "적용성 확인 후 해당 문서 요구조건",
+      "baseline_value": "기존 승인 Profile의 적용 문서",
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer에게 적용조건과 승인 문서를 확인한다."
+        ],
+        "during": [
+          "확인된 절차와 Hold Point를 따른다."
+        ],
+        "after": [
+          "검토 결과와 승인 증빙을 기록한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "PUB-DFARS-2522047021",
+      "title": "DFARS 252.204-7021 — Contractor Compliance With the CMMC Level Requirements",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "verification_date": "2026-09-07",
+        "applicability_confirmed": false,
+        "document_type": "REGULATION",
+        "customer": "US Navy",
+        "project_type": [
+          "MRO",
+          "REPAIR"
+        ]
+      },
+      "object_types": [
+        "PIPE",
+        "WELD",
+        "VALVE",
+        "EQUIPMENT"
+      ],
+      "condition": "계약별 CMMC 수준, 현재 적용 단계·waiver·deviation은 계약담당자 확인 대상. 보편적 의무나 인증판정 아님.",
+      "requirement_text": "조항이 포함된 계약의 지정 CMMC 수준과 FCI/CUI 처리 시스템 범위를 확인한다. 고객이 US Navy라는 사실만으로 특정 인증수준을 결정하지 않는다.",
+      "worker_action": "Engineer에게 적용조건과 승인 문서를 확인한다.",
+      "inspection_or_evidence": "계약/설계 적용성 확인서 및 승인 절차 식별자",
+      "safety_or_ppe": "프로젝트별 승인 안전절차를 확인한다.",
+      "hold_point": "적용성 미확정 시 Engineer Review",
+      "source_document": "DFARS-2522047021",
+      "source_url": "https://www.acquisition.gov/dfars/252.204-7021-contractor-compliance-cybersecurity-maturity-model-certification-level-requirements.",
+      "source_clause": "(d)(1)(i)",
+      "source_page": "HTML (unpaginated)",
+      "version": "Clause NOV 2025; site DFARS Change 05/07/2026",
+      "effective_date": null,
+      "source_type": "PUBLIC_PRIMARY",
+      "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+      "review_status": "CONDITIONAL",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "cmmc_contract_review",
+      "target_value": "적용성 확인 후 해당 문서 요구조건",
+      "baseline_value": "기존 승인 Profile의 적용 문서",
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer에게 적용조건과 승인 문서를 확인한다."
+        ],
+        "during": [
+          "확인된 절차와 Hold Point를 따른다."
+        ],
+        "after": [
+          "검토 결과와 승인 증빙을 기록한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "PUB-NAVSEA-009-004-FY28",
+      "title": "NAVSEA Standard Item 009-004 — Quality Management System; provide",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "verification_date": "2026-09-07",
+        "applicability_confirmed": false,
+        "document_type": "REGULATION",
+        "customer": "US Navy",
+        "project_type": [
+          "MRO",
+          "REPAIR"
+        ]
+      },
+      "object_types": [
+        "PIPE",
+        "WELD",
+        "VALVE"
+      ],
+      "condition": "계약에 적용된 NAVSEA 회계연도·변경본과 계약 우선순위를 Engineer가 확인해야 함. 국가만으로 적용하지 않음.",
+      "requirement_text": "FY-28를 해당 계약에 적용하는 경우 QMS를 문서화·유지하고 QMS Manual 및 지원 절차의 SUPERVISOR 검토·수락을 확인한다.",
+      "worker_action": "Engineer에게 적용조건과 승인 문서를 확인한다.",
+      "inspection_or_evidence": "계약/설계 적용성 확인서 및 승인 절차 식별자",
+      "safety_or_ppe": "프로젝트별 승인 안전절차를 확인한다.",
+      "hold_point": "적용성 미확정 시 Engineer Review",
+      "source_document": "NAVSEA-009-004-FY28",
+      "source_url": "https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D",
+      "source_clause": "3.1–3.2",
+      "source_page": "Item page 1 of 42; PDF page 24",
+      "version": "FY-28; item dated 01 OCT 2025",
+      "effective_date": null,
+      "source_type": "PUBLIC_PRIMARY",
+      "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+      "review_status": "CONDITIONAL",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "quality_management",
+      "target_value": "적용성 확인 후 해당 문서 요구조건",
+      "baseline_value": "기존 승인 Profile의 적용 문서",
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer에게 적용조건과 승인 문서를 확인한다."
+        ],
+        "during": [
+          "확인된 절차와 Hold Point를 따른다."
+        ],
+        "after": [
+          "검토 결과와 승인 증빙을 기록한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "PUB-DFARS-2522047012",
+      "title": "DFARS 252.204-7012 — Safeguarding Covered Defense Information and Cyber Incident Reporting",
+      "applicable_context": {
+        "profile_ids": [
+          "US-NAVY-MRO"
+        ],
+        "verification_date": "2026-09-07",
+        "applicability_confirmed": false,
+        "document_type": "REGULATION",
+        "customer": "US Navy",
+        "project_type": [
+          "MRO",
+          "REPAIR"
+        ]
+      },
+      "object_types": [
+        "PIPE",
+        "WELD",
+        "VALVE",
+        "EQUIPMENT"
+      ],
+      "condition": "실제 계약의 조항·정보분류·적용 deviation 확인이 필요하며 본 MVP는 CUI를 취급하지 않음.",
+      "requirement_text": "계약조항, covered defense information 및 이를 처리·저장·전송하는 시스템 범위를 확인하여 보호요건을 검토한다. 공개자료와 고객 국적만으로 CUI를 판정하지 않는다.",
+      "worker_action": "Engineer에게 적용조건과 승인 문서를 확인한다.",
+      "inspection_or_evidence": "계약/설계 적용성 확인서 및 승인 절차 식별자",
+      "safety_or_ppe": "프로젝트별 승인 안전절차를 확인한다.",
+      "hold_point": "적용성 미확정 시 Engineer Review",
+      "source_document": "DFARS-2522047012",
+      "source_url": "https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting.",
+      "source_clause": "(a) covered defense information; (b)(2)",
+      "source_page": "HTML (unpaginated)",
+      "version": "Clause MAY 2024; site DFARS Change 05/07/2026",
+      "effective_date": null,
+      "source_type": "PUBLIC_PRIMARY",
+      "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+      "review_status": "CONDITIONAL",
+      "profile_ids": [
+        "US-NAVY-MRO"
+      ],
+      "topic": "technical_data_handling_review",
+      "target_value": "적용성 확인 후 해당 문서 요구조건",
+      "baseline_value": "기존 승인 Profile의 적용 문서",
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer에게 적용조건과 승인 문서를 확인한다."
+        ],
+        "during": [
+          "확인된 절차와 Hold Point를 따른다."
+        ],
+        "after": [
+          "검토 결과와 승인 증빙을 기록한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    }
+  ],
+  "retrieved_nodes": [
+    {
+      "node_id": "9b2e928a-24f0-400a-84f1-90f774f21bd0",
+      "requirement_id": "DEMO-KR-COMMERCIAL-HOLD-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-YARD-A\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: KR-COMMERCIAL\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-KR-COMMERCIAL-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-YARD-A의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-KR-COMMERCIAL-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-KR-COMMERCIAL-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-KR-COMMERCIAL-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-KR-COMMERCIAL-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-KR-COMMERCIAL\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-KR-COMMERCIAL-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-KR-COMMERCIAL-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"",
+      "score": 0.24173111907401135,
+      "metadata": {
+        "requirement_id": "DEMO-KR-COMMERCIAL-HOLD-A",
+        "title": "KR-COMMERCIAL hold_points (가상)",
+        "profile_ids": [
+          "kr-commercial"
+        ],
+        "object_types": [
+          "weld",
+          "pipe",
+          "detector"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "hold_points",
+        "document_type": "SOP",
+        "source_document": "DEMO-YARD-A",
+        "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+        "source_clause": "3",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-YARD-A.md",
+        "checksum": "2f87dffb2358c0fef7488a289279b9ddd91cd01dd00abe47baaecf01bd6c805c",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "f4a4fcab-8030-40de-a661-bd887932fae2",
+      "requirement_id": "DEMO-KR-COMMERCIAL-QA-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-YARD-A\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: KR-COMMERCIAL\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-KR-COMMERCIAL-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-YARD-A의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-KR-COMMERCIAL-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-KR-COMMERCIAL-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-KR-COMMERCIAL-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-KR-COMMERCIAL-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-KR-COMMERCIAL\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-KR-COMMERCIAL-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-KR-COMMERCIAL-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"",
+      "score": 0.2397563857071088,
+      "metadata": {
+        "requirement_id": "DEMO-KR-COMMERCIAL-QA-A",
+        "title": "KR-COMMERCIAL qa_records (가상)",
+        "profile_ids": [
+          "kr-commercial"
+        ],
+        "object_types": [
+          "weld",
+          "pipe",
+          "detector"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "qa_records",
+        "document_type": "SOP",
+        "source_document": "DEMO-YARD-A",
+        "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+        "source_clause": "4",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-YARD-A.md",
+        "checksum": "2f87dffb2358c0fef7488a289279b9ddd91cd01dd00abe47baaecf01bd6c805c",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "3ba7fa9c-5e3a-44ba-b0c5-d3535bc54296",
+      "requirement_id": "DEMO-KR-COMMERCIAL-MATERIAL-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-YARD-A\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: KR-COMMERCIAL\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-KR-COMMERCIAL-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-YARD-A의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-KR-COMMERCIAL-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-KR-COMMERCIAL-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-KR-COMMERCIAL-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-KR-COMMERCIAL-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-KR-COMMERCIAL\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-KR-COMMERCIAL-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-KR-COMMERCIAL-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"",
+      "score": 0.22963943530418296,
+      "metadata": {
+        "requirement_id": "DEMO-KR-COMMERCIAL-MATERIAL-A",
+        "title": "KR-COMMERCIAL material_grade (가상)",
+        "profile_ids": [
+          "kr-commercial"
+        ],
+        "object_types": [
+          "weld",
+          "pipe"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "material_grade",
+        "document_type": "SOP",
+        "source_document": "DEMO-YARD-A",
+        "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+        "source_clause": "6",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-YARD-A.md",
+        "checksum": "2f87dffb2358c0fef7488a289279b9ddd91cd01dd00abe47baaecf01bd6c805c",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "edb24045-8ca7-4cc6-be7a-63a83d7d1168",
+      "requirement_id": "DEMO-KR-COMMERCIAL-PREHEAT-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-YARD-A\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: KR-COMMERCIAL\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-KR-COMMERCIAL-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-YARD-A의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-KR-COMMERCIAL-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-KR-COMMERCIAL-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-KR-COMMERCIAL-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-KR-COMMERCIAL-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-KR-COMMERCIAL\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-KR-COMMERCIAL-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-KR-COMMERCIAL-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"",
+      "score": 0.21932345807593273,
+      "metadata": {
+        "requirement_id": "DEMO-KR-COMMERCIAL-PREHEAT-A",
+        "title": "KR-COMMERCIAL preheat_temperature (가상)",
+        "profile_ids": [
+          "kr-commercial"
+        ],
+        "object_types": [
+          "weld"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "preheat_temperature",
+        "document_type": "SOP",
+        "source_document": "DEMO-YARD-A",
+        "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+        "source_clause": "1",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-YARD-A.md",
+        "checksum": "2f87dffb2358c0fef7488a289279b9ddd91cd01dd00abe47baaecf01bd6c805c",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "a0f540c5-c24d-4c8b-ade1-e90df00cbb40",
+      "requirement_id": "DEMO-KR-COMMERCIAL-WPS-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-YARD-A\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: KR-COMMERCIAL\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-KR-COMMERCIAL-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-YARD-A의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-KR-COMMERCIAL-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-KR-COMMERCIAL-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-KR-COMMERCIAL-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-KR-COMMERCIAL-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-KR-COMMERCIAL\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-KR-COMMERCIAL-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-KR-COMMERCIAL-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"",
+      "score": 0.21801823253510083,
+      "metadata": {
+        "requirement_id": "DEMO-KR-COMMERCIAL-WPS-A",
+        "title": "KR-COMMERCIAL wps_applicability (가상)",
+        "profile_ids": [
+          "kr-commercial"
+        ],
+        "object_types": [
+          "weld"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "wps_applicability",
+        "document_type": "SOP",
+        "source_document": "DEMO-YARD-A",
+        "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+        "source_clause": "5",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-YARD-A.md",
+        "checksum": "2f87dffb2358c0fef7488a289279b9ddd91cd01dd00abe47baaecf01bd6c805c",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "42d8a0bf-24e4-4e55-adca-d3485980bf7f",
+      "requirement_id": "DEMO-KR-COMMERCIAL-NDT-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-YARD-A\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: KR-COMMERCIAL\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-KR-COMMERCIAL-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-YARD-A의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-KR-COMMERCIAL-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-KR-COMMERCIAL-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-KR-COMMERCIAL-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-KR-COMMERCIAL-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-KR-COMMERCIAL\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-KR-COMMERCIAL-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-KR-COMMERCIAL-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"",
+      "score": 0.2178553036738663,
+      "metadata": {
+        "requirement_id": "DEMO-KR-COMMERCIAL-NDT-A",
+        "title": "KR-COMMERCIAL inspection_extent (가상)",
+        "profile_ids": [
+          "kr-commercial"
+        ],
+        "object_types": [
+          "weld",
+          "pipe"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "inspection_extent",
+        "document_type": "SOP",
+        "source_document": "DEMO-YARD-A",
+        "source_url": "data/documents/demo_mock/DEMO-YARD-A.md",
+        "source_clause": "2",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-YARD-A.md",
+        "checksum": "2f87dffb2358c0fef7488a289279b9ddd91cd01dd00abe47baaecf01bd6c805c",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "13973866-dca7-4910-a598-0d026d7f2a49",
+      "requirement_id": "DEMO-US-NAVY-MRO-HOLD-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-NAVY-WI-17\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: US-NAVY-MRO\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-US-NAVY-MRO-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-NAVY-WI-17의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-US-NAVY-MRO-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-US-NAVY-MRO-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: QA fit-up 확인; 고객 입회 hold point 해제 후 작업.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"QA fit-up 확인\", \"고객 입회 hold point 해제 후 작업\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-US-NAVY-MRO-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Contract WI-17 수리작업 범위 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-US-NAVY-MRO\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Contract WI-17 수리작업 범위 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-US-NAVY-MRO-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-US-NAVY-MRO-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 NPS 4이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"NPS 4\"\n\n## Clause 8 — contract_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-CONTRACT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\nDEMO Contract WI-17은 가상 계약이다. 실제 NAVSEA/JFMM/DFARS/CMMC/ITAR/CUI 요구사항의 적용을 확정하지 않는다. 실제 계약과 자료 분류를 담당자가 검토해야 한다.\n\nBefore: 실제 계약 Work Item과 적용 문서 목록, 자료 취급 지침을 담당자에게 확인한다.\n\nDuring: 확인된 공개 DEMO 자료만 사용하며 미확인 계약 요건을 추정하지 않는다.\n\nAfter: 계약 적용성 검토 담당자와 확인 결과를 기록한다.\n\nStructured value: \"실제 계약 Work Item 및 기술자료 취급 조건은 담당 Engineer/계약팀 확인 필요\"",
+      "score": 0.22737386316027514,
+      "metadata": {
+        "requirement_id": "DEMO-US-NAVY-MRO-HOLD-B",
+        "title": "US-NAVY-MRO hold_points (가상)",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "weld",
+          "pipe",
+          "detector"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "hold_points",
+        "document_type": "SOP",
+        "source_document": "DEMO-NAVY-WI-17",
+        "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+        "source_clause": "3",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-NAVY-WI-17.md",
+        "checksum": "149cbececc6dabd7c03c753512dea5977efd19e2bed870265f7ec99a9cb61310",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "a2d7f693-d790-4d24-a952-457681096c1d",
+      "requirement_id": "DEMO-US-NAVY-MRO-QA-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-NAVY-WI-17\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: US-NAVY-MRO\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-US-NAVY-MRO-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-NAVY-WI-17의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-US-NAVY-MRO-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-US-NAVY-MRO-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: QA fit-up 확인; 고객 입회 hold point 해제 후 작업.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"QA fit-up 확인\", \"고객 입회 hold point 해제 후 작업\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-US-NAVY-MRO-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Contract WI-17 수리작업 범위 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-US-NAVY-MRO\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Contract WI-17 수리작업 범위 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-US-NAVY-MRO-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-US-NAVY-MRO-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 NPS 4이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"NPS 4\"\n\n## Clause 8 — contract_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-CONTRACT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\nDEMO Contract WI-17은 가상 계약이다. 실제 NAVSEA/JFMM/DFARS/CMMC/ITAR/CUI 요구사항의 적용을 확정하지 않는다. 실제 계약과 자료 분류를 담당자가 검토해야 한다.\n\nBefore: 실제 계약 Work Item과 적용 문서 목록, 자료 취급 지침을 담당자에게 확인한다.\n\nDuring: 확인된 공개 DEMO 자료만 사용하며 미확인 계약 요건을 추정하지 않는다.\n\nAfter: 계약 적용성 검토 담당자와 확인 결과를 기록한다.\n\nStructured value: \"실제 계약 Work Item 및 기술자료 취급 조건은 담당 Engineer/계약팀 확인 필요\"",
+      "score": 0.2257526012752244,
+      "metadata": {
+        "requirement_id": "DEMO-US-NAVY-MRO-QA-B",
+        "title": "US-NAVY-MRO qa_records (가상)",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "weld",
+          "pipe",
+          "detector"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "qa_records",
+        "document_type": "SOP",
+        "source_document": "DEMO-NAVY-WI-17",
+        "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+        "source_clause": "4",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-NAVY-WI-17.md",
+        "checksum": "149cbececc6dabd7c03c753512dea5977efd19e2bed870265f7ec99a9cb61310",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "045c4813-9ce6-4e19-a178-a3062c3d9a72",
+      "requirement_id": "PUB-NAVSEA-009-012-FY28",
+      "text": "SOURCE DOCUMENT:\n# NAVSEA Standard Item 009-012 — Weld, Fabricate, and Inspect; accomplish\n\nPUBLIC_PRIMARY — short paraphrase; applicability CONDITIONAL.\n\n호출된 표·재료·배관등급에 맞는 자격·용접·검사·합격기준을 선택하고 작업 중 WPS를 현장에 비치한다. 이 요약은 NDT 비율을 지정하지 않는다.\n\n적용 조건: 계약의 FY-28 및 적용 Table/Column/Line, 배관등급을 확인해야 함. 상선 WPS의 자동 대체 승인 아님.\n\n- Source: https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D\n- Clause: 3.1; 3.1.4\n- Page: Item page 2 of 30; PDF page 149\n- Version: FY-28; item dated 01 OCT 2025\n- Issue date: 2025-10-01\n- Contract/project effective date: UNVERIFIED\n- Verified: 2026-09-07",
+      "score": 0.21917283073176697,
+      "metadata": {
+        "requirement_id": "PUB-NAVSEA-009-012-FY28",
+        "title": "NAVSEA Standard Item 009-012 — Weld, Fabricate, and Inspect; accomplish",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "pipe",
+          "weld"
+        ],
+        "fuel": [
+          "*"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "welding_qualification_review",
+        "document_type": "REGULATION",
+        "source_document": "NAVSEA-009-012-FY28",
+        "source_url": "https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D",
+        "source_clause": "3.1; 3.1.4",
+        "source_page": "Item page 2 of 30; PDF page 149",
+        "version": "FY-28; item dated 01 OCT 2025",
+        "effective_date": "UNVERIFIED",
+        "source_type": "PUBLIC_PRIMARY",
+        "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+        "review_status": "CONDITIONAL",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\public_summaries\\NAVSEA-009-012-FY28.md",
+        "checksum": "2f6bcba8cdb32a6225f36405a8a7ca886f492ed61e2eaedb2485cc74de7840c4",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "a7338ef0-15cb-4d5a-ac09-290f6ebccd3d",
+      "requirement_id": "DEMO-US-NAVY-MRO-MATERIAL-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-NAVY-WI-17\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: US-NAVY-MRO\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-US-NAVY-MRO-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-NAVY-WI-17의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-US-NAVY-MRO-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-US-NAVY-MRO-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: QA fit-up 확인; 고객 입회 hold point 해제 후 작업.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"QA fit-up 확인\", \"고객 입회 hold point 해제 후 작업\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-US-NAVY-MRO-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Contract WI-17 수리작업 범위 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-US-NAVY-MRO\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Contract WI-17 수리작업 범위 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-US-NAVY-MRO-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-US-NAVY-MRO-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 NPS 4이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"NPS 4\"\n\n## Clause 8 — contract_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-CONTRACT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\nDEMO Contract WI-17은 가상 계약이다. 실제 NAVSEA/JFMM/DFARS/CMMC/ITAR/CUI 요구사항의 적용을 확정하지 않는다. 실제 계약과 자료 분류를 담당자가 검토해야 한다.\n\nBefore: 실제 계약 Work Item과 적용 문서 목록, 자료 취급 지침을 담당자에게 확인한다.\n\nDuring: 확인된 공개 DEMO 자료만 사용하며 미확인 계약 요건을 추정하지 않는다.\n\nAfter: 계약 적용성 검토 담당자와 확인 결과를 기록한다.\n\nStructured value: \"실제 계약 Work Item 및 기술자료 취급 조건은 담당 Engineer/계약팀 확인 필요\"",
+      "score": 0.2166120882168854,
+      "metadata": {
+        "requirement_id": "DEMO-US-NAVY-MRO-MATERIAL-B",
+        "title": "US-NAVY-MRO material_grade (가상)",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "weld",
+          "pipe"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "material_grade",
+        "document_type": "SOP",
+        "source_document": "DEMO-NAVY-WI-17",
+        "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+        "source_clause": "6",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-NAVY-WI-17.md",
+        "checksum": "149cbececc6dabd7c03c753512dea5977efd19e2bed870265f7ec99a9cb61310",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "570ba4e7-0cee-4f28-9464-ac0145666674",
+      "requirement_id": "DEMO-US-NAVY-MRO-PREHEAT-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-NAVY-WI-17\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: US-NAVY-MRO\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-US-NAVY-MRO-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-NAVY-WI-17의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-US-NAVY-MRO-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-US-NAVY-MRO-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: QA fit-up 확인; 고객 입회 hold point 해제 후 작업.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"QA fit-up 확인\", \"고객 입회 hold point 해제 후 작업\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-US-NAVY-MRO-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Contract WI-17 수리작업 범위 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-US-NAVY-MRO\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Contract WI-17 수리작업 범위 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-US-NAVY-MRO-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-US-NAVY-MRO-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 NPS 4이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"NPS 4\"\n\n## Clause 8 — contract_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-CONTRACT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\nDEMO Contract WI-17은 가상 계약이다. 실제 NAVSEA/JFMM/DFARS/CMMC/ITAR/CUI 요구사항의 적용을 확정하지 않는다. 실제 계약과 자료 분류를 담당자가 검토해야 한다.\n\nBefore: 실제 계약 Work Item과 적용 문서 목록, 자료 취급 지침을 담당자에게 확인한다.\n\nDuring: 확인된 공개 DEMO 자료만 사용하며 미확인 계약 요건을 추정하지 않는다.\n\nAfter: 계약 적용성 검토 담당자와 확인 결과를 기록한다.\n\nStructured value: \"실제 계약 Work Item 및 기술자료 취급 조건은 담당 Engineer/계약팀 확인 필요\"",
+      "score": 0.20682341806770135,
+      "metadata": {
+        "requirement_id": "DEMO-US-NAVY-MRO-PREHEAT-B",
+        "title": "US-NAVY-MRO preheat_temperature (가상)",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "weld"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "preheat_temperature",
+        "document_type": "SOP",
+        "source_document": "DEMO-NAVY-WI-17",
+        "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+        "source_clause": "1",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-NAVY-WI-17.md",
+        "checksum": "149cbececc6dabd7c03c753512dea5977efd19e2bed870265f7ec99a9cb61310",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "92b4b14a-f1f6-401b-a5f3-9f3bedd69efb",
+      "requirement_id": "DEMO-US-NAVY-MRO-CONTRACT-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-NAVY-WI-17\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: US-NAVY-MRO\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-US-NAVY-MRO-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-NAVY-WI-17의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-US-NAVY-MRO-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-US-NAVY-MRO-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: QA fit-up 확인; 고객 입회 hold point 해제 후 작업.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"QA fit-up 확인\", \"고객 입회 hold point 해제 후 작업\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-US-NAVY-MRO-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Contract WI-17 수리작업 범위 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-US-NAVY-MRO\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Contract WI-17 수리작업 범위 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-US-NAVY-MRO-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-US-NAVY-MRO-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 NPS 4이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"NPS 4\"\n\n## Clause 8 — contract_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-CONTRACT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\nDEMO Contract WI-17은 가상 계약이다. 실제 NAVSEA/JFMM/DFARS/CMMC/ITAR/CUI 요구사항의 적용을 확정하지 않는다. 실제 계약과 자료 분류를 담당자가 검토해야 한다.\n\nBefore: 실제 계약 Work Item과 적용 문서 목록, 자료 취급 지침을 담당자에게 확인한다.\n\nDuring: 확인된 공개 DEMO 자료만 사용하며 미확인 계약 요건을 추정하지 않는다.\n\nAfter: 계약 적용성 검토 담당자와 확인 결과를 기록한다.\n\nStructured value: \"실제 계약 Work Item 및 기술자료 취급 조건은 담당 Engineer/계약팀 확인 필요\"",
+      "score": 0.2059334443314504,
+      "metadata": {
+        "requirement_id": "DEMO-US-NAVY-MRO-CONTRACT-B",
+        "title": "US-NAVY-MRO contract_applicability (가상)",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "pipe",
+          "weld"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "contract_applicability",
+        "document_type": "SOP",
+        "source_document": "DEMO-NAVY-WI-17",
+        "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+        "source_clause": "8",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-NAVY-WI-17.md",
+        "checksum": "149cbececc6dabd7c03c753512dea5977efd19e2bed870265f7ec99a9cb61310",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "9ef68e6b-5b21-4dda-82f6-60285141e181",
+      "requirement_id": "DEMO-US-NAVY-MRO-WPS-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-NAVY-WI-17\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: US-NAVY-MRO\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-US-NAVY-MRO-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-NAVY-WI-17의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-US-NAVY-MRO-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-US-NAVY-MRO-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: QA fit-up 확인; 고객 입회 hold point 해제 후 작업.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"QA fit-up 확인\", \"고객 입회 hold point 해제 후 작업\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-US-NAVY-MRO-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Contract WI-17 수리작업 범위 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-US-NAVY-MRO\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Contract WI-17 수리작업 범위 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-US-NAVY-MRO-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-US-NAVY-MRO-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 NPS 4이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"NPS 4\"\n\n## Clause 8 — contract_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-CONTRACT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\nDEMO Contract WI-17은 가상 계약이다. 실제 NAVSEA/JFMM/DFARS/CMMC/ITAR/CUI 요구사항의 적용을 확정하지 않는다. 실제 계약과 자료 분류를 담당자가 검토해야 한다.\n\nBefore: 실제 계약 Work Item과 적용 문서 목록, 자료 취급 지침을 담당자에게 확인한다.\n\nDuring: 확인된 공개 DEMO 자료만 사용하며 미확인 계약 요건을 추정하지 않는다.\n\nAfter: 계약 적용성 검토 담당자와 확인 결과를 기록한다.\n\nStructured value: \"실제 계약 Work Item 및 기술자료 취급 조건은 담당 Engineer/계약팀 확인 필요\"",
+      "score": 0.20577640611070205,
+      "metadata": {
+        "requirement_id": "DEMO-US-NAVY-MRO-WPS-B",
+        "title": "US-NAVY-MRO wps_applicability (가상)",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "weld"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "wps_applicability",
+        "document_type": "SOP",
+        "source_document": "DEMO-NAVY-WI-17",
+        "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+        "source_clause": "5",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-NAVY-WI-17.md",
+        "checksum": "149cbececc6dabd7c03c753512dea5977efd19e2bed870265f7ec99a9cb61310",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "f4747388-fbef-4d1b-bf41-fa07c8a1e133",
+      "requirement_id": "DEMO-US-NAVY-MRO-NDT-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-NAVY-WI-17\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: US-NAVY-MRO\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-US-NAVY-MRO-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-NAVY-WI-17의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-US-NAVY-MRO-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-US-NAVY-MRO-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: QA fit-up 확인; 고객 입회 hold point 해제 후 작업.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"QA fit-up 확인\", \"고객 입회 hold point 해제 후 작업\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-US-NAVY-MRO-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"작업 대상별 검사 추적번호 + QA 승인 + 고객 인계 패키지\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Contract WI-17 수리작업 범위 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-US-NAVY-MRO\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Contract WI-17 수리작업 범위 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-US-NAVY-MRO-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-US-NAVY-MRO-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 NPS 4이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"NPS 4\"\n\n## Clause 8 — contract_applicability\n\nEvidence ID: DEMO-US-NAVY-MRO-CONTRACT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\nDEMO Contract WI-17은 가상 계약이다. 실제 NAVSEA/JFMM/DFARS/CMMC/ITAR/CUI 요구사항의 적용을 확정하지 않는다. 실제 계약과 자료 분류를 담당자가 검토해야 한다.\n\nBefore: 실제 계약 Work Item과 적용 문서 목록, 자료 취급 지침을 담당자에게 확인한다.\n\nDuring: 확인된 공개 DEMO 자료만 사용하며 미확인 계약 요건을 추정하지 않는다.\n\nAfter: 계약 적용성 검토 담당자와 확인 결과를 기록한다.\n\nStructured value: \"실제 계약 Work Item 및 기술자료 취급 조건은 담당 Engineer/계약팀 확인 필요\"",
+      "score": 0.2056455125498276,
+      "metadata": {
+        "requirement_id": "DEMO-US-NAVY-MRO-NDT-B",
+        "title": "US-NAVY-MRO inspection_extent (가상)",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "weld",
+          "pipe"
+        ],
+        "fuel": [
+          "diesel"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "inspection_extent",
+        "document_type": "SOP",
+        "source_document": "DEMO-NAVY-WI-17",
+        "source_url": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+        "source_clause": "2",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-NAVY-WI-17.md",
+        "checksum": "149cbececc6dabd7c03c753512dea5977efd19e2bed870265f7ec99a9cb61310",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "42e79ebf-21d2-48af-b014-fe60e8220c47",
+      "requirement_id": "PUB-NAVSEA-009-009-FY28",
+      "text": "SOURCE DOCUMENT:\n# NAVSEA Standard Item 009-009 — Process Control Procedure (PCP); provide and accomplish\n\nPUBLIC_PRIMARY — short paraphrase; applicability CONDITIONAL.\n\n계약이 이 Category II 항목을 호출하면 PCP 승인·착수통보·작업브리핑을 확인한다. 착수 후 기술변경은 영향받는 단계 진행 전에 SUPERVISOR 승인이 필요하다.\n\n적용 조건: 해당 Work Item의 Category II 호출 및 FY-28 채택 확인. 특수 선박·소형 craft 예외는 별도 검토.\n\n- Source: https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D\n- Clause: 3.2–3.3; 3.5–3.5.1\n- Page: Item pages 1–2 of 4; PDF pages 135–136\n- Version: FY-28; item dated 01 OCT 2025\n- Issue date: 2025-10-01\n- Contract/project effective date: UNVERIFIED\n- Verified: 2026-09-07",
+      "score": 0.1812813664855038,
+      "metadata": {
+        "requirement_id": "PUB-NAVSEA-009-009-FY28",
+        "title": "NAVSEA Standard Item 009-009 — Process Control Procedure (PCP); provide and accomplish",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "pipe",
+          "weld"
+        ],
+        "fuel": [
+          "*"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "process_control_procedure",
+        "document_type": "REGULATION",
+        "source_document": "NAVSEA-009-009-FY28",
+        "source_url": "https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D",
+        "source_clause": "3.2–3.3; 3.5–3.5.1",
+        "source_page": "Item pages 1–2 of 4; PDF pages 135–136",
+        "version": "FY-28; item dated 01 OCT 2025",
+        "effective_date": "UNVERIFIED",
+        "source_type": "PUBLIC_PRIMARY",
+        "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+        "review_status": "CONDITIONAL",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\public_summaries\\NAVSEA-009-009-FY28.md",
+        "checksum": "afee8c0c0ceffb2d5e2e9a232232060141543626d0b37fc71ea549693bdc7922",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "cb20bde9-93ad-4f10-83f9-f6ce9286f2d5",
+      "requirement_id": "PUB-DFARS-2522047021",
+      "text": "SOURCE DOCUMENT:\n# DFARS 252.204-7021 — Contractor Compliance With the CMMC Level Requirements\n\nPUBLIC_PRIMARY — short paraphrase; applicability CONDITIONAL.\n\n조항이 포함된 계약의 지정 CMMC 수준과 FCI/CUI 처리 시스템 범위를 확인한다. 고객이 US Navy라는 사실만으로 특정 인증수준을 결정하지 않는다.\n\n적용 조건: 계약별 CMMC 수준, 현재 적용 단계·waiver·deviation은 계약담당자 확인 대상. 보편적 의무나 인증판정 아님.\n\n- Source: https://www.acquisition.gov/dfars/252.204-7021-contractor-compliance-cybersecurity-maturity-model-certification-level-requirements.\n- Clause: (d)(1)(i)\n- Page: HTML (unpaginated)\n- Version: Clause NOV 2025; site DFARS Change 05/07/2026\n- Issue date: UNVERIFIED\n- Contract/project effective date: UNVERIFIED\n- Verified: 2026-09-07",
+      "score": 0.1060852370108811,
+      "metadata": {
+        "requirement_id": "PUB-DFARS-2522047021",
+        "title": "DFARS 252.204-7021 — Contractor Compliance With the CMMC Level Requirements",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "pipe",
+          "weld",
+          "valve",
+          "equipment"
+        ],
+        "fuel": [
+          "*"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "cmmc_contract_review",
+        "document_type": "REGULATION",
+        "source_document": "DFARS-2522047021",
+        "source_url": "https://www.acquisition.gov/dfars/252.204-7021-contractor-compliance-cybersecurity-maturity-model-certification-level-requirements.",
+        "source_clause": "(d)(1)(i)",
+        "source_page": "HTML (unpaginated)",
+        "version": "Clause NOV 2025; site DFARS Change 05/07/2026",
+        "effective_date": "UNVERIFIED",
+        "source_type": "PUBLIC_PRIMARY",
+        "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+        "review_status": "CONDITIONAL",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\public_summaries\\DFARS-2522047021.md",
+        "checksum": "6f34c1b37dfd36ebbcc905f6bd5d3373243730573cb82e8255ee2153bb1e3a40",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "ff819e83-a6f3-4940-888b-b29f04ffaf7a",
+      "requirement_id": "PUB-NAVSEA-009-004-FY28",
+      "text": "SOURCE DOCUMENT:\n# NAVSEA Standard Item 009-004 — Quality Management System; provide\n\nPUBLIC_PRIMARY — short paraphrase; applicability CONDITIONAL.\n\nFY-28를 해당 계약에 적용하는 경우 QMS를 문서화·유지하고 QMS Manual 및 지원 절차의 SUPERVISOR 검토·수락을 확인한다.\n\n적용 조건: 계약에 적용된 NAVSEA 회계연도·변경본과 계약 우선순위를 Engineer가 확인해야 함. 국가만으로 적용하지 않음.\n\n- Source: https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D\n- Clause: 3.1–3.2\n- Page: Item page 1 of 42; PDF page 24\n- Version: FY-28; item dated 01 OCT 2025\n- Issue date: 2025-10-01\n- Contract/project effective date: UNVERIFIED\n- Verified: 2026-09-07",
+      "score": 0.09570377199068425,
+      "metadata": {
+        "requirement_id": "PUB-NAVSEA-009-004-FY28",
+        "title": "NAVSEA Standard Item 009-004 — Quality Management System; provide",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "pipe",
+          "weld",
+          "valve"
+        ],
+        "fuel": [
+          "*"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "quality_management",
+        "document_type": "REGULATION",
+        "source_document": "NAVSEA-009-004-FY28",
+        "source_url": "https://www.navsea.navy.mil/Portals/103/Documents/SSRAC/NSI/FY28/FY28_NAVSEA_Standard_Item_Package%20x.pdf?ver=vIEgd2kP1ImrfxCwqi-A7A%3D%3D",
+        "source_clause": "3.1–3.2",
+        "source_page": "Item page 1 of 42; PDF page 24",
+        "version": "FY-28; item dated 01 OCT 2025",
+        "effective_date": "UNVERIFIED",
+        "source_type": "PUBLIC_PRIMARY",
+        "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+        "review_status": "CONDITIONAL",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\public_summaries\\NAVSEA-009-004-FY28.md",
+        "checksum": "b7b02b2466cb9e3f96c6250e88b495ee0d4c05926c32ac99bffd44b0aea13c30",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "d43491a7-6bd7-4af4-beea-0a194590d385",
+      "requirement_id": "PUB-DFARS-2522047012",
+      "text": "SOURCE DOCUMENT:\n# DFARS 252.204-7012 — Safeguarding Covered Defense Information and Cyber Incident Reporting\n\nPUBLIC_PRIMARY — short paraphrase; applicability CONDITIONAL.\n\n계약조항, covered defense information 및 이를 처리·저장·전송하는 시스템 범위를 확인하여 보호요건을 검토한다. 공개자료와 고객 국적만으로 CUI를 판정하지 않는다.\n\n적용 조건: 실제 계약의 조항·정보분류·적용 deviation 확인이 필요하며 본 MVP는 CUI를 취급하지 않음.\n\n- Source: https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting.\n- Clause: (a) covered defense information; (b)(2)\n- Page: HTML (unpaginated)\n- Version: Clause MAY 2024; site DFARS Change 05/07/2026\n- Issue date: UNVERIFIED\n- Contract/project effective date: UNVERIFIED\n- Verified: 2026-09-07",
+      "score": 0.08600330838907197,
+      "metadata": {
+        "requirement_id": "PUB-DFARS-2522047012",
+        "title": "DFARS 252.204-7012 — Safeguarding Covered Defense Information and Cyber Incident Reporting",
+        "profile_ids": [
+          "us-navy-mro"
+        ],
+        "object_types": [
+          "pipe",
+          "weld",
+          "valve",
+          "equipment"
+        ],
+        "fuel": [
+          "*"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "technical_data_handling_review",
+        "document_type": "REGULATION",
+        "source_document": "DFARS-2522047012",
+        "source_url": "https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting.",
+        "source_clause": "(a) covered defense information; (b)(2)",
+        "source_page": "HTML (unpaginated)",
+        "version": "Clause MAY 2024; site DFARS Change 05/07/2026",
+        "effective_date": "UNVERIFIED",
+        "source_type": "PUBLIC_PRIMARY",
+        "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+        "review_status": "CONDITIONAL",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\public_summaries\\DFARS-2522047012.md",
+        "checksum": "0c5a0c24f33d5e9d4471b7fd6a7824c236517217df0c5e97d07d631fe9187c13",
+        "parsing_method": "local_utf8"
+      }
+    }
+  ],
+  "analyzer_states": [
+    {
+      "analyzer_id": "engineering_mapping_analyzer",
+      "status": "COMPLETED",
+      "elapsed_ms": 8.797883987426758,
+      "started_at": 1788745977.913341,
+      "ended_at": 1788745977.922139,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "analyzer_id": "external_idea_analyzers",
+      "status": "COMPLETED",
+      "elapsed_ms": 8.294343948364258,
+      "started_at": 1788745977.9153461,
+      "ended_at": 1788745977.9236405,
+      "errors": [],
+      "warnings": [
+        "팀원 아이디어는 규격 근거가 아닙니다. Evidence 검증 전 확정 Guidance에 사용하지 마세요."
+      ]
+    },
+    {
+      "analyzer_id": "llamaindex_requirement_retriever",
+      "status": "COMPLETED",
+      "elapsed_ms": 226.32765769958496,
+      "started_at": 1788745977.9153461,
+      "ended_at": 1788745978.1416738,
+      "errors": [],
+      "warnings": [
+        "Offline retrieval uses deterministic concept hashing, not a trained semantic model; similarity is not engineering confidence.",
+        "Offline retrieval uses deterministic concept hashing, not a trained semantic model; similarity is not engineering confidence."
+      ]
+    },
+    {
+      "analyzer_id": "numeric_unit_analyzer",
+      "status": "COMPLETED",
+      "elapsed_ms": 6.487369537353516,
+      "started_at": 1788745977.9171531,
+      "ended_at": 1788745977.9236405,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "analyzer_id": "work_impact_analyzer",
+      "status": "COMPLETED",
+      "elapsed_ms": 3.6242008209228516,
+      "started_at": 1788745977.9200163,
+      "ended_at": 1788745977.9236405,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "worker_brief": {
+    "title": "Worker Difference Brief",
+    "disclaimer": "근거 기반 사전 작업 Difference Brief 초안 · 현장 승인 문서가 아닙니다.",
+    "summary": "WELD-301: 기존 적용 기준과 이번 프로젝트 기준을 비교했습니다. 차이 12건, 검토 대상 10건입니다. RED 및 검토 항목은 Engineer/QA 확인 후 진행 여부를 판단하세요.",
+    "hold_points": [
+      "고객 입회 hold point 해제 후 작업",
+      "Target WPS applicability 승인 후 용접 착수"
+    ],
+    "safety_ppe": [
+      "선택한 DEMO SOP와 현장 승인 절차 확인"
+    ],
+    "uncertainties": [
+      "BASELINE_CLAIM_NOT_BOUND_TO_PROFILE_EVIDENCE; DEMO 계약은 실제 계약 요건의 근거가 아닙니다. Work Item·자료 분류·적용 조항은 담당자 확인 필요.",
+      "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다.",
+      "Target 수치 변경은 Engineer/QA 승인 및 WPS hold point 확인 필요",
+      "WPS 복합 적용성 확인 필요: qualification",
+      "SOURCE_REVIEW:PUB-DFARS-2522047021:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-DFARS-2522047021; UNVERIFIED_EFFECTIVE_DATE:PUB-DFARS-2522047021",
+      "NO_CITATION: 검색된 원문 근거가 없습니다.",
+      "SOURCE_REVIEW:PUB-NAVSEA-009-009-FY28:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-NAVSEA-009-009-FY28; UNVERIFIED_EFFECTIVE_DATE:PUB-NAVSEA-009-009-FY28",
+      "SOURCE_REVIEW:PUB-NAVSEA-009-004-FY28:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-NAVSEA-009-004-FY28; UNVERIFIED_EFFECTIVE_DATE:PUB-NAVSEA-009-004-FY28",
+      "SOURCE_REVIEW:PUB-DFARS-2522047012:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-DFARS-2522047012; UNVERIFIED_EFFECTIVE_DATE:PUB-DFARS-2522047012",
+      "SOURCE_REVIEW:PUB-NAVSEA-009-012-FY28:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-NAVSEA-009-012-FY28; UNVERIFIED_EFFECTIVE_DATE:PUB-NAVSEA-009-012-FY28"
+    ],
+    "llm_provider": "offline"
+  },
+  "counts": {
+    "SAME": 1,
+    "CHANGED": 5,
+    "NEW": 7,
+    "REMOVED": 0,
+    "REVIEW": 10
+  },
+  "reviews": [
+    {
+      "review_id": "a06d46b5-b908-4b07-a400-90e2604d927e",
+      "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+      "object_id": "WELD-301",
+      "difference_id": "DIFF-fe65106849ad69e3",
+      "reason": "BASELINE_CLAIM_NOT_BOUND_TO_PROFILE_EVIDENCE; DEMO 계약은 실제 계약 요건의 근거가 아닙니다. Work Item·자료 분류·적용 조항은 담당자 확인 필요.",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "754863fe-007c-4c70-9ba6-fbd25670bc3a",
+      "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+      "object_id": "WELD-301",
+      "difference_id": "DIFF-7bdb827e11e8b58a",
+      "reason": "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다.",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "4414598a-787b-48a3-93f7-e767f5dfddfd",
+      "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+      "object_id": "WELD-301",
+      "difference_id": "DIFF-c7c3d17aafb9381e",
+      "reason": "Target 수치 변경은 Engineer/QA 승인 및 WPS hold point 확인 필요",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "fc139b19-0545-492b-96be-95e501ae4186",
+      "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+      "object_id": "WELD-301",
+      "difference_id": "DIFF-c782325ebf5a5b7e",
+      "reason": "WPS 복합 적용성 확인 필요: qualification",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "f8bce441-49fc-45d8-aee9-4cf8aabf3951",
+      "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+      "object_id": "WELD-301",
+      "difference_id": "PUBLIC-7066b1f971e0",
+      "reason": "SOURCE_REVIEW:PUB-DFARS-2522047021:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-DFARS-2522047021; UNVERIFIED_EFFECTIVE_DATE:PUB-DFARS-2522047021",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "26825d09-8a2a-4e15-a633-9c56f9ecf2c8",
+      "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+      "object_id": "WELD-301",
+      "difference_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16-plugin-checklist",
+      "reason": "NO_CITATION: 검색된 원문 근거가 없습니다.",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "d2f36334-6e48-481e-82fa-590b32c7ad57",
+      "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+      "object_id": "WELD-301",
+      "difference_id": "PUBLIC-658361abcd37",
+      "reason": "SOURCE_REVIEW:PUB-NAVSEA-009-009-FY28:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-NAVSEA-009-009-FY28; UNVERIFIED_EFFECTIVE_DATE:PUB-NAVSEA-009-009-FY28",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "7ec5beed-215c-4deb-ad87-3c41fed73350",
+      "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+      "object_id": "WELD-301",
+      "difference_id": "PUBLIC-40655ea508a5",
+      "reason": "SOURCE_REVIEW:PUB-NAVSEA-009-004-FY28:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-NAVSEA-009-004-FY28; UNVERIFIED_EFFECTIVE_DATE:PUB-NAVSEA-009-004-FY28",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "6a44d505-c58d-4bb3-b4b1-c44622c9269f",
+      "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+      "object_id": "WELD-301",
+      "difference_id": "PUBLIC-98d28482c151",
+      "reason": "SOURCE_REVIEW:PUB-DFARS-2522047012:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-DFARS-2522047012; UNVERIFIED_EFFECTIVE_DATE:PUB-DFARS-2522047012",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "d06477d4-d6a5-4987-aa99-bfdb6b5f6628",
+      "run_id": "09f4d663-ac3b-48ee-83e5-aadf5b6d6a16",
+      "object_id": "WELD-301",
+      "difference_id": "PUBLIC-3c9e4212e0bb",
+      "reason": "SOURCE_REVIEW:PUB-NAVSEA-009-012-FY28:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-NAVSEA-009-012-FY28; UNVERIFIED_EFFECTIVE_DATE:PUB-NAVSEA-009-012-FY28",
+      "status": "OPEN"
+    }
+  ],
+  "warnings": [
+    "Offline retrieval uses deterministic concept hashing, not a trained semantic model; similarity is not engineering confidence.",
+    "external:sample_checklist: 팀원 아이디어는 규격 근거가 아닙니다. Evidence 검증 전 확정 Guidance에 사용하지 마세요.",
+    "external:sample_checklist: 검증된 Requirement Card 및 source citation",
+    "external:sample_checklist: external claim quarantined"
+  ],
+  "created_at": "2026-09-07T01:52:58.145829Z",
+  "status": "REVIEW_REQUIRED"
+}

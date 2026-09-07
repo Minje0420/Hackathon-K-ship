@@ -1,0 +1,3635 @@
+{
+  "run_id": "aa0562fb-2527-4c1d-ac3c-a50ac0891f31",
+  "work_package_id": "WP-B",
+  "work_package_revision": "R1",
+  "object_id": "PIPE-101",
+  "work_scope_id": "SCOPE-B-PIPE",
+  "baseline_profile_id": "LNG-BASELINE",
+  "target_profile_id": "AMMONIA-TARGET",
+  "work_package": {
+    "work_package_id": "WP-B",
+    "title": "Scenario B — LNG → Ammonia extension",
+    "revision": "R1",
+    "status": "DEMO_DRAFT",
+    "project_context": {
+      "project_id": "DEMO-PROJECT-B",
+      "build_country": "KR",
+      "customer_country": "KR",
+      "company": "DEMO Yard A",
+      "customer": "DEMO Owner",
+      "ship_type": "COMMERCIAL",
+      "fuel": "AMMONIA",
+      "cargo": "N/A",
+      "flag": "KR",
+      "class_society": "KR (DEMO profile)",
+      "project_type": "NEW_BUILD",
+      "contract_or_work_item": "DEMO-AMMONIA-01",
+      "owner_spec": "DEMO-AMMONIA-SOP",
+      "yard_standard": "DEMO-LNG-SOP",
+      "reference_date": "2026-09-07"
+    },
+    "baseline_profile_id": "LNG-BASELINE",
+    "target_profile_id": "AMMONIA-TARGET",
+    "source_documents": [
+      {
+        "document_id": "DEMO-B-PID",
+        "document_type": "PID",
+        "title": "Scenario B P&ID extracted sample",
+        "revision": "A",
+        "source_uri": "data/documents/demo_mock/DEMO-B-PID.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:d4eba68057e09c675547d75fe0e8769381270a3834e6f61eb896a38f249333f0",
+        "verification_status": "VERIFIED"
+      },
+      {
+        "document_id": "DEMO-B-ISO",
+        "document_type": "PIPING_ISOMETRIC",
+        "title": "Scenario B Isometric extracted sample",
+        "revision": "A",
+        "source_uri": "data/documents/demo_mock/DEMO-B-ISO.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:ef016424380975769e515575bcd953130de50f7fe50799926e27ac94b7aabb98",
+        "verification_status": "VERIFIED"
+      },
+      {
+        "document_id": "DEMO-B-WPS",
+        "document_type": "WPS",
+        "title": "Scenario B Baseline WPS extracted sample",
+        "revision": "A",
+        "source_uri": "data/documents/demo_mock/DEMO-B-WPS.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:1a54644b2c17741efcfa1faf1c3f335793b1015b3801bddea4fd1bd465a628ba",
+        "verification_status": "VERIFIED"
+      },
+      {
+        "document_id": "DEMO-B-BOM",
+        "document_type": "BOM",
+        "title": "Scenario B BOM extracted sample",
+        "revision": "A",
+        "source_uri": "data/documents/demo_mock/DEMO-B-BOM.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:0c89df21e295083fa3d72fe0d993ba00307a13bda19f7078a2592f6071e9b569",
+        "verification_status": "VERIFIED"
+      },
+      {
+        "document_id": "DEMO-LNG-SOP",
+        "document_type": "SOP",
+        "title": "Baseline DEMO profile procedure",
+        "revision": "A",
+        "source_uri": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:37e1f1a181321c844ca3005cdcb3363f94912cdad87530e1a6e8e22bad33f6fc",
+        "verification_status": "VERIFIED"
+      },
+      {
+        "document_id": "DEMO-AMMONIA-SOP",
+        "document_type": "SOP",
+        "title": "Target DEMO profile procedure",
+        "revision": "B",
+        "source_uri": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+        "page_or_sheet": "1",
+        "extracted_at": "2026-09-07T00:00:00Z",
+        "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+        "source_type": "DEMO_MOCK",
+        "checksum": "sha256:3812cbd4dcdcdfcd66c9251bb5167a3bc61ad3daf564255ebcc96aadbdb2f5c9",
+        "verification_status": "VERIFIED"
+      }
+    ],
+    "ship_objects": [
+      {
+        "object_id": "WELD-301",
+        "object_type": "WELD",
+        "system": "FUEL_SUPPLY",
+        "tag": "WELD-301",
+        "line_id": "LINE-100",
+        "weld_id": "WELD-301",
+        "location": "폐위 연료준비실 / FUEL-01",
+        "connected_object_ids": [
+          "PIPE-101"
+        ],
+        "material": "DEMO-CS-A",
+        "dimensions": {
+          "nominal_size": "DN100",
+          "schedule": "40",
+          "outer_diameter": {
+            "value": 114.3,
+            "unit": "mm"
+          },
+          "wall_thickness": {
+            "value": 6.02,
+            "unit": "mm"
+          },
+          "thickness": {
+            "value": 6.02,
+            "unit": "mm"
+          }
+        },
+        "design_pressure": {
+          "value": 10.0,
+          "unit": "bar"
+        },
+        "design_temperature": {
+          "value": 40.0,
+          "unit": "degC"
+        },
+        "joint_type": "BUTT",
+        "work_scope_ids": [
+          "SCOPE-B-WELD"
+        ],
+        "source_links": [
+          "DEMO-B-PID",
+          "DEMO-B-ISO",
+          "DEMO-B-BOM"
+        ],
+        "field_provenance": {
+          "object_id": [
+            {
+              "document_id": "DEMO-B-PID",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Object ID",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "material": [
+            {
+              "document_id": "DEMO-B-BOM",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Material",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "dimensions": [
+            {
+              "document_id": "DEMO-B-ISO",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Dimensions",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "location": [
+            {
+              "document_id": "DEMO-B-ISO",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Location",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "design_pressure": [
+            {
+              "document_id": "DEMO-B-PID",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Design pressure",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ]
+        },
+        "entity_link_confidence": 0.99
+      },
+      {
+        "object_id": "PIPE-101",
+        "object_type": "PIPE",
+        "system": "FUEL_SUPPLY",
+        "tag": "PIPE-101",
+        "line_id": "LINE-100",
+        "weld_id": null,
+        "location": "폐위 연료준비실 / FUEL-01",
+        "connected_object_ids": [
+          "WELD-301"
+        ],
+        "material": "DEMO-CS-A",
+        "dimensions": {
+          "nominal_size": "DN100",
+          "schedule": "40",
+          "outer_diameter": {
+            "value": 114.3,
+            "unit": "mm"
+          },
+          "wall_thickness": {
+            "value": 6.02,
+            "unit": "mm"
+          },
+          "thickness": {
+            "value": 6.02,
+            "unit": "mm"
+          }
+        },
+        "design_pressure": {
+          "value": 10.0,
+          "unit": "bar"
+        },
+        "design_temperature": {
+          "value": 40.0,
+          "unit": "degC"
+        },
+        "joint_type": null,
+        "work_scope_ids": [
+          "SCOPE-B-PIPE"
+        ],
+        "source_links": [
+          "DEMO-B-PID",
+          "DEMO-B-ISO",
+          "DEMO-B-BOM"
+        ],
+        "field_provenance": {
+          "object_id": [
+            {
+              "document_id": "DEMO-B-PID",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Object ID",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "material": [
+            {
+              "document_id": "DEMO-B-BOM",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Material",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "dimensions": [
+            {
+              "document_id": "DEMO-B-ISO",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Dimensions",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "location": [
+            {
+              "document_id": "DEMO-B-ISO",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Location",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "design_pressure": [
+            {
+              "document_id": "DEMO-B-PID",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Design pressure",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ]
+        },
+        "entity_link_confidence": 0.99
+      },
+      {
+        "object_id": "DETECTOR-401",
+        "object_type": "DETECTOR",
+        "system": "FUEL_SUPPLY",
+        "tag": "DETECTOR-401",
+        "line_id": null,
+        "weld_id": null,
+        "location": "폐위 연료준비실 / FUEL-01",
+        "connected_object_ids": [
+          "PIPE-101"
+        ],
+        "material": "DEMO-SENSOR-HOUSING",
+        "dimensions": {
+          "detected_gas": "CH4"
+        },
+        "design_pressure": null,
+        "design_temperature": null,
+        "joint_type": null,
+        "work_scope_ids": [
+          "SCOPE-B-DETECTOR"
+        ],
+        "source_links": [
+          "DEMO-B-PID",
+          "DEMO-B-ISO",
+          "DEMO-B-BOM"
+        ],
+        "field_provenance": {
+          "object_id": [
+            {
+              "document_id": "DEMO-B-PID",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Object ID",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "material": [
+            {
+              "document_id": "DEMO-B-BOM",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Material",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "dimensions": [
+            {
+              "document_id": "DEMO-B-ISO",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Dimensions",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "location": [
+            {
+              "document_id": "DEMO-B-ISO",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Location",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "design_pressure": [
+            {
+              "document_id": "DEMO-B-PID",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Design pressure",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ]
+        },
+        "entity_link_confidence": 0.99
+      }
+    ],
+    "object_work_scopes": [
+      {
+        "work_scope_id": "SCOPE-B-WELD",
+        "object_ids": [
+          "WELD-301"
+        ],
+        "task_type": "WELDING",
+        "task_name": "가상 맞대기 용접",
+        "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+        "work_sequence": [
+          "문서 및 격리 상태 확인",
+          "fit-up 및 내부 확인",
+          "작업 수행",
+          "검사 및 기록 인계"
+        ],
+        "welding_process": "GTAW",
+        "wps_id": "DEMO-WPS-LNG-BASELINE",
+        "filler_metal": "DEMO-FILLER-A",
+        "shielding_gas": "Ar",
+        "current_range": {
+          "min": 90,
+          "max": 110,
+          "unit": "A"
+        },
+        "voltage_range": {
+          "min": 10,
+          "max": 12,
+          "unit": "V"
+        },
+        "travel_speed_range": {
+          "min": 80,
+          "max": 100,
+          "unit": "mm/min"
+        },
+        "preheat_temperature": {
+          "value": 40.0,
+          "unit": "degC"
+        },
+        "interpass_temperature": {
+          "value": 150.0,
+          "unit": "degC"
+        },
+        "welding_position": "2G",
+        "qualification_requirements": [
+          "DEMO Yard A 승인 조합"
+        ],
+        "inspection_methods": [
+          "VT",
+          "RT"
+        ],
+        "inspection_extent": {
+          "value": 10.0,
+          "unit": "percent"
+        },
+        "acceptance_criteria": [
+          "DEMO Baseline 절차의 승인 확인"
+        ],
+        "safety_requirements": [
+          "격리·작업허가 및 현장 위험성 평가 확인"
+        ],
+        "ppe_requirements": [
+          "선택된 Baseline DEMO SOP PPE 확인"
+        ],
+        "hold_points": [
+          "Yard 내부 fit-up 확인"
+        ],
+        "evidence_requirements": [
+          "작업일지",
+          "검사 성적서"
+        ],
+        "procedure_refs": [
+          "DEMO-B-WPS",
+          "DEMO-LNG-SOP"
+        ],
+        "field_provenance": {
+          "current_method": [
+            {
+              "document_id": "DEMO-LNG-SOP",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Procedure",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "inspection_extent": [
+            {
+              "document_id": "DEMO-LNG-SOP",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Inspection extent",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "welding_process": [
+            {
+              "document_id": "DEMO-B-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "welding_process",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "wps_id": [
+            {
+              "document_id": "DEMO-B-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "wps_id",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "filler_metal": [
+            {
+              "document_id": "DEMO-B-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "filler_metal",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "shielding_gas": [
+            {
+              "document_id": "DEMO-B-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "shielding_gas",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "preheat_temperature": [
+            {
+              "document_id": "DEMO-B-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "preheat_temperature",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "interpass_temperature": [
+            {
+              "document_id": "DEMO-B-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "interpass_temperature",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "welding_position": [
+            {
+              "document_id": "DEMO-B-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "welding_position",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "current_range": [
+            {
+              "document_id": "DEMO-B-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "current_range",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "voltage_range": [
+            {
+              "document_id": "DEMO-B-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "voltage_range",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "travel_speed_range": [
+            {
+              "document_id": "DEMO-B-WPS",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "travel_speed_range",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "work_scope_id": "SCOPE-B-PIPE",
+        "object_ids": [
+          "PIPE-101"
+        ],
+        "task_type": "INSTALLATION",
+        "task_name": "가상 배관 설치 및 검사",
+        "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+        "work_sequence": [
+          "문서 및 격리 상태 확인",
+          "fit-up 및 내부 확인",
+          "작업 수행",
+          "검사 및 기록 인계"
+        ],
+        "welding_process": null,
+        "wps_id": null,
+        "filler_metal": null,
+        "shielding_gas": null,
+        "current_range": null,
+        "voltage_range": null,
+        "travel_speed_range": null,
+        "preheat_temperature": null,
+        "interpass_temperature": null,
+        "welding_position": null,
+        "qualification_requirements": [
+          "DEMO Yard A 승인 조합"
+        ],
+        "inspection_methods": [
+          "VT",
+          "RT"
+        ],
+        "inspection_extent": {
+          "value": 10.0,
+          "unit": "percent"
+        },
+        "acceptance_criteria": [
+          "DEMO Baseline 절차의 승인 확인"
+        ],
+        "safety_requirements": [
+          "격리·작업허가 및 현장 위험성 평가 확인"
+        ],
+        "ppe_requirements": [
+          "선택된 Baseline DEMO SOP PPE 확인"
+        ],
+        "hold_points": [
+          "Yard 내부 fit-up 확인"
+        ],
+        "evidence_requirements": [
+          "작업일지",
+          "검사 성적서"
+        ],
+        "procedure_refs": [
+          "DEMO-LNG-SOP"
+        ],
+        "field_provenance": {
+          "current_method": [
+            {
+              "document_id": "DEMO-LNG-SOP",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Procedure",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "inspection_extent": [
+            {
+              "document_id": "DEMO-LNG-SOP",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Inspection extent",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "work_scope_id": "SCOPE-B-DETECTOR",
+        "object_ids": [
+          "DETECTOR-401"
+        ],
+        "task_type": "COMMISSIONING",
+        "task_name": "가상 검지기 기능 시험",
+        "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+        "work_sequence": [
+          "문서 및 격리 상태 확인",
+          "fit-up 및 내부 확인",
+          "작업 수행",
+          "검사 및 기록 인계"
+        ],
+        "welding_process": null,
+        "wps_id": null,
+        "filler_metal": null,
+        "shielding_gas": null,
+        "current_range": null,
+        "voltage_range": null,
+        "travel_speed_range": null,
+        "preheat_temperature": null,
+        "interpass_temperature": null,
+        "welding_position": null,
+        "qualification_requirements": [
+          "DEMO Yard A 승인 조합"
+        ],
+        "inspection_methods": [
+          "FUNCTION_TEST"
+        ],
+        "inspection_extent": null,
+        "acceptance_criteria": [
+          "DEMO Baseline 절차의 승인 확인"
+        ],
+        "safety_requirements": [
+          "격리·작업허가 및 현장 위험성 평가 확인"
+        ],
+        "ppe_requirements": [
+          "선택된 Baseline DEMO SOP PPE 확인"
+        ],
+        "hold_points": [
+          "Yard 내부 fit-up 확인"
+        ],
+        "evidence_requirements": [
+          "작업일지",
+          "검사 성적서"
+        ],
+        "procedure_refs": [
+          "DEMO-LNG-SOP"
+        ],
+        "field_provenance": {
+          "current_method": [
+            {
+              "document_id": "DEMO-LNG-SOP",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Procedure",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ],
+          "inspection_extent": [
+            {
+              "document_id": "DEMO-LNG-SOP",
+              "page_or_sheet": "1",
+              "table": "DEMO extracted table",
+              "field": "Inspection extent",
+              "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+              "confidence": 1.0
+            }
+          ]
+        }
+      }
+    ],
+    "planned_tasks": [
+      "Object별 Baseline/Target 변경사항 사전 검토",
+      "현장 Engineer/QA 승인 확인"
+    ],
+    "existing_work_sequence": [
+      "문서 확인",
+      "fit-up",
+      "작업 수행",
+      "검사",
+      "내부 QA 기록"
+    ],
+    "inspection_plan": [
+      "Baseline RT 10% (DEMO)",
+      "Target 절차 비교 후 Engineer 승인"
+    ],
+    "safety_requirements": [
+      "DEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.",
+      "승인된 생산 작업지시서가 아님"
+    ],
+    "created_at": "2026-09-07T00:00:00Z",
+    "updated_at": "2026-09-07T00:00:00Z",
+    "extraction_status": "DEMO_PREINTEGRATED",
+    "unresolved_source_conflicts": []
+  },
+  "current_object": {
+    "object_id": "PIPE-101",
+    "object_type": "PIPE",
+    "system": "FUEL_SUPPLY",
+    "tag": "PIPE-101",
+    "line_id": "LINE-100",
+    "weld_id": null,
+    "location": "폐위 연료준비실 / FUEL-01",
+    "connected_object_ids": [
+      "WELD-301"
+    ],
+    "material": "DEMO-CS-A",
+    "dimensions": {
+      "nominal_size": "DN100",
+      "schedule": "40",
+      "outer_diameter": {
+        "value": 114.3,
+        "unit": "mm"
+      },
+      "wall_thickness": {
+        "value": 6.02,
+        "unit": "mm"
+      },
+      "thickness": {
+        "value": 6.02,
+        "unit": "mm"
+      }
+    },
+    "design_pressure": {
+      "value": 10.0,
+      "unit": "bar"
+    },
+    "design_temperature": {
+      "value": 40.0,
+      "unit": "degC"
+    },
+    "joint_type": null,
+    "work_scope_ids": [
+      "SCOPE-B-PIPE"
+    ],
+    "source_links": [
+      "DEMO-B-PID",
+      "DEMO-B-ISO",
+      "DEMO-B-BOM"
+    ],
+    "field_provenance": {
+      "object_id": [
+        {
+          "document_id": "DEMO-B-PID",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Object ID",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "material": [
+        {
+          "document_id": "DEMO-B-BOM",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Material",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "dimensions": [
+        {
+          "document_id": "DEMO-B-ISO",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Dimensions",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "location": [
+        {
+          "document_id": "DEMO-B-ISO",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Location",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "design_pressure": [
+        {
+          "document_id": "DEMO-B-PID",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Design pressure",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "entity_link_confidence": 0.99
+  },
+  "work_scope": {
+    "work_scope_id": "SCOPE-B-PIPE",
+    "object_ids": [
+      "PIPE-101"
+    ],
+    "task_type": "INSTALLATION",
+    "task_name": "가상 배관 설치 및 검사",
+    "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+    "work_sequence": [
+      "문서 및 격리 상태 확인",
+      "fit-up 및 내부 확인",
+      "작업 수행",
+      "검사 및 기록 인계"
+    ],
+    "welding_process": null,
+    "wps_id": null,
+    "filler_metal": null,
+    "shielding_gas": null,
+    "current_range": null,
+    "voltage_range": null,
+    "travel_speed_range": null,
+    "preheat_temperature": null,
+    "interpass_temperature": null,
+    "welding_position": null,
+    "qualification_requirements": [
+      "DEMO Yard A 승인 조합"
+    ],
+    "inspection_methods": [
+      "VT",
+      "RT"
+    ],
+    "inspection_extent": {
+      "value": 10.0,
+      "unit": "percent"
+    },
+    "acceptance_criteria": [
+      "DEMO Baseline 절차의 승인 확인"
+    ],
+    "safety_requirements": [
+      "격리·작업허가 및 현장 위험성 평가 확인"
+    ],
+    "ppe_requirements": [
+      "선택된 Baseline DEMO SOP PPE 확인"
+    ],
+    "hold_points": [
+      "Yard 내부 fit-up 확인"
+    ],
+    "evidence_requirements": [
+      "작업일지",
+      "검사 성적서"
+    ],
+    "procedure_refs": [
+      "DEMO-LNG-SOP"
+    ],
+    "field_provenance": {
+      "current_method": [
+        {
+          "document_id": "DEMO-LNG-SOP",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Procedure",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "inspection_extent": [
+        {
+          "document_id": "DEMO-LNG-SOP",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Inspection extent",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "baseline_profile": {
+    "profile_id": "LNG-BASELINE",
+    "name": "LNG Project / Yard A / approved Baseline A",
+    "profile_role": "BASELINE",
+    "display_label": "LNG Project / Yard A / approved Baseline A",
+    "applicable_context": {
+      "fuel": "LNG",
+      "project_type": "NEW_BUILD",
+      "ship_type": "COMMERCIAL",
+      "customer": "DEMO Owner",
+      "contract_or_work_item": "DEMO-COMMERCIAL-01",
+      "explicit_selection_required": true
+    },
+    "standard_set": [
+      "DEMO-LNG-SOP",
+      "DEMO-MAPPING-01"
+    ],
+    "standard_precedence": [
+      "명시적 계약 적용성 확인",
+      "DEMO-LNG-SOP",
+      "DEMO Yard 절차"
+    ],
+    "unit_convention": {
+      "temperature": "degC",
+      "pressure": "bar",
+      "length": "mm"
+    },
+    "material_rules": {
+      "grade": {
+        "value": "DEMO-CS-A",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-MATERIAL-A"
+        ]
+      }
+    },
+    "pipe_size_rules": {
+      "nominal_size": {
+        "value": "DN100",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-SIZE-A"
+        ]
+      },
+      "schedule": {
+        "value": "40",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-SIZE-A"
+        ]
+      },
+      "outer_diameter": {
+        "value": 114.3,
+        "unit": "mm",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-SIZE-A"
+        ]
+      },
+      "wall_thickness": {
+        "value": 6.02,
+        "unit": "mm",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-SIZE-A"
+        ]
+      }
+    },
+    "welding_rules": {
+      "preheat_temperature": {
+        "value": 40,
+        "unit": "degC",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-PREHEAT-A"
+        ]
+      },
+      "wps": {
+        "id": "DEMO-WPS-LNG-BASELINE",
+        "base_material": "DEMO-CS-A",
+        "thickness_min": 3,
+        "thickness_max": 12,
+        "joint_type": "BUTT",
+        "position": "2G",
+        "process": "GTAW",
+        "filler": "DEMO-FILLER-A",
+        "gas": "Ar",
+        "qualification": "DEMO Yard A 승인 조합",
+        "inspection": "VT+RT",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-WPS-A"
+        ]
+      }
+    },
+    "inspection_rules": {
+      "extent": {
+        "value": 10,
+        "unit": "percent",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-NDT-A"
+        ]
+      },
+      "hold_points": {
+        "value": [
+          "Yard 내부 fit-up 확인"
+        ],
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-HOLD-A"
+        ]
+      },
+      "qa_records": {
+        "value": "Yard 내부 작업일지 및 NDT 성적서",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-QA-A"
+        ]
+      }
+    },
+    "safety_rules": {
+      "secondary_containment": {
+        "value": "DEMO LNG 배관 경로 및 기존 밀폐 상태 확인",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-CONTAIN-A"
+        ]
+      },
+      "gas_free": {
+        "value": "LNG 가연성 가스 및 산소 확인, 퍼지 승인",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-GASFREE-A"
+        ]
+      },
+      "ppe": {
+        "value": "LNG 작업 PPE 및 저온 노출 대응 확인",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-PPE-A"
+        ]
+      },
+      "gas_detection": {
+        "value": "CH4 검지기 기능 시험 및 LNG 경보 기록",
+        "evidence_ids": [
+          "DEMO-LNG-BASELINE-DETECTION-A"
+        ]
+      }
+    },
+    "approval_policy": {
+      "production_authority": false,
+      "red_requires_engineer_qa": true,
+      "approved_demo_revision": "A",
+      "source_type": "DEMO_MOCK"
+    },
+    "versions": {
+      "DEMO-LNG-SOP": "A"
+    },
+    "effective_dates": {
+      "DEMO-LNG-SOP": "2026-09-01"
+    }
+  },
+  "target_profile": {
+    "profile_id": "AMMONIA-TARGET",
+    "name": "Ammonia Project / DEMO fuel-system Target B",
+    "profile_role": "TARGET",
+    "display_label": "Ammonia Project / DEMO fuel-system Target B",
+    "applicable_context": {
+      "fuel": "AMMONIA",
+      "project_type": "NEW_BUILD",
+      "ship_type": "COMMERCIAL",
+      "customer": "DEMO Owner",
+      "contract_or_work_item": "DEMO-AMMONIA-01",
+      "explicit_selection_required": true
+    },
+    "standard_set": [
+      "DEMO-AMMONIA-SOP",
+      "DEMO-MAPPING-01"
+    ],
+    "standard_precedence": [
+      "명시적 계약 적용성 확인",
+      "DEMO-AMMONIA-SOP",
+      "DEMO Yard 절차"
+    ],
+    "unit_convention": {
+      "temperature": "degC",
+      "pressure": "bar",
+      "length": "mm"
+    },
+    "material_rules": {
+      "grade": {
+        "value": "DEMO-CS-A",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-MATERIAL-B"
+        ]
+      }
+    },
+    "pipe_size_rules": {
+      "nominal_size": {
+        "value": "DN100",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-SIZE-B"
+        ]
+      },
+      "schedule": {
+        "value": "40",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-SIZE-B"
+        ]
+      },
+      "outer_diameter": {
+        "value": 114.3,
+        "unit": "mm",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-SIZE-B"
+        ]
+      },
+      "wall_thickness": {
+        "value": 6.02,
+        "unit": "mm",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-SIZE-B"
+        ]
+      }
+    },
+    "welding_rules": {
+      "preheat_temperature": {
+        "value": 65,
+        "unit": "degC",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-PREHEAT-B"
+        ]
+      },
+      "wps": {
+        "id": "DEMO-WPS-AMMONIA-TARGET",
+        "base_material": "DEMO-CS-A",
+        "thickness_min": 3,
+        "thickness_max": 12,
+        "joint_type": "BUTT",
+        "position": "2G",
+        "process": "GTAW",
+        "filler": "DEMO-FILLER-A",
+        "gas": "Ar",
+        "qualification": "DEMO ammonia service 적용성 승인",
+        "inspection": "VT+RT",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-WPS-B"
+        ]
+      }
+    },
+    "inspection_rules": {
+      "extent": {
+        "value": 100,
+        "unit": "percent",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-NDT-B"
+        ]
+      },
+      "hold_points": {
+        "value": [
+          "독성가스 대응 준비 및 QA hold 해제"
+        ],
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-HOLD-B"
+        ]
+      },
+      "qa_records": {
+        "value": "누설·가스검지·차단 연동 기록 + QA 인계",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-QA-B"
+        ]
+      }
+    },
+    "safety_rules": {
+      "secondary_containment": {
+        "value": "폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-CONTAIN-B"
+        ]
+      },
+      "gas_free": {
+        "value": "암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-GASFREE-B"
+        ]
+      },
+      "ppe": {
+        "value": "암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-PPE-B"
+        ]
+      },
+      "gas_detection": {
+        "value": "NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인",
+        "evidence_ids": [
+          "DEMO-AMMONIA-TARGET-DETECTION-B"
+        ]
+      }
+    },
+    "approval_policy": {
+      "production_authority": false,
+      "red_requires_engineer_qa": true,
+      "approved_demo_revision": "B",
+      "source_type": "DEMO_MOCK"
+    },
+    "versions": {
+      "DEMO-AMMONIA-SOP": "B"
+    },
+    "effective_dates": {
+      "DEMO-AMMONIA-SOP": "2026-09-01"
+    }
+  },
+  "differences": [
+    {
+      "difference_id": "DIFF-622058074d068a49",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "gas_free",
+      "baseline_value_or_requirement": "LNG 가연성 가스 및 산소 확인, 퍼지 승인",
+      "target_value_or_requirement": "암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인",
+      "difference_summary": "gas_free: LNG 가연성 가스 및 산소 확인, 퍼지 승인 → 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인",
+      "why_it_matters": "가상 작업 전 확인 항목: 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.",
+      "decision_status": "CHANGED_REQUIREMENT",
+      "change_kind": "CHANGED",
+      "severity": "RED",
+      "worker_impact": "승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.",
+      "before_during_after_actions": {
+        "before": [
+          "승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다."
+        ],
+        "during": [
+          "승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다."
+        ],
+        "after": [
+          "가스 측정 기록과 격리 해제 인계를 확인한다."
+        ]
+      },
+      "required_evidence": [
+        "가스 측정 기록과 격리 해제 인계를 확인한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-LNG-BASELINE-GASFREE-A",
+          "source_document": "DEMO-LNG-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+          "source_clause": "9",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-AMMONIA-TARGET-GASFREE-B",
+          "source_document": "DEMO-AMMONIA-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+          "source_clause": "9",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.55,
+      "analyzer_contributions": [
+        "work_impact_analyzer"
+      ],
+      "human_review_reason": "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다."
+    },
+    {
+      "difference_id": "DIFF-397edb65a2386ed7",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "hold_points",
+      "baseline_value_or_requirement": [
+        "Yard 내부 fit-up 확인"
+      ],
+      "target_value_or_requirement": [
+        "독성가스 대응 준비 및 QA hold 해제"
+      ],
+      "difference_summary": "hold_points: Yard 내부 fit-up 확인 → 독성가스 대응 준비 및 QA hold 해제",
+      "why_it_matters": "가상 승인 단계: 독성가스 대응 준비 및 QA hold 해제.",
+      "decision_status": "CHANGED_REQUIREMENT",
+      "change_kind": "CHANGED",
+      "severity": "RED",
+      "worker_impact": "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.",
+      "before_during_after_actions": {
+        "before": [
+          "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다."
+        ],
+        "during": [
+          "미해제 hold point에 도달하면 다음 단계로 진행하지 않는다."
+        ],
+        "after": [
+          "hold point 해제 기록을 작업 결과와 함께 인계한다."
+        ]
+      },
+      "required_evidence": [
+        "hold point 해제 기록을 작업 결과와 함께 인계한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-LNG-BASELINE-HOLD-A",
+          "source_document": "DEMO-LNG-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+          "source_clause": "3",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-AMMONIA-TARGET-HOLD-B",
+          "source_document": "DEMO-AMMONIA-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+          "source_clause": "3",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.55,
+      "analyzer_contributions": [
+        "work_impact_analyzer"
+      ],
+      "human_review_reason": "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다."
+    },
+    {
+      "difference_id": "DIFF-fa8dba0edbcb1c3d",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "ppe",
+      "baseline_value_or_requirement": "LNG 작업 PPE 및 저온 노출 대응 확인",
+      "target_value_or_requirement": "암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인",
+      "difference_summary": "ppe: LNG 작업 PPE 및 저온 노출 대응 확인 → 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인",
+      "why_it_matters": "가상 안전 점검: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.",
+      "decision_status": "CHANGED_REQUIREMENT",
+      "change_kind": "CHANGED",
+      "severity": "RED",
+      "worker_impact": "암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다.",
+      "before_during_after_actions": {
+        "before": [
+          "암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다."
+        ],
+        "during": [
+          "승인된 PPE를 유지하며 비상 접근 경로를 확보한다."
+        ],
+        "after": [
+          "안전 점검 기록과 사용 장비 상태를 인계한다."
+        ]
+      },
+      "required_evidence": [
+        "안전 점검 기록과 사용 장비 상태를 인계한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-LNG-BASELINE-PPE-A",
+          "source_document": "DEMO-LNG-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+          "source_clause": "10",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-AMMONIA-TARGET-PPE-B",
+          "source_document": "DEMO-AMMONIA-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+          "source_clause": "10",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.55,
+      "analyzer_contributions": [
+        "work_impact_analyzer"
+      ],
+      "human_review_reason": "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다."
+    },
+    {
+      "difference_id": "DIFF-fccdba608aa383bc",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "secondary_containment",
+      "baseline_value_or_requirement": "DEMO LNG 배관 경로 및 기존 밀폐 상태 확인",
+      "target_value_or_requirement": "폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인",
+      "difference_summary": "secondary_containment: DEMO LNG 배관 경로 및 기존 밀폐 상태 확인 → 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인",
+      "why_it_matters": "가상 연료계통 SOP의 배관 경로 확인: 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.",
+      "decision_status": "CHANGED_REQUIREMENT",
+      "change_kind": "CHANGED",
+      "severity": "RED",
+      "worker_impact": "배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.",
+      "before_during_after_actions": {
+        "before": [
+          "배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다."
+        ],
+        "during": [
+          "승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다."
+        ],
+        "after": [
+          "밀폐·환기 연결 검사 기록과 QA 확인을 인계한다."
+        ]
+      },
+      "required_evidence": [
+        "밀폐·환기 연결 검사 기록과 QA 확인을 인계한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-LNG-BASELINE-CONTAIN-A",
+          "source_document": "DEMO-LNG-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+          "source_clause": "8",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-AMMONIA-TARGET-CONTAIN-B",
+          "source_document": "DEMO-AMMONIA-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+          "source_clause": "8",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.55,
+      "analyzer_contributions": [
+        "work_impact_analyzer"
+      ],
+      "human_review_reason": "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다."
+    },
+    {
+      "difference_id": "aa0562fb-2527-4c1d-ac3c-a50ac0891f31-plugin-checklist",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "external_review:TEAM_HANDOVER_CHECKLIST_IDEA",
+      "baseline_value_or_requirement": "검증된 Baseline 확인 필요",
+      "target_value_or_requirement": "검증된 Target 확인 필요",
+      "difference_summary": "확정되지 않은 차이 후보 — Engineer Review",
+      "why_it_matters": "근거 또는 적용조건이 충분하지 않아 작업 변경을 확정할 수 없습니다.",
+      "decision_status": "HUMAN_REVIEW_REQUIRED",
+      "change_kind": "NEW",
+      "severity": "YELLOW",
+      "worker_impact": "운영 조건 확정 전 Engineer/QA 검토가 필요합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "검증된 원문 조항·판본 및 적용성 승인"
+      ],
+      "source_citations": [],
+      "confidence": 0.25,
+      "analyzer_contributions": [
+        "external:sample_checklist"
+      ],
+      "human_review_reason": "NO_CITATION: 검색된 원문 근거가 없습니다."
+    },
+    {
+      "difference_id": "DIFF-619366b5918082be",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "inspection_extent",
+      "baseline_value_or_requirement": {
+        "value": 10,
+        "unit": "percent"
+      },
+      "target_value_or_requirement": {
+        "value": 100,
+        "unit": "percent"
+      },
+      "difference_summary": "inspection_extent: 10 percent → 100 percent (차이 +90 percent, 허용오차 0.0001)",
+      "why_it_matters": "가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.",
+      "decision_status": "CHANGED_REQUIREMENT",
+      "change_kind": "CHANGED",
+      "severity": "YELLOW",
+      "worker_impact": "작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.",
+      "before_during_after_actions": {
+        "before": [
+          "작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다."
+        ],
+        "during": [
+          "승인된 검사 절차와 대상 식별자를 유지한다."
+        ],
+        "after": [
+          "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다."
+        ]
+      },
+      "required_evidence": [
+        "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-LNG-BASELINE-NDT-A",
+          "source_document": "DEMO-LNG-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+          "source_clause": "2",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-AMMONIA-TARGET-NDT-B",
+          "source_document": "DEMO-AMMONIA-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+          "source_clause": "2",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.98,
+      "analyzer_contributions": [
+        "numeric_unit_analyzer"
+      ],
+      "human_review_reason": null
+    },
+    {
+      "difference_id": "DIFF-bda32512dcce1f0a",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "qa_records",
+      "baseline_value_or_requirement": "Yard 내부 작업일지 및 NDT 성적서",
+      "target_value_or_requirement": "누설·가스검지·차단 연동 기록 + QA 인계",
+      "difference_summary": "qa_records: Yard 내부 작업일지 및 NDT 성적서 → 누설·가스검지·차단 연동 기록 + QA 인계",
+      "why_it_matters": "가상 프로젝트의 완료 증빙은 '누설·가스검지·차단 연동 기록 + QA 인계'이다.",
+      "decision_status": "CHANGED_REQUIREMENT",
+      "change_kind": "CHANGED",
+      "severity": "YELLOW",
+      "worker_impact": "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.",
+      "before_during_after_actions": {
+        "before": [
+          "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다."
+        ],
+        "during": [
+          "각 작업과 검사 결과를 동일한 Object ID로 기록한다."
+        ],
+        "after": [
+          "누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다."
+        ]
+      },
+      "required_evidence": [
+        "누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-LNG-BASELINE-QA-A",
+          "source_document": "DEMO-LNG-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+          "source_clause": "4",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-AMMONIA-TARGET-QA-B",
+          "source_document": "DEMO-AMMONIA-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+          "source_clause": "4",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.98,
+      "analyzer_contributions": [
+        "work_impact_analyzer"
+      ],
+      "human_review_reason": null
+    },
+    {
+      "difference_id": "PUBLIC-a7bf76d469cc",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "secondary_enclosure_review",
+      "baseline_value_or_requirement": "기존 승인 Profile의 적용 문서",
+      "target_value_or_requirement": "해당 공개문서의 계약/설계 적용성 확인 필요",
+      "difference_summary": "공개 근거의 적용 여부를 추가 검토합니다.",
+      "why_it_matters": "기관구역 밖 연료배관의 이차 격납과 검지 구성을 검토한다. 연료준비실·탱크연결구역 예외 및 Administration이 수락하는 동등설계를 함께 확인한다.",
+      "decision_status": "HUMAN_REVIEW_REQUIRED",
+      "change_kind": "NEW",
+      "severity": "YELLOW",
+      "worker_impact": "원문을 바탕으로 적용조건을 Engineer에게 확인합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "계약 또는 기국/선급 적용성 확인"
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "PUB-IMO-AMMONIA-ENCLOSURE",
+          "source_document": "IMO-AMMONIA-ENCLOSURE",
+          "source_url": "https://futurefuels.imo.org/wp-content/uploads/2025/10/MSC.1-Circ.1687-Interim-Guidelines-For-The-Safety-Of-Ships-Using-Ammonia-As-Fuel-Secretariat.pdf",
+          "source_clause": "9.5.1–9.5.3",
+          "source_page": "Annex page 26; PDF page 28",
+          "version": "MSC.1/Circ.1687; 26 February 2025",
+          "effective_date": null,
+          "source_type": "PUBLIC_PRIMARY",
+          "review_status": "CONDITIONAL"
+        }
+      ],
+      "confidence": 0.45,
+      "analyzer_contributions": [
+        "llamaindex_requirement_retriever"
+      ],
+      "human_review_reason": "SOURCE_REVIEW:PUB-IMO-AMMONIA-ENCLOSURE:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-IMO-AMMONIA-ENCLOSURE; UNVERIFIED_EFFECTIVE_DATE:PUB-IMO-AMMONIA-ENCLOSURE"
+    },
+    {
+      "difference_id": "PUBLIC-185ce5dba2f9",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "toxic_detection_review",
+      "baseline_value_or_requirement": "기존 승인 Profile의 적용 문서",
+      "target_value_or_requirement": "해당 공개문서의 계약/설계 적용성 확인 필요",
+      "difference_summary": "공개 근거의 적용 여부를 추가 검토합니다.",
+      "why_it_matters": "관련 구역과 이차 격납의 고정식 검지기를 검토한다. 개수·위치는 공간·환기·가스분산 및 voting 조건으로 정하며 승인 설계와 시험기준을 확인한다.",
+      "decision_status": "HUMAN_REVIEW_REQUIRED",
+      "change_kind": "NEW",
+      "severity": "YELLOW",
+      "worker_impact": "원문을 바탕으로 적용조건을 Engineer에게 확인합니다.",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer/QA에게 근거와 적용 조건을 확인받으세요."
+        ],
+        "during": [
+          "검토 중인 변경 조건으로 작업을 진행하지 마세요."
+        ],
+        "after": [
+          "검토 결과와 승인 문서 참조를 기록하세요."
+        ]
+      },
+      "required_evidence": [
+        "계약 또는 기국/선급 적용성 확인"
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "PUB-IMO-AMMONIA-DETECTION",
+          "source_document": "IMO-AMMONIA-DETECTION",
+          "source_url": "https://futurefuels.imo.org/wp-content/uploads/2025/10/MSC.1-Circ.1687-Interim-Guidelines-For-The-Safety-Of-Ships-Using-Ammonia-As-Fuel-Secretariat.pdf",
+          "source_clause": "15.8.2–15.8.5",
+          "source_page": "Annex pages 34–35; PDF pages 36–37",
+          "version": "MSC.1/Circ.1687; 26 February 2025",
+          "effective_date": null,
+          "source_type": "PUBLIC_PRIMARY",
+          "review_status": "CONDITIONAL"
+        }
+      ],
+      "confidence": 0.45,
+      "analyzer_contributions": [
+        "llamaindex_requirement_retriever"
+      ],
+      "human_review_reason": "SOURCE_REVIEW:PUB-IMO-AMMONIA-DETECTION:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-IMO-AMMONIA-DETECTION; UNVERIFIED_EFFECTIVE_DATE:PUB-IMO-AMMONIA-DETECTION"
+    },
+    {
+      "difference_id": "DIFF-b170724c3c6c156c",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "material_grade",
+      "baseline_value_or_requirement": "DEMO-CS-A",
+      "target_value_or_requirement": "DEMO-CS-A",
+      "difference_summary": "재료 식별자 DEMO-CS-A → DEMO-CS-A. 식별자 일치는 서비스 적합성의 자동 승인이 아닙니다.",
+      "why_it_matters": "가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.",
+      "decision_status": "EQUIVALENT",
+      "change_kind": "SAME",
+      "severity": "GREEN",
+      "worker_impact": "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.",
+      "before_during_after_actions": {
+        "before": [
+          "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다."
+        ],
+        "during": [
+          "추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다."
+        ],
+        "after": [
+          "재료 식별 추적 기록과 승인 결과를 보관한다."
+        ]
+      },
+      "required_evidence": [
+        "재료 식별 추적 기록과 승인 결과를 보관한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-LNG-BASELINE-MATERIAL-A",
+          "source_document": "DEMO-LNG-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+          "source_clause": "6",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-AMMONIA-TARGET-MATERIAL-B",
+          "source_document": "DEMO-AMMONIA-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+          "source_clause": "6",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.98,
+      "analyzer_contributions": [
+        "engineering_mapping_analyzer"
+      ],
+      "human_review_reason": null
+    },
+    {
+      "difference_id": "DIFF-2e96af4c990fa8ea",
+      "work_package_id": "WP-B",
+      "object_id": "PIPE-101",
+      "work_scope_id": "SCOPE-B-PIPE",
+      "field_or_topic": "nominal_size",
+      "baseline_value_or_requirement": "DN100",
+      "target_value_or_requirement": "DN100",
+      "difference_summary": "호칭 DN100 → DN100. 판정 범위는 호칭뿐이며 Schedule·OD·두께·재료 동등성은 별도 확인.",
+      "why_it_matters": "가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.",
+      "decision_status": "EQUIVALENT",
+      "change_kind": "SAME",
+      "severity": "GREEN",
+      "worker_impact": "호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.",
+      "before_during_after_actions": {
+        "before": [
+          "호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다."
+        ],
+        "during": [
+          "호칭 크기만으로 다른 배관을 대체하지 않는다."
+        ],
+        "after": [
+          "치수 확인 기록을 Isometric과 연결한다."
+        ]
+      },
+      "required_evidence": [
+        "치수 확인 기록을 Isometric과 연결한다."
+      ],
+      "source_citations": [
+        {
+          "requirement_id": "DEMO-LNG-BASELINE-SIZE-A",
+          "source_document": "DEMO-LNG-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+          "source_clause": "7",
+          "source_page": "1",
+          "version": "A",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        },
+        {
+          "requirement_id": "DEMO-AMMONIA-TARGET-SIZE-B",
+          "source_document": "DEMO-AMMONIA-SOP",
+          "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+          "source_clause": "7",
+          "source_page": "1",
+          "version": "B",
+          "effective_date": "2026-09-01",
+          "source_type": "DEMO_MOCK",
+          "review_status": "VERIFIED"
+        }
+      ],
+      "confidence": 0.98,
+      "analyzer_contributions": [
+        "engineering_mapping_analyzer"
+      ],
+      "human_review_reason": null
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "DEMO-LNG-BASELINE-MATERIAL-A",
+      "title": "LNG-BASELINE material_grade (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "LNG-BASELINE"
+        ],
+        "fuel": "LNG"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.",
+      "worker_action": "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.",
+      "inspection_or_evidence": "재료 식별 추적 기록과 승인 결과를 보관한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-LNG-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+      "source_clause": "6",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "LNG-BASELINE"
+      ],
+      "topic": "material_grade",
+      "target_value": "DEMO-CS-A",
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다."
+        ],
+        "during": [
+          "추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다."
+        ],
+        "after": [
+          "재료 식별 추적 기록과 승인 결과를 보관한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-LNG-BASELINE-CONTAIN-A",
+      "title": "LNG-BASELINE secondary_containment (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "LNG-BASELINE"
+        ],
+        "fuel": "LNG"
+      },
+      "object_types": [
+        "PIPE"
+      ],
+      "condition": "PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요",
+      "requirement_text": "가상 연료계통 SOP의 배관 경로 확인: DEMO LNG 배관 경로 및 기존 밀폐 상태 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.",
+      "worker_action": "배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.",
+      "inspection_or_evidence": "밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-LNG-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+      "source_clause": "8",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "LNG-BASELINE"
+      ],
+      "topic": "secondary_containment",
+      "target_value": "DEMO LNG 배관 경로 및 기존 밀폐 상태 확인",
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다."
+        ],
+        "during": [
+          "승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다."
+        ],
+        "after": [
+          "밀폐·환기 연결 검사 기록과 QA 확인을 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-LNG-BASELINE-SIZE-A",
+      "title": "LNG-BASELINE nominal_size (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "LNG-BASELINE"
+        ],
+        "fuel": "LNG"
+      },
+      "object_types": [
+        "PIPE"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.",
+      "worker_action": "호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.",
+      "inspection_or_evidence": "치수 확인 기록을 Isometric과 연결한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-LNG-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+      "source_clause": "7",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "LNG-BASELINE"
+      ],
+      "topic": "nominal_size",
+      "target_value": "DN100",
+      "baseline_value": null,
+      "severity": "BLUE",
+      "before_during_after_actions": {
+        "before": [
+          "호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다."
+        ],
+        "during": [
+          "호칭 크기만으로 다른 배관을 대체하지 않는다."
+        ],
+        "after": [
+          "치수 확인 기록을 Isometric과 연결한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-LNG-BASELINE-PPE-A",
+      "title": "LNG-BASELINE ppe (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "LNG-BASELINE"
+        ],
+        "fuel": "LNG"
+      },
+      "object_types": [
+        "PIPE",
+        "WELD",
+        "DETECTOR"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 안전 점검: LNG 작업 PPE 및 저온 노출 대응 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.",
+      "worker_action": "LNG 작업 PPE 및 저온 노출 대응 확인 후 담당자의 착수 확인을 받는다.",
+      "inspection_or_evidence": "안전 점검 기록과 사용 장비 상태를 인계한다.",
+      "safety_or_ppe": "승인된 PPE를 유지하며 비상 접근 경로를 확보한다.",
+      "hold_point": null,
+      "source_document": "DEMO-LNG-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+      "source_clause": "10",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "LNG-BASELINE"
+      ],
+      "topic": "ppe",
+      "target_value": "LNG 작업 PPE 및 저온 노출 대응 확인",
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "LNG 작업 PPE 및 저온 노출 대응 확인 후 담당자의 착수 확인을 받는다."
+        ],
+        "during": [
+          "승인된 PPE를 유지하며 비상 접근 경로를 확보한다."
+        ],
+        "after": [
+          "안전 점검 기록과 사용 장비 상태를 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-LNG-BASELINE-HOLD-A",
+      "title": "LNG-BASELINE hold_points (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "LNG-BASELINE"
+        ],
+        "fuel": "LNG"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE",
+        "DETECTOR"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 승인 단계: Yard 내부 fit-up 확인.",
+      "worker_action": "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.",
+      "inspection_or_evidence": "hold point 해제 기록을 작업 결과와 함께 인계한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": "Yard 내부 fit-up 확인",
+      "source_document": "DEMO-LNG-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+      "source_clause": "3",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "LNG-BASELINE"
+      ],
+      "topic": "hold_points",
+      "target_value": [
+        "Yard 내부 fit-up 확인"
+      ],
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다."
+        ],
+        "during": [
+          "미해제 hold point에 도달하면 다음 단계로 진행하지 않는다."
+        ],
+        "after": [
+          "hold point 해제 기록을 작업 결과와 함께 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-LNG-BASELINE-NDT-A",
+      "title": "LNG-BASELINE inspection_extent (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "LNG-BASELINE"
+        ],
+        "fuel": "LNG"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.",
+      "worker_action": "작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.",
+      "inspection_or_evidence": "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-LNG-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+      "source_clause": "2",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "LNG-BASELINE"
+      ],
+      "topic": "inspection_extent",
+      "target_value": {
+        "value": 10,
+        "unit": "percent"
+      },
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다."
+        ],
+        "during": [
+          "승인된 검사 절차와 대상 식별자를 유지한다."
+        ],
+        "after": [
+          "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-LNG-BASELINE-GASFREE-A",
+      "title": "LNG-BASELINE gas_free (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "LNG-BASELINE"
+        ],
+        "fuel": "LNG"
+      },
+      "object_types": [
+        "PIPE",
+        "WELD"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 작업 전 확인 항목: LNG 가연성 가스 및 산소 확인, 퍼지 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.",
+      "worker_action": "승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.",
+      "inspection_or_evidence": "가스 측정 기록과 격리 해제 인계를 확인한다.",
+      "safety_or_ppe": "승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.",
+      "hold_point": "가스프리 승인",
+      "source_document": "DEMO-LNG-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+      "source_clause": "9",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "LNG-BASELINE"
+      ],
+      "topic": "gas_free",
+      "target_value": "LNG 가연성 가스 및 산소 확인, 퍼지 승인",
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다."
+        ],
+        "during": [
+          "승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다."
+        ],
+        "after": [
+          "가스 측정 기록과 격리 해제 인계를 확인한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-LNG-BASELINE-QA-A",
+      "title": "LNG-BASELINE qa_records (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "LNG-BASELINE"
+        ],
+        "fuel": "LNG"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE",
+        "DETECTOR"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.",
+      "worker_action": "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.",
+      "inspection_or_evidence": "Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-LNG-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+      "source_clause": "4",
+      "source_page": "1",
+      "version": "A",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "LNG-BASELINE"
+      ],
+      "topic": "qa_records",
+      "target_value": "Yard 내부 작업일지 및 NDT 성적서",
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다."
+        ],
+        "during": [
+          "각 작업과 검사 결과를 동일한 Object ID로 기록한다."
+        ],
+        "after": [
+          "Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-AMMONIA-TARGET-MATERIAL-B",
+      "title": "AMMONIA-TARGET material_grade (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "AMMONIA-TARGET"
+        ],
+        "fuel": "AMMONIA"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.",
+      "worker_action": "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.",
+      "inspection_or_evidence": "재료 식별 추적 기록과 승인 결과를 보관한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-AMMONIA-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+      "source_clause": "6",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "AMMONIA-TARGET"
+      ],
+      "topic": "material_grade",
+      "target_value": "DEMO-CS-A",
+      "baseline_value": null,
+      "severity": "RED",
+      "before_during_after_actions": {
+        "before": [
+          "MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다."
+        ],
+        "during": [
+          "추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다."
+        ],
+        "after": [
+          "재료 식별 추적 기록과 승인 결과를 보관한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-AMMONIA-TARGET-CONTAIN-B",
+      "title": "AMMONIA-TARGET secondary_containment (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "AMMONIA-TARGET"
+        ],
+        "fuel": "AMMONIA"
+      },
+      "object_types": [
+        "PIPE"
+      ],
+      "condition": "PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요",
+      "requirement_text": "가상 연료계통 SOP의 배관 경로 확인: 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.",
+      "worker_action": "배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.",
+      "inspection_or_evidence": "밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": "밀폐·환기 상태 QA 승인",
+      "source_document": "DEMO-AMMONIA-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+      "source_clause": "8",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "AMMONIA-TARGET"
+      ],
+      "topic": "secondary_containment",
+      "target_value": "폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인",
+      "baseline_value": null,
+      "severity": "RED",
+      "before_during_after_actions": {
+        "before": [
+          "배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다."
+        ],
+        "during": [
+          "승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다."
+        ],
+        "after": [
+          "밀폐·환기 연결 검사 기록과 QA 확인을 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-AMMONIA-TARGET-SIZE-B",
+      "title": "AMMONIA-TARGET nominal_size (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "AMMONIA-TARGET"
+        ],
+        "fuel": "AMMONIA"
+      },
+      "object_types": [
+        "PIPE"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.",
+      "worker_action": "호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.",
+      "inspection_or_evidence": "치수 확인 기록을 Isometric과 연결한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-AMMONIA-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+      "source_clause": "7",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "AMMONIA-TARGET"
+      ],
+      "topic": "nominal_size",
+      "target_value": "DN100",
+      "baseline_value": null,
+      "severity": "BLUE",
+      "before_during_after_actions": {
+        "before": [
+          "호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다."
+        ],
+        "during": [
+          "호칭 크기만으로 다른 배관을 대체하지 않는다."
+        ],
+        "after": [
+          "치수 확인 기록을 Isometric과 연결한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-AMMONIA-TARGET-PPE-B",
+      "title": "AMMONIA-TARGET ppe (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "AMMONIA-TARGET"
+        ],
+        "fuel": "AMMONIA"
+      },
+      "object_types": [
+        "PIPE",
+        "WELD",
+        "DETECTOR"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 안전 점검: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.",
+      "worker_action": "암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다.",
+      "inspection_or_evidence": "안전 점검 기록과 사용 장비 상태를 인계한다.",
+      "safety_or_ppe": "승인된 PPE를 유지하며 비상 접근 경로를 확보한다.",
+      "hold_point": null,
+      "source_document": "DEMO-AMMONIA-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+      "source_clause": "10",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "AMMONIA-TARGET"
+      ],
+      "topic": "ppe",
+      "target_value": "암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인",
+      "baseline_value": null,
+      "severity": "RED",
+      "before_during_after_actions": {
+        "before": [
+          "암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다."
+        ],
+        "during": [
+          "승인된 PPE를 유지하며 비상 접근 경로를 확보한다."
+        ],
+        "after": [
+          "안전 점검 기록과 사용 장비 상태를 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-AMMONIA-TARGET-NDT-B",
+      "title": "AMMONIA-TARGET inspection_extent (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "AMMONIA-TARGET"
+        ],
+        "fuel": "AMMONIA"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.",
+      "worker_action": "작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.",
+      "inspection_or_evidence": "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-AMMONIA-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+      "source_clause": "2",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "AMMONIA-TARGET"
+      ],
+      "topic": "inspection_extent",
+      "target_value": {
+        "value": 100,
+        "unit": "percent"
+      },
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다."
+        ],
+        "during": [
+          "승인된 검사 절차와 대상 식별자를 유지한다."
+        ],
+        "after": [
+          "RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-AMMONIA-TARGET-HOLD-B",
+      "title": "AMMONIA-TARGET hold_points (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "AMMONIA-TARGET"
+        ],
+        "fuel": "AMMONIA"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE",
+        "DETECTOR"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 승인 단계: 독성가스 대응 준비 및 QA hold 해제.",
+      "worker_action": "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.",
+      "inspection_or_evidence": "hold point 해제 기록을 작업 결과와 함께 인계한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": "독성가스 대응 준비 및 QA hold 해제",
+      "source_document": "DEMO-AMMONIA-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+      "source_clause": "3",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "AMMONIA-TARGET"
+      ],
+      "topic": "hold_points",
+      "target_value": [
+        "독성가스 대응 준비 및 QA hold 해제"
+      ],
+      "baseline_value": null,
+      "severity": "RED",
+      "before_during_after_actions": {
+        "before": [
+          "착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다."
+        ],
+        "during": [
+          "미해제 hold point에 도달하면 다음 단계로 진행하지 않는다."
+        ],
+        "after": [
+          "hold point 해제 기록을 작업 결과와 함께 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-AMMONIA-TARGET-GASFREE-B",
+      "title": "AMMONIA-TARGET gas_free (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "AMMONIA-TARGET"
+        ],
+        "fuel": "AMMONIA"
+      },
+      "object_types": [
+        "PIPE",
+        "WELD"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 작업 전 확인 항목: 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.",
+      "worker_action": "승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.",
+      "inspection_or_evidence": "가스 측정 기록과 격리 해제 인계를 확인한다.",
+      "safety_or_ppe": "승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.",
+      "hold_point": "가스프리 승인",
+      "source_document": "DEMO-AMMONIA-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+      "source_clause": "9",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "AMMONIA-TARGET"
+      ],
+      "topic": "gas_free",
+      "target_value": "암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인",
+      "baseline_value": null,
+      "severity": "RED",
+      "before_during_after_actions": {
+        "before": [
+          "승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다."
+        ],
+        "during": [
+          "승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다."
+        ],
+        "after": [
+          "가스 측정 기록과 격리 해제 인계를 확인한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "DEMO-AMMONIA-TARGET-QA-B",
+      "title": "AMMONIA-TARGET qa_records (가상)",
+      "applicable_context": {
+        "profile_ids": [
+          "AMMONIA-TARGET"
+        ],
+        "fuel": "AMMONIA"
+      },
+      "object_types": [
+        "WELD",
+        "PIPE",
+        "DETECTOR"
+      ],
+      "condition": "선택된 가상 프로젝트와 해당 작업 대상에 한함",
+      "requirement_text": "가상 프로젝트의 완료 증빙은 '누설·가스검지·차단 연동 기록 + QA 인계'이다.",
+      "worker_action": "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.",
+      "inspection_or_evidence": "누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다.",
+      "safety_or_ppe": "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "hold_point": null,
+      "source_document": "DEMO-AMMONIA-SOP",
+      "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+      "source_clause": "4",
+      "source_page": "1",
+      "version": "B",
+      "effective_date": "2026-09-01",
+      "source_type": "DEMO_MOCK",
+      "extraction_method": "HUMAN_AUTHORED_DEMO",
+      "review_status": "VERIFIED",
+      "profile_ids": [
+        "AMMONIA-TARGET"
+      ],
+      "topic": "qa_records",
+      "target_value": "누설·가스검지·차단 연동 기록 + QA 인계",
+      "baseline_value": null,
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다."
+        ],
+        "during": [
+          "각 작업과 검사 결과를 동일한 Object ID로 기록한다."
+        ],
+        "after": [
+          "누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "PUB-IMO-AMMONIA-DETECTION",
+      "title": "MSC.1/Circ.1687 — Ammonia leakage detection review",
+      "applicable_context": {
+        "profile_ids": [
+          "AMMONIA-TARGET"
+        ],
+        "verification_date": "2026-09-07",
+        "applicability_confirmed": false,
+        "document_type": "REGULATION",
+        "fuel": [
+          "Ammonia",
+          "NH3",
+          "암모니아"
+        ]
+      },
+      "object_types": [
+        "PIPE",
+        "DETECTOR",
+        "EQUIPMENT"
+      ],
+      "condition": "암모니아 연료·구역·설계의 기국/선급 채택과 적용조건 확인. 경보 설정값은 이 요약에서 지정하지 않음.",
+      "requirement_text": "관련 구역과 이차 격납의 고정식 검지기를 검토한다. 개수·위치는 공간·환기·가스분산 및 voting 조건으로 정하며 승인 설계와 시험기준을 확인한다.",
+      "worker_action": "Engineer에게 적용조건과 승인 문서를 확인한다.",
+      "inspection_or_evidence": "계약/설계 적용성 확인서 및 승인 절차 식별자",
+      "safety_or_ppe": "프로젝트별 승인 안전절차를 확인한다.",
+      "hold_point": "적용성 미확정 시 Engineer Review",
+      "source_document": "IMO-AMMONIA-DETECTION",
+      "source_url": "https://futurefuels.imo.org/wp-content/uploads/2025/10/MSC.1-Circ.1687-Interim-Guidelines-For-The-Safety-Of-Ships-Using-Ammonia-As-Fuel-Secretariat.pdf",
+      "source_clause": "15.8.2–15.8.5",
+      "source_page": "Annex pages 34–35; PDF pages 36–37",
+      "version": "MSC.1/Circ.1687; 26 February 2025",
+      "effective_date": null,
+      "source_type": "PUBLIC_PRIMARY",
+      "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+      "review_status": "CONDITIONAL",
+      "profile_ids": [
+        "AMMONIA-TARGET"
+      ],
+      "topic": "toxic_detection_review",
+      "target_value": "적용성 확인 후 해당 문서 요구조건",
+      "baseline_value": "기존 승인 Profile의 적용 문서",
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer에게 적용조건과 승인 문서를 확인한다."
+        ],
+        "during": [
+          "확인된 절차와 Hold Point를 따른다."
+        ],
+        "after": [
+          "검토 결과와 승인 증빙을 기록한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    },
+    {
+      "requirement_id": "PUB-IMO-AMMONIA-ENCLOSURE",
+      "title": "MSC.1/Circ.1687 — Ammonia fuel secondary enclosure review",
+      "applicable_context": {
+        "profile_ids": [
+          "AMMONIA-TARGET"
+        ],
+        "verification_date": "2026-09-07",
+        "applicability_confirmed": false,
+        "document_type": "REGULATION",
+        "fuel": [
+          "Ammonia",
+          "NH3",
+          "암모니아"
+        ]
+      },
+      "object_types": [
+        "PIPE",
+        "WELD",
+        "VALVE"
+      ],
+      "condition": "암모니아 연료·해당 위치에 대한 기국/선급/프로젝트 채택 확인. 권고적 interim guidance이며 ammonia cargo-as-fuel은 본 문서 범위 밖.",
+      "requirement_text": "기관구역 밖 연료배관의 이차 격납과 검지 구성을 검토한다. 연료준비실·탱크연결구역 예외 및 Administration이 수락하는 동등설계를 함께 확인한다.",
+      "worker_action": "Engineer에게 적용조건과 승인 문서를 확인한다.",
+      "inspection_or_evidence": "계약/설계 적용성 확인서 및 승인 절차 식별자",
+      "safety_or_ppe": "프로젝트별 승인 안전절차를 확인한다.",
+      "hold_point": "적용성 미확정 시 Engineer Review",
+      "source_document": "IMO-AMMONIA-ENCLOSURE",
+      "source_url": "https://futurefuels.imo.org/wp-content/uploads/2025/10/MSC.1-Circ.1687-Interim-Guidelines-For-The-Safety-Of-Ships-Using-Ammonia-As-Fuel-Secretariat.pdf",
+      "source_clause": "9.5.1–9.5.3",
+      "source_page": "Annex page 26; PDF page 28",
+      "version": "MSC.1/Circ.1687; 26 February 2025",
+      "effective_date": null,
+      "source_type": "PUBLIC_PRIMARY",
+      "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+      "review_status": "CONDITIONAL",
+      "profile_ids": [
+        "AMMONIA-TARGET"
+      ],
+      "topic": "secondary_enclosure_review",
+      "target_value": "적용성 확인 후 해당 문서 요구조건",
+      "baseline_value": "기존 승인 Profile의 적용 문서",
+      "severity": "YELLOW",
+      "before_during_after_actions": {
+        "before": [
+          "Engineer에게 적용조건과 승인 문서를 확인한다."
+        ],
+        "during": [
+          "확인된 절차와 Hold Point를 따른다."
+        ],
+        "after": [
+          "검토 결과와 승인 증빙을 기록한다."
+        ]
+      },
+      "process": null,
+      "material": null
+    }
+  ],
+  "retrieved_nodes": [
+    {
+      "node_id": "acf8600d-c590-4ec7-aa21-08a01407d5fc",
+      "requirement_id": "DEMO-LNG-BASELINE-MATERIAL-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-LNG-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: LNG-BASELINE\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-LNG-BASELINE-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-LNG-SOP의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-LNG-BASELINE-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-LNG-BASELINE-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-LNG-BASELINE-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-LNG-BASELINE-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-LNG-BASELINE\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-LNG-BASELINE-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-LNG-BASELINE-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-LNG-BASELINE-CONTAIN-A\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: DEMO LNG 배관 경로 및 기존 밀폐 상태 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"DEMO LNG 배관 경로 및 기존 밀폐 상태 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-LNG-BASELINE-GASFREE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: LNG 가연성 가스 및 산소 확인, 퍼지 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"LNG 가연성 가스 및 산소 확인, 퍼지 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-LNG-BASELINE-PPE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: LNG 작업 PPE 및 저온 노출 대응 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: LNG 작업 PPE 및 저온 노출 대응 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"LNG 작업 PPE 및 저온 노출 대응 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-LNG-BASELINE-DETECTION-A\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: CH4 검지기 기능 시험 및 LNG 경보 기록. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"CH4 검지기 기능 시험 및 LNG 경보 기록\"",
+      "score": 0.3110206446523642,
+      "metadata": {
+        "requirement_id": "DEMO-LNG-BASELINE-MATERIAL-A",
+        "title": "LNG-BASELINE material_grade (가상)",
+        "profile_ids": [
+          "lng-baseline"
+        ],
+        "object_types": [
+          "weld",
+          "pipe"
+        ],
+        "fuel": [
+          "lng"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "material_grade",
+        "document_type": "SOP",
+        "source_document": "DEMO-LNG-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+        "source_clause": "6",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-LNG-SOP.md",
+        "checksum": "37e1f1a181321c844ca3005cdcb3363f94912cdad87530e1a6e8e22bad33f6fc",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "346f61d2-7307-4ee4-ace2-f258c077ee02",
+      "requirement_id": "DEMO-LNG-BASELINE-CONTAIN-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-LNG-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: LNG-BASELINE\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-LNG-BASELINE-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-LNG-SOP의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-LNG-BASELINE-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-LNG-BASELINE-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-LNG-BASELINE-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-LNG-BASELINE-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-LNG-BASELINE\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-LNG-BASELINE-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-LNG-BASELINE-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-LNG-BASELINE-CONTAIN-A\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: DEMO LNG 배관 경로 및 기존 밀폐 상태 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"DEMO LNG 배관 경로 및 기존 밀폐 상태 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-LNG-BASELINE-GASFREE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: LNG 가연성 가스 및 산소 확인, 퍼지 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"LNG 가연성 가스 및 산소 확인, 퍼지 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-LNG-BASELINE-PPE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: LNG 작업 PPE 및 저온 노출 대응 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: LNG 작업 PPE 및 저온 노출 대응 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"LNG 작업 PPE 및 저온 노출 대응 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-LNG-BASELINE-DETECTION-A\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: CH4 검지기 기능 시험 및 LNG 경보 기록. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"CH4 검지기 기능 시험 및 LNG 경보 기록\"",
+      "score": 0.30972918128120913,
+      "metadata": {
+        "requirement_id": "DEMO-LNG-BASELINE-CONTAIN-A",
+        "title": "LNG-BASELINE secondary_containment (가상)",
+        "profile_ids": [
+          "lng-baseline"
+        ],
+        "object_types": [
+          "pipe"
+        ],
+        "fuel": [
+          "lng"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "secondary_containment",
+        "document_type": "SOP",
+        "source_document": "DEMO-LNG-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+        "source_clause": "8",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-LNG-SOP.md",
+        "checksum": "37e1f1a181321c844ca3005cdcb3363f94912cdad87530e1a6e8e22bad33f6fc",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "565028b2-21bf-4738-9241-44abde3f8e78",
+      "requirement_id": "DEMO-LNG-BASELINE-SIZE-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-LNG-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: LNG-BASELINE\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-LNG-BASELINE-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-LNG-SOP의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-LNG-BASELINE-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-LNG-BASELINE-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-LNG-BASELINE-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-LNG-BASELINE-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-LNG-BASELINE\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-LNG-BASELINE-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-LNG-BASELINE-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-LNG-BASELINE-CONTAIN-A\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: DEMO LNG 배관 경로 및 기존 밀폐 상태 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"DEMO LNG 배관 경로 및 기존 밀폐 상태 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-LNG-BASELINE-GASFREE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: LNG 가연성 가스 및 산소 확인, 퍼지 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"LNG 가연성 가스 및 산소 확인, 퍼지 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-LNG-BASELINE-PPE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: LNG 작업 PPE 및 저온 노출 대응 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: LNG 작업 PPE 및 저온 노출 대응 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"LNG 작업 PPE 및 저온 노출 대응 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-LNG-BASELINE-DETECTION-A\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: CH4 검지기 기능 시험 및 LNG 경보 기록. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"CH4 검지기 기능 시험 및 LNG 경보 기록\"",
+      "score": 0.3053049404873237,
+      "metadata": {
+        "requirement_id": "DEMO-LNG-BASELINE-SIZE-A",
+        "title": "LNG-BASELINE nominal_size (가상)",
+        "profile_ids": [
+          "lng-baseline"
+        ],
+        "object_types": [
+          "pipe"
+        ],
+        "fuel": [
+          "lng"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "nominal_size",
+        "document_type": "SOP",
+        "source_document": "DEMO-LNG-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+        "source_clause": "7",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-LNG-SOP.md",
+        "checksum": "37e1f1a181321c844ca3005cdcb3363f94912cdad87530e1a6e8e22bad33f6fc",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "d80cb845-a75e-48a2-91fc-85d8ca20554a",
+      "requirement_id": "DEMO-LNG-BASELINE-PPE-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-LNG-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: LNG-BASELINE\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-LNG-BASELINE-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-LNG-SOP의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-LNG-BASELINE-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-LNG-BASELINE-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-LNG-BASELINE-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-LNG-BASELINE-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-LNG-BASELINE\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-LNG-BASELINE-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-LNG-BASELINE-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-LNG-BASELINE-CONTAIN-A\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: DEMO LNG 배관 경로 및 기존 밀폐 상태 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"DEMO LNG 배관 경로 및 기존 밀폐 상태 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-LNG-BASELINE-GASFREE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: LNG 가연성 가스 및 산소 확인, 퍼지 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"LNG 가연성 가스 및 산소 확인, 퍼지 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-LNG-BASELINE-PPE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: LNG 작업 PPE 및 저온 노출 대응 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: LNG 작업 PPE 및 저온 노출 대응 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"LNG 작업 PPE 및 저온 노출 대응 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-LNG-BASELINE-DETECTION-A\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: CH4 검지기 기능 시험 및 LNG 경보 기록. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"CH4 검지기 기능 시험 및 LNG 경보 기록\"",
+      "score": 0.3038019698157178,
+      "metadata": {
+        "requirement_id": "DEMO-LNG-BASELINE-PPE-A",
+        "title": "LNG-BASELINE ppe (가상)",
+        "profile_ids": [
+          "lng-baseline"
+        ],
+        "object_types": [
+          "pipe",
+          "weld",
+          "detector"
+        ],
+        "fuel": [
+          "lng"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "ppe",
+        "document_type": "SOP",
+        "source_document": "DEMO-LNG-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+        "source_clause": "10",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-LNG-SOP.md",
+        "checksum": "37e1f1a181321c844ca3005cdcb3363f94912cdad87530e1a6e8e22bad33f6fc",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "ea87147c-6950-427b-9199-cd95c8175ddf",
+      "requirement_id": "DEMO-LNG-BASELINE-HOLD-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-LNG-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: LNG-BASELINE\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-LNG-BASELINE-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-LNG-SOP의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-LNG-BASELINE-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-LNG-BASELINE-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-LNG-BASELINE-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-LNG-BASELINE-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-LNG-BASELINE\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-LNG-BASELINE-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-LNG-BASELINE-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-LNG-BASELINE-CONTAIN-A\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: DEMO LNG 배관 경로 및 기존 밀폐 상태 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"DEMO LNG 배관 경로 및 기존 밀폐 상태 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-LNG-BASELINE-GASFREE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: LNG 가연성 가스 및 산소 확인, 퍼지 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"LNG 가연성 가스 및 산소 확인, 퍼지 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-LNG-BASELINE-PPE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: LNG 작업 PPE 및 저온 노출 대응 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: LNG 작업 PPE 및 저온 노출 대응 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"LNG 작업 PPE 및 저온 노출 대응 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-LNG-BASELINE-DETECTION-A\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: CH4 검지기 기능 시험 및 LNG 경보 기록. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"CH4 검지기 기능 시험 및 LNG 경보 기록\"",
+      "score": 0.30285086793732685,
+      "metadata": {
+        "requirement_id": "DEMO-LNG-BASELINE-HOLD-A",
+        "title": "LNG-BASELINE hold_points (가상)",
+        "profile_ids": [
+          "lng-baseline"
+        ],
+        "object_types": [
+          "weld",
+          "pipe",
+          "detector"
+        ],
+        "fuel": [
+          "lng"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "hold_points",
+        "document_type": "SOP",
+        "source_document": "DEMO-LNG-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+        "source_clause": "3",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-LNG-SOP.md",
+        "checksum": "37e1f1a181321c844ca3005cdcb3363f94912cdad87530e1a6e8e22bad33f6fc",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "85c43836-fdb0-469f-a3c8-26f37403ec7a",
+      "requirement_id": "DEMO-LNG-BASELINE-NDT-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-LNG-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: LNG-BASELINE\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-LNG-BASELINE-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-LNG-SOP의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-LNG-BASELINE-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-LNG-BASELINE-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-LNG-BASELINE-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-LNG-BASELINE-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-LNG-BASELINE\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-LNG-BASELINE-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-LNG-BASELINE-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-LNG-BASELINE-CONTAIN-A\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: DEMO LNG 배관 경로 및 기존 밀폐 상태 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"DEMO LNG 배관 경로 및 기존 밀폐 상태 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-LNG-BASELINE-GASFREE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: LNG 가연성 가스 및 산소 확인, 퍼지 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"LNG 가연성 가스 및 산소 확인, 퍼지 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-LNG-BASELINE-PPE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: LNG 작업 PPE 및 저온 노출 대응 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: LNG 작업 PPE 및 저온 노출 대응 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"LNG 작업 PPE 및 저온 노출 대응 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-LNG-BASELINE-DETECTION-A\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: CH4 검지기 기능 시험 및 LNG 경보 기록. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"CH4 검지기 기능 시험 및 LNG 경보 기록\"",
+      "score": 0.30244211520273323,
+      "metadata": {
+        "requirement_id": "DEMO-LNG-BASELINE-NDT-A",
+        "title": "LNG-BASELINE inspection_extent (가상)",
+        "profile_ids": [
+          "lng-baseline"
+        ],
+        "object_types": [
+          "weld",
+          "pipe"
+        ],
+        "fuel": [
+          "lng"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "inspection_extent",
+        "document_type": "SOP",
+        "source_document": "DEMO-LNG-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+        "source_clause": "2",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-LNG-SOP.md",
+        "checksum": "37e1f1a181321c844ca3005cdcb3363f94912cdad87530e1a6e8e22bad33f6fc",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "1741fcbf-db5b-4f2b-a3fd-9ff63d651d70",
+      "requirement_id": "DEMO-LNG-BASELINE-GASFREE-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-LNG-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: LNG-BASELINE\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-LNG-BASELINE-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-LNG-SOP의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-LNG-BASELINE-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-LNG-BASELINE-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-LNG-BASELINE-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-LNG-BASELINE-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-LNG-BASELINE\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-LNG-BASELINE-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-LNG-BASELINE-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-LNG-BASELINE-CONTAIN-A\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: DEMO LNG 배관 경로 및 기존 밀폐 상태 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"DEMO LNG 배관 경로 및 기존 밀폐 상태 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-LNG-BASELINE-GASFREE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: LNG 가연성 가스 및 산소 확인, 퍼지 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"LNG 가연성 가스 및 산소 확인, 퍼지 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-LNG-BASELINE-PPE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: LNG 작업 PPE 및 저온 노출 대응 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: LNG 작업 PPE 및 저온 노출 대응 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"LNG 작업 PPE 및 저온 노출 대응 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-LNG-BASELINE-DETECTION-A\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: CH4 검지기 기능 시험 및 LNG 경보 기록. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"CH4 검지기 기능 시험 및 LNG 경보 기록\"",
+      "score": 0.3021160464843409,
+      "metadata": {
+        "requirement_id": "DEMO-LNG-BASELINE-GASFREE-A",
+        "title": "LNG-BASELINE gas_free (가상)",
+        "profile_ids": [
+          "lng-baseline"
+        ],
+        "object_types": [
+          "pipe",
+          "weld"
+        ],
+        "fuel": [
+          "lng"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "gas_free",
+        "document_type": "SOP",
+        "source_document": "DEMO-LNG-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+        "source_clause": "9",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-LNG-SOP.md",
+        "checksum": "37e1f1a181321c844ca3005cdcb3363f94912cdad87530e1a6e8e22bad33f6fc",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "e3b1ceed-edb1-45c6-841f-dba0e3dfbdaa",
+      "requirement_id": "DEMO-LNG-BASELINE-QA-A",
+      "text": "SOURCE DOCUMENT:\n# DEMO-LNG-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: A\nEffective date: 2026-09-01\nProfile: LNG-BASELINE\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-LNG-BASELINE-PREHEAT-A\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-LNG-SOP의 BUTT/GTAW 용접은 최소 예열온도 40 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 40 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 40, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-LNG-BASELINE-NDT-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 10%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 10%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 10, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-LNG-BASELINE-HOLD-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: Yard 내부 fit-up 확인.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"Yard 내부 fit-up 확인\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-LNG-BASELINE-QA-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 'Yard 내부 작업일지 및 NDT 성적서'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: Yard 내부 작업일지 및 NDT 성적서의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"Yard 내부 작업일지 및 NDT 성적서\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-LNG-BASELINE-WPS-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO Yard A 승인 조합', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-LNG-BASELINE\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO Yard A 승인 조합\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-LNG-BASELINE-MATERIAL-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-LNG-BASELINE-SIZE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-LNG-BASELINE-CONTAIN-A\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: DEMO LNG 배관 경로 및 기존 밀폐 상태 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"DEMO LNG 배관 경로 및 기존 밀폐 상태 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-LNG-BASELINE-GASFREE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: LNG 가연성 가스 및 산소 확인, 퍼지 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"LNG 가연성 가스 및 산소 확인, 퍼지 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-LNG-BASELINE-PPE-A\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: LNG 작업 PPE 및 저온 노출 대응 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: LNG 작업 PPE 및 저온 노출 대응 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"LNG 작업 PPE 및 저온 노출 대응 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-LNG-BASELINE-DETECTION-A\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: CH4 검지기 기능 시험 및 LNG 경보 기록. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"CH4 검지기 기능 시험 및 LNG 경보 기록\"",
+      "score": 0.3010643708299808,
+      "metadata": {
+        "requirement_id": "DEMO-LNG-BASELINE-QA-A",
+        "title": "LNG-BASELINE qa_records (가상)",
+        "profile_ids": [
+          "lng-baseline"
+        ],
+        "object_types": [
+          "weld",
+          "pipe",
+          "detector"
+        ],
+        "fuel": [
+          "lng"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "qa_records",
+        "document_type": "SOP",
+        "source_document": "DEMO-LNG-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+        "source_clause": "4",
+        "source_page": "1",
+        "version": "A",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-LNG-SOP.md",
+        "checksum": "37e1f1a181321c844ca3005cdcb3363f94912cdad87530e1a6e8e22bad33f6fc",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "8a5caa20-1228-4a62-9af6-5dff7af43368",
+      "requirement_id": "DEMO-AMMONIA-TARGET-MATERIAL-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-AMMONIA-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: AMMONIA-TARGET\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-AMMONIA-TARGET-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-AMMONIA-SOP의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-AMMONIA-TARGET-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-AMMONIA-TARGET-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: 독성가스 대응 준비 및 QA hold 해제.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"독성가스 대응 준비 및 QA hold 해제\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-AMMONIA-TARGET-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '누설·가스검지·차단 연동 기록 + QA 인계'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"누설·가스검지·차단 연동 기록 + QA 인계\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-AMMONIA-TARGET-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO ammonia service 적용성 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-AMMONIA-TARGET\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO ammonia service 적용성 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-AMMONIA-TARGET-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-AMMONIA-TARGET-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-AMMONIA-TARGET-CONTAIN-B\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-AMMONIA-TARGET-GASFREE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-AMMONIA-TARGET-PPE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-AMMONIA-TARGET-DETECTION-B\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인\"",
+      "score": 0.31180468234316905,
+      "metadata": {
+        "requirement_id": "DEMO-AMMONIA-TARGET-MATERIAL-B",
+        "title": "AMMONIA-TARGET material_grade (가상)",
+        "profile_ids": [
+          "ammonia-target"
+        ],
+        "object_types": [
+          "weld",
+          "pipe"
+        ],
+        "fuel": [
+          "ammonia"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "material_grade",
+        "document_type": "SOP",
+        "source_document": "DEMO-AMMONIA-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+        "source_clause": "6",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-AMMONIA-SOP.md",
+        "checksum": "3812cbd4dcdcdfcd66c9251bb5167a3bc61ad3daf564255ebcc96aadbdb2f5c9",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "c5bc2bfd-87ea-48ce-b9cb-c4b655d40810",
+      "requirement_id": "DEMO-AMMONIA-TARGET-CONTAIN-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-AMMONIA-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: AMMONIA-TARGET\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-AMMONIA-TARGET-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-AMMONIA-SOP의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-AMMONIA-TARGET-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-AMMONIA-TARGET-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: 독성가스 대응 준비 및 QA hold 해제.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"독성가스 대응 준비 및 QA hold 해제\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-AMMONIA-TARGET-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '누설·가스검지·차단 연동 기록 + QA 인계'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"누설·가스검지·차단 연동 기록 + QA 인계\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-AMMONIA-TARGET-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO ammonia service 적용성 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-AMMONIA-TARGET\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO ammonia service 적용성 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-AMMONIA-TARGET-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-AMMONIA-TARGET-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-AMMONIA-TARGET-CONTAIN-B\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-AMMONIA-TARGET-GASFREE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-AMMONIA-TARGET-PPE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-AMMONIA-TARGET-DETECTION-B\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인\"",
+      "score": 0.30938894809193906,
+      "metadata": {
+        "requirement_id": "DEMO-AMMONIA-TARGET-CONTAIN-B",
+        "title": "AMMONIA-TARGET secondary_containment (가상)",
+        "profile_ids": [
+          "ammonia-target"
+        ],
+        "object_types": [
+          "pipe"
+        ],
+        "fuel": [
+          "ammonia"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "secondary_containment",
+        "document_type": "SOP",
+        "source_document": "DEMO-AMMONIA-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+        "source_clause": "8",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-AMMONIA-SOP.md",
+        "checksum": "3812cbd4dcdcdfcd66c9251bb5167a3bc61ad3daf564255ebcc96aadbdb2f5c9",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "27730f89-d252-4c31-a54a-11d61acea18d",
+      "requirement_id": "DEMO-AMMONIA-TARGET-SIZE-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-AMMONIA-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: AMMONIA-TARGET\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-AMMONIA-TARGET-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-AMMONIA-SOP의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-AMMONIA-TARGET-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-AMMONIA-TARGET-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: 독성가스 대응 준비 및 QA hold 해제.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"독성가스 대응 준비 및 QA hold 해제\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-AMMONIA-TARGET-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '누설·가스검지·차단 연동 기록 + QA 인계'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"누설·가스검지·차단 연동 기록 + QA 인계\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-AMMONIA-TARGET-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO ammonia service 적용성 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-AMMONIA-TARGET\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO ammonia service 적용성 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-AMMONIA-TARGET-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-AMMONIA-TARGET-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-AMMONIA-TARGET-CONTAIN-B\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-AMMONIA-TARGET-GASFREE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-AMMONIA-TARGET-PPE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-AMMONIA-TARGET-DETECTION-B\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인\"",
+      "score": 0.30623988503277316,
+      "metadata": {
+        "requirement_id": "DEMO-AMMONIA-TARGET-SIZE-B",
+        "title": "AMMONIA-TARGET nominal_size (가상)",
+        "profile_ids": [
+          "ammonia-target"
+        ],
+        "object_types": [
+          "pipe"
+        ],
+        "fuel": [
+          "ammonia"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "nominal_size",
+        "document_type": "SOP",
+        "source_document": "DEMO-AMMONIA-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+        "source_clause": "7",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-AMMONIA-SOP.md",
+        "checksum": "3812cbd4dcdcdfcd66c9251bb5167a3bc61ad3daf564255ebcc96aadbdb2f5c9",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "8619fa7d-8c54-4fd9-aee9-196b82b89ae8",
+      "requirement_id": "DEMO-AMMONIA-TARGET-PPE-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-AMMONIA-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: AMMONIA-TARGET\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-AMMONIA-TARGET-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-AMMONIA-SOP의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-AMMONIA-TARGET-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-AMMONIA-TARGET-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: 독성가스 대응 준비 및 QA hold 해제.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"독성가스 대응 준비 및 QA hold 해제\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-AMMONIA-TARGET-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '누설·가스검지·차단 연동 기록 + QA 인계'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"누설·가스검지·차단 연동 기록 + QA 인계\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-AMMONIA-TARGET-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO ammonia service 적용성 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-AMMONIA-TARGET\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO ammonia service 적용성 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-AMMONIA-TARGET-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-AMMONIA-TARGET-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-AMMONIA-TARGET-CONTAIN-B\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-AMMONIA-TARGET-GASFREE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-AMMONIA-TARGET-PPE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-AMMONIA-TARGET-DETECTION-B\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인\"",
+      "score": 0.30436896812987835,
+      "metadata": {
+        "requirement_id": "DEMO-AMMONIA-TARGET-PPE-B",
+        "title": "AMMONIA-TARGET ppe (가상)",
+        "profile_ids": [
+          "ammonia-target"
+        ],
+        "object_types": [
+          "pipe",
+          "weld",
+          "detector"
+        ],
+        "fuel": [
+          "ammonia"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "ppe",
+        "document_type": "SOP",
+        "source_document": "DEMO-AMMONIA-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+        "source_clause": "10",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-AMMONIA-SOP.md",
+        "checksum": "3812cbd4dcdcdfcd66c9251bb5167a3bc61ad3daf564255ebcc96aadbdb2f5c9",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "3c320d7f-f582-469d-95b1-330dab738911",
+      "requirement_id": "DEMO-AMMONIA-TARGET-NDT-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-AMMONIA-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: AMMONIA-TARGET\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-AMMONIA-TARGET-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-AMMONIA-SOP의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-AMMONIA-TARGET-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-AMMONIA-TARGET-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: 독성가스 대응 준비 및 QA hold 해제.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"독성가스 대응 준비 및 QA hold 해제\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-AMMONIA-TARGET-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '누설·가스검지·차단 연동 기록 + QA 인계'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"누설·가스검지·차단 연동 기록 + QA 인계\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-AMMONIA-TARGET-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO ammonia service 적용성 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-AMMONIA-TARGET\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO ammonia service 적용성 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-AMMONIA-TARGET-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-AMMONIA-TARGET-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-AMMONIA-TARGET-CONTAIN-B\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-AMMONIA-TARGET-GASFREE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-AMMONIA-TARGET-PPE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-AMMONIA-TARGET-DETECTION-B\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인\"",
+      "score": 0.3034648941437869,
+      "metadata": {
+        "requirement_id": "DEMO-AMMONIA-TARGET-NDT-B",
+        "title": "AMMONIA-TARGET inspection_extent (가상)",
+        "profile_ids": [
+          "ammonia-target"
+        ],
+        "object_types": [
+          "weld",
+          "pipe"
+        ],
+        "fuel": [
+          "ammonia"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "inspection_extent",
+        "document_type": "SOP",
+        "source_document": "DEMO-AMMONIA-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+        "source_clause": "2",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-AMMONIA-SOP.md",
+        "checksum": "3812cbd4dcdcdfcd66c9251bb5167a3bc61ad3daf564255ebcc96aadbdb2f5c9",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "7bbe0da6-7625-48b0-bc1d-9990be697dc2",
+      "requirement_id": "DEMO-AMMONIA-TARGET-HOLD-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-AMMONIA-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: AMMONIA-TARGET\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-AMMONIA-TARGET-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-AMMONIA-SOP의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-AMMONIA-TARGET-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-AMMONIA-TARGET-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: 독성가스 대응 준비 및 QA hold 해제.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"독성가스 대응 준비 및 QA hold 해제\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-AMMONIA-TARGET-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '누설·가스검지·차단 연동 기록 + QA 인계'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"누설·가스검지·차단 연동 기록 + QA 인계\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-AMMONIA-TARGET-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO ammonia service 적용성 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-AMMONIA-TARGET\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO ammonia service 적용성 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-AMMONIA-TARGET-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-AMMONIA-TARGET-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-AMMONIA-TARGET-CONTAIN-B\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-AMMONIA-TARGET-GASFREE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-AMMONIA-TARGET-PPE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-AMMONIA-TARGET-DETECTION-B\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인\"",
+      "score": 0.30344175481001695,
+      "metadata": {
+        "requirement_id": "DEMO-AMMONIA-TARGET-HOLD-B",
+        "title": "AMMONIA-TARGET hold_points (가상)",
+        "profile_ids": [
+          "ammonia-target"
+        ],
+        "object_types": [
+          "weld",
+          "pipe",
+          "detector"
+        ],
+        "fuel": [
+          "ammonia"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "hold_points",
+        "document_type": "SOP",
+        "source_document": "DEMO-AMMONIA-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+        "source_clause": "3",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-AMMONIA-SOP.md",
+        "checksum": "3812cbd4dcdcdfcd66c9251bb5167a3bc61ad3daf564255ebcc96aadbdb2f5c9",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "68e27087-39cd-4f37-a021-230d7d81aa65",
+      "requirement_id": "DEMO-AMMONIA-TARGET-GASFREE-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-AMMONIA-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: AMMONIA-TARGET\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-AMMONIA-TARGET-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-AMMONIA-SOP의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-AMMONIA-TARGET-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-AMMONIA-TARGET-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: 독성가스 대응 준비 및 QA hold 해제.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"독성가스 대응 준비 및 QA hold 해제\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-AMMONIA-TARGET-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '누설·가스검지·차단 연동 기록 + QA 인계'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"누설·가스검지·차단 연동 기록 + QA 인계\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-AMMONIA-TARGET-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO ammonia service 적용성 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-AMMONIA-TARGET\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO ammonia service 적용성 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-AMMONIA-TARGET-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-AMMONIA-TARGET-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-AMMONIA-TARGET-CONTAIN-B\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-AMMONIA-TARGET-GASFREE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-AMMONIA-TARGET-PPE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-AMMONIA-TARGET-DETECTION-B\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인\"",
+      "score": 0.30315704188100634,
+      "metadata": {
+        "requirement_id": "DEMO-AMMONIA-TARGET-GASFREE-B",
+        "title": "AMMONIA-TARGET gas_free (가상)",
+        "profile_ids": [
+          "ammonia-target"
+        ],
+        "object_types": [
+          "pipe",
+          "weld"
+        ],
+        "fuel": [
+          "ammonia"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "gas_free",
+        "document_type": "SOP",
+        "source_document": "DEMO-AMMONIA-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+        "source_clause": "9",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-AMMONIA-SOP.md",
+        "checksum": "3812cbd4dcdcdfcd66c9251bb5167a3bc61ad3daf564255ebcc96aadbdb2f5c9",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "f634c7be-5079-4535-b091-95efa616bbd4",
+      "requirement_id": "DEMO-AMMONIA-TARGET-QA-B",
+      "text": "SOURCE DOCUMENT:\n# DEMO-AMMONIA-SOP\n\nDEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.\n\nRevision: B\nEffective date: 2026-09-01\nProfile: AMMONIA-TARGET\nPage: 1 (logical Markdown page)\n\n## Clause 1 — preheat_temperature\n\nEvidence ID: DEMO-AMMONIA-TARGET-PREHEAT-B\n\n적용 조건: WELD / DEMO-CS-A / 3–12 mm / BUTT / 2G / GTAW 가상 조합\n\n가상 DEMO-AMMONIA-SOP의 BUTT/GTAW 용접은 최소 예열온도 65 °C를 요구한다. 이 값은 실제 WPS의 기술값이 아니다.\n\nBefore: 작업 전 선택된 DEMO WPS와 모재 온도 65 °C 이상 여부를 확인한다.\n\nDuring: DEMO WPS에 기록된 조건을 유지하고 승인된 온도 확인 결과를 남긴다.\n\nAfter: 예열 측정 기록과 검사자 확인을 작업 기록에 연결한다.\n\nStructured value: {\"value\": 65, \"unit\": \"degC\"}\n\n## Clause 2 — inspection_extent\n\nEvidence ID: DEMO-AMMONIA-TARGET-NDT-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 검사계획은 해당 작업 묶음의 지정 용접부 RT 범위를 100%로 정한다. 실제 검사 종류·범위는 승인 문서로 재확인한다.\n\nBefore: 작업 전 DEMO 검사계획의 RT 범위 100%와 검사 대상 목록을 대조한다.\n\nDuring: 승인된 검사 절차와 대상 식별자를 유지한다.\n\nAfter: RT 결과, 추적번호, QA 판정 기록을 작업 묶음에 첨부한다.\n\nStructured value: {\"value\": 100, \"unit\": \"percent\"}\n\n## Clause 3 — hold_points\n\nEvidence ID: DEMO-AMMONIA-TARGET-HOLD-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 승인 단계: 독성가스 대응 준비 및 QA hold 해제.\n\nBefore: 착수 전에 해당 hold point의 승인 주체와 해제 기록을 확인한다.\n\nDuring: 미해제 hold point에 도달하면 다음 단계로 진행하지 않는다.\n\nAfter: hold point 해제 기록을 작업 결과와 함께 인계한다.\n\nStructured value: [\"독성가스 대응 준비 및 QA hold 해제\"]\n\n## Clause 4 — qa_records\n\nEvidence ID: DEMO-AMMONIA-TARGET-QA-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 프로젝트의 완료 증빙은 '누설·가스검지·차단 연동 기록 + QA 인계'이다.\n\nBefore: 필요 기록 양식, 문서 revision, 작업 대상 식별자를 준비한다.\n\nDuring: 각 작업과 검사 결과를 동일한 Object ID로 기록한다.\n\nAfter: 누설·가스검지·차단 연동 기록 + QA 인계의 누락 여부를 확인하고 승인 담당자에게 인계한다.\n\nStructured value: \"누설·가스검지·차단 연동 기록 + QA 인계\"\n\n## Clause 5 — wps_applicability\n\nEvidence ID: DEMO-AMMONIA-TARGET-WPS-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 WPS 적용성은 모재, 3–12 mm 두께, BUTT, 2G, GTAW, DEMO-FILLER-A, Ar, 'DEMO ammonia service 적용성 승인', VT+RT를 함께 확인한다. WPS ID 또는 공정명이 같아도 대체 승인은 아니다.\n\nBefore: 모재·두께·이음·자세·공정·용가재·가스·자격·검사 조건 전체를 QA와 대조한다.\n\nDuring: 확인된 WPS 조합을 유지하며 조건이 달라지면 작업을 중지하고 검토를 요청한다.\n\nAfter: WPS applicability 확인표와 자격 확인 증빙을 저장한다.\n\nStructured value: {\"id\": \"DEMO-WPS-AMMONIA-TARGET\", \"base_material\": \"DEMO-CS-A\", \"thickness_min\": 3, \"thickness_max\": 12, \"joint_type\": \"BUTT\", \"position\": \"2G\", \"process\": \"GTAW\", \"filler\": \"DEMO-FILLER-A\", \"gas\": \"Ar\", \"qualification\": \"DEMO ammonia service 적용성 승인\", \"inspection\": \"VT+RT\"}\n\n## Clause 6 — material_grade\n\nEvidence ID: DEMO-AMMONIA-TARGET-MATERIAL-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 재료 식별자 DEMO-CS-A만 사용한다. 실제 KS/ASTM/군용 grade의 동등성을 뜻하지 않는다. 연료·압력·온도별 재료 적합성은 별도 검토한다.\n\nBefore: MTO와 재료 식별자, 성적서를 대조하고 서비스 적합성 승인 상태를 확인한다.\n\nDuring: 추적 식별자가 사라지거나 임의 대체되지 않도록 관리한다.\n\nAfter: 재료 식별 추적 기록과 승인 결과를 보관한다.\n\nStructured value: \"DEMO-CS-A\"\n\n## Clause 7 — nominal_size\n\nEvidence ID: DEMO-AMMONIA-TARGET-SIZE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 표기 규칙은 DN100이다. 이 가상 프로젝트의 개별 치수는 Schedule 40, OD 114.3 mm, wall thickness 6.02 mm이다. DEMO mapping에서 DN100/NPS 4는 호칭 대응만 의미하며 Schedule·OD·두께·재료 동등성을 포함하지 않는다.\n\nBefore: 호칭 대응과 별도로 Schedule·OD·두께·재료를 각각 확인한다.\n\nDuring: 호칭 크기만으로 다른 배관을 대체하지 않는다.\n\nAfter: 치수 확인 기록을 Isometric과 연결한다.\n\nStructured value: \"DN100\"\n\n## Clause 8 — secondary_containment\n\nEvidence ID: DEMO-AMMONIA-TARGET-CONTAIN-B\n\n적용 조건: PIPE / 폐위 연료준비실 / DEMO 설계압력 10 bar / 서비스 적합성 검토 필요\n\n가상 연료계통 SOP의 배관 경로 확인: 폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인. 실제 적용성은 설치 공간과 설계 승인을 통해 확인한다.\n\nBefore: 배관 위치가 폐위 연료준비실인지 확인하고 승인된 밀폐·환기 도면을 대조한다.\n\nDuring: 승인된 밀폐 경계를 유지하고 미승인 관통부를 만들지 않는다.\n\nAfter: 밀폐·환기 연결 검사 기록과 QA 확인을 인계한다.\n\nStructured value: \"폐위 연료준비실에서 이중관/2차 밀폐와 환기 연결 확인\"\n\n## Clause 9 — gas_free\n\nEvidence ID: DEMO-AMMONIA-TARGET-GASFREE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 작업 전 확인 항목: 암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인. 농도 한계값은 이 DEMO에서 지정하지 않는다.\n\nBefore: 승인된 가스프리 절차와 측정기 종류, 격리·퍼지 상태를 확인한다.\n\nDuring: 승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다.\n\nAfter: 가스 측정 기록과 격리 해제 인계를 확인한다.\n\nStructured value: \"암모니아 독성 및 산소·가연성 가스 확인, 퍼지·가스프리 승인\"\n\n## Clause 10 — ppe\n\nEvidence ID: DEMO-AMMONIA-TARGET-PPE-B\n\n적용 조건: 선택된 가상 프로젝트와 해당 작업 대상에 한함\n\n가상 안전 점검: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인. PPE 모델·성능은 실제 위험성 평가와 현장 SOP로 결정한다.\n\nBefore: 암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인 후 담당자의 착수 확인을 받는다.\n\nDuring: 승인된 PPE를 유지하며 비상 접근 경로를 확보한다.\n\nAfter: 안전 점검 기록과 사용 장비 상태를 인계한다.\n\nStructured value: \"암모니아 대응 PPE 적합성 및 세안·비상샤워 접근성 확인\"\n\n## Clause 11 — gas_detection\n\nEvidence ID: DEMO-AMMONIA-TARGET-DETECTION-B\n\n적용 조건: DETECTOR / 폐위 연료준비실 / 선택된 연료 Profile\n\n가상 검지기 요구사항: NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인. 실제 경보 설정값은 이 DEMO에 없으며 승인된 cause-and-effect로 확인한다.\n\nBefore: 검지 대상 가스와 센서 적합성, 승인된 시험절차를 확인한다.\n\nDuring: 승인 시험절차에 따라 경보·차단 연동을 확인한다. 임계값을 임의 설정하지 않는다.\n\nAfter: 센서 기능 시험과 연동 확인 기록을 QA에 제출한다.\n\nStructured value: \"NH3 전용 검지기 기능 시험 및 경보·차단 연동 확인\"",
+      "score": 0.3017615115343329,
+      "metadata": {
+        "requirement_id": "DEMO-AMMONIA-TARGET-QA-B",
+        "title": "AMMONIA-TARGET qa_records (가상)",
+        "profile_ids": [
+          "ammonia-target"
+        ],
+        "object_types": [
+          "weld",
+          "pipe",
+          "detector"
+        ],
+        "fuel": [
+          "ammonia"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "qa_records",
+        "document_type": "SOP",
+        "source_document": "DEMO-AMMONIA-SOP",
+        "source_url": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+        "source_clause": "4",
+        "source_page": "1",
+        "version": "B",
+        "effective_date": "2026-09-01",
+        "source_type": "DEMO_MOCK",
+        "extraction_method": "HUMAN_AUTHORED_DEMO",
+        "review_status": "VERIFIED",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\demo_mock\\DEMO-AMMONIA-SOP.md",
+        "checksum": "3812cbd4dcdcdfcd66c9251bb5167a3bc61ad3daf564255ebcc96aadbdb2f5c9",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "2800f0d9-c5d8-47fe-a7eb-a22f49713bf7",
+      "requirement_id": "PUB-IMO-AMMONIA-DETECTION",
+      "text": "SOURCE DOCUMENT:\n# MSC.1/Circ.1687 — Ammonia leakage detection review\n\nPUBLIC_PRIMARY — short paraphrase; applicability CONDITIONAL.\n\n관련 구역과 이차 격납의 고정식 검지기를 검토한다. 개수·위치는 공간·환기·가스분산 및 voting 조건으로 정하며 승인 설계와 시험기준을 확인한다.\n\n적용 조건: 암모니아 연료·구역·설계의 기국/선급 채택과 적용조건 확인. 경보 설정값은 이 요약에서 지정하지 않음.\n\n- Source: https://futurefuels.imo.org/wp-content/uploads/2025/10/MSC.1-Circ.1687-Interim-Guidelines-For-The-Safety-Of-Ships-Using-Ammonia-As-Fuel-Secretariat.pdf\n- Clause: 15.8.2–15.8.5\n- Page: Annex pages 34–35; PDF pages 36–37\n- Version: MSC.1/Circ.1687; 26 February 2025\n- Issue date: 2025-02-26\n- Contract/project effective date: UNVERIFIED\n- Verified: 2026-09-07",
+      "score": 0.28357874881869777,
+      "metadata": {
+        "requirement_id": "PUB-IMO-AMMONIA-DETECTION",
+        "title": "MSC.1/Circ.1687 — Ammonia leakage detection review",
+        "profile_ids": [
+          "ammonia-target"
+        ],
+        "object_types": [
+          "pipe",
+          "detector",
+          "equipment"
+        ],
+        "fuel": [
+          "ammonia",
+          "nh3",
+          "암모니아"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "toxic_detection_review",
+        "document_type": "REGULATION",
+        "source_document": "IMO-AMMONIA-DETECTION",
+        "source_url": "https://futurefuels.imo.org/wp-content/uploads/2025/10/MSC.1-Circ.1687-Interim-Guidelines-For-The-Safety-Of-Ships-Using-Ammonia-As-Fuel-Secretariat.pdf",
+        "source_clause": "15.8.2–15.8.5",
+        "source_page": "Annex pages 34–35; PDF pages 36–37",
+        "version": "MSC.1/Circ.1687; 26 February 2025",
+        "effective_date": "UNVERIFIED",
+        "source_type": "PUBLIC_PRIMARY",
+        "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+        "review_status": "CONDITIONAL",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\public_summaries\\IMO-AMMONIA-DETECTION.md",
+        "checksum": "e64b2577673b0a91c1ae67234e6ec342c332b9db9ee648a994526e42f249a290",
+        "parsing_method": "local_utf8"
+      }
+    },
+    {
+      "node_id": "00ab0a7f-2411-43f9-af43-1c47cf506e35",
+      "requirement_id": "PUB-IMO-AMMONIA-ENCLOSURE",
+      "text": "SOURCE DOCUMENT:\n# MSC.1/Circ.1687 — Ammonia fuel secondary enclosure review\n\nPUBLIC_PRIMARY — short paraphrase; applicability CONDITIONAL.\n\n기관구역 밖 연료배관의 이차 격납과 검지 구성을 검토한다. 연료준비실·탱크연결구역 예외 및 Administration이 수락하는 동등설계를 함께 확인한다.\n\n적용 조건: 암모니아 연료·해당 위치에 대한 기국/선급/프로젝트 채택 확인. 권고적 interim guidance이며 ammonia cargo-as-fuel은 본 문서 범위 밖.\n\n- Source: https://futurefuels.imo.org/wp-content/uploads/2025/10/MSC.1-Circ.1687-Interim-Guidelines-For-The-Safety-Of-Ships-Using-Ammonia-As-Fuel-Secretariat.pdf\n- Clause: 9.5.1–9.5.3\n- Page: Annex page 26; PDF page 28\n- Version: MSC.1/Circ.1687; 26 February 2025\n- Issue date: 2025-02-26\n- Contract/project effective date: UNVERIFIED\n- Verified: 2026-09-07",
+      "score": 0.23313401115811022,
+      "metadata": {
+        "requirement_id": "PUB-IMO-AMMONIA-ENCLOSURE",
+        "title": "MSC.1/Circ.1687 — Ammonia fuel secondary enclosure review",
+        "profile_ids": [
+          "ammonia-target"
+        ],
+        "object_types": [
+          "pipe",
+          "weld",
+          "valve"
+        ],
+        "fuel": [
+          "ammonia",
+          "nh3",
+          "암모니아"
+        ],
+        "process": [
+          "*"
+        ],
+        "material": [
+          "*"
+        ],
+        "topic": "secondary_enclosure_review",
+        "document_type": "REGULATION",
+        "source_document": "IMO-AMMONIA-ENCLOSURE",
+        "source_url": "https://futurefuels.imo.org/wp-content/uploads/2025/10/MSC.1-Circ.1687-Interim-Guidelines-For-The-Safety-Of-Ships-Using-Ammonia-As-Fuel-Secretariat.pdf",
+        "source_clause": "9.5.1–9.5.3",
+        "source_page": "Annex page 26; PDF page 28",
+        "version": "MSC.1/Circ.1687; 26 February 2025",
+        "effective_date": "UNVERIFIED",
+        "source_type": "PUBLIC_PRIMARY",
+        "extraction_method": "MANUAL_OFFICIAL_SOURCE_PARAPHRASE_2026-09-07",
+        "review_status": "CONDITIONAL",
+        "corpus_path": "C:\\Users\\User\\Documents\\Codex\\2026-09-07\\files-pasted-by-the-user-gpt\\outputs\\KSHIP\\data\\documents\\public_summaries\\IMO-AMMONIA-ENCLOSURE.md",
+        "checksum": "ebebcd23b9631e565ab8339dd5af2558e7a76ea4e8bd1dc45d163732a50340e8",
+        "parsing_method": "local_utf8"
+      }
+    }
+  ],
+  "analyzer_states": [
+    {
+      "analyzer_id": "engineering_mapping_analyzer",
+      "status": "COMPLETED",
+      "elapsed_ms": 9.394168853759766,
+      "started_at": 1788745978.164739,
+      "ended_at": 1788745978.174133,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "analyzer_id": "external_idea_analyzers",
+      "status": "COMPLETED",
+      "elapsed_ms": 7.901430130004883,
+      "started_at": 1788745978.1662316,
+      "ended_at": 1788745978.174133,
+      "errors": [],
+      "warnings": [
+        "팀원 아이디어는 규격 근거가 아닙니다. Evidence 검증 전 확정 Guidance에 사용하지 마세요."
+      ]
+    },
+    {
+      "analyzer_id": "llamaindex_requirement_retriever",
+      "status": "COMPLETED",
+      "elapsed_ms": 7.24339485168457,
+      "started_at": 1788745978.1668897,
+      "ended_at": 1788745978.174133,
+      "errors": [],
+      "warnings": [
+        "Offline retrieval uses deterministic concept hashing, not a trained semantic model; similarity is not engineering confidence.",
+        "Offline retrieval uses deterministic concept hashing, not a trained semantic model; similarity is not engineering confidence."
+      ]
+    },
+    {
+      "analyzer_id": "numeric_unit_analyzer",
+      "status": "COMPLETED",
+      "elapsed_ms": 7.24339485168457,
+      "started_at": 1788745978.1668897,
+      "ended_at": 1788745978.174133,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "analyzer_id": "work_impact_analyzer",
+      "status": "COMPLETED",
+      "elapsed_ms": 5.65028190612793,
+      "started_at": 1788745978.1684828,
+      "ended_at": 1788745978.174133,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "worker_brief": {
+    "title": "Worker Difference Brief",
+    "disclaimer": "근거 기반 사전 작업 Difference Brief 초안 · 현장 승인 문서가 아닙니다.",
+    "summary": "PIPE-101: 기존 적용 기준과 이번 프로젝트 기준을 비교했습니다. 차이 9건, 검토 대상 7건입니다. RED 및 검토 항목은 Engineer/QA 확인 후 진행 여부를 판단하세요.",
+    "hold_points": [
+      "밀폐·환기 상태 QA 승인",
+      "독성가스 대응 준비 및 QA hold 해제",
+      "가스프리 승인"
+    ],
+    "safety_ppe": [
+      "선택한 DEMO SOP와 현장 승인 절차 확인",
+      "승인된 PPE를 유지하며 비상 접근 경로를 확보한다.",
+      "승인된 모니터링을 유지하고 경보 또는 절차 이탈 시 중지한다."
+    ],
+    "uncertainties": [
+      "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다.",
+      "NO_CITATION: 검색된 원문 근거가 없습니다.",
+      "SOURCE_REVIEW:PUB-IMO-AMMONIA-ENCLOSURE:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-IMO-AMMONIA-ENCLOSURE; UNVERIFIED_EFFECTIVE_DATE:PUB-IMO-AMMONIA-ENCLOSURE",
+      "SOURCE_REVIEW:PUB-IMO-AMMONIA-DETECTION:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-IMO-AMMONIA-DETECTION; UNVERIFIED_EFFECTIVE_DATE:PUB-IMO-AMMONIA-DETECTION"
+    ],
+    "llm_provider": "offline"
+  },
+  "counts": {
+    "SAME": 2,
+    "CHANGED": 6,
+    "NEW": 3,
+    "REMOVED": 0,
+    "REVIEW": 7
+  },
+  "reviews": [
+    {
+      "review_id": "3f698dee-57b3-4bd8-957a-0b583a913f00",
+      "run_id": "aa0562fb-2527-4c1d-ac3c-a50ac0891f31",
+      "object_id": "PIPE-101",
+      "difference_id": "DIFF-622058074d068a49",
+      "reason": "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다.",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "654449a1-bf40-447c-8ac3-54341212dffa",
+      "run_id": "aa0562fb-2527-4c1d-ac3c-a50ac0891f31",
+      "object_id": "PIPE-101",
+      "difference_id": "DIFF-397edb65a2386ed7",
+      "reason": "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다.",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "efb8b840-c752-417b-9421-2a19589662de",
+      "run_id": "aa0562fb-2527-4c1d-ac3c-a50ac0891f31",
+      "object_id": "PIPE-101",
+      "difference_id": "DIFF-fa8dba0edbcb1c3d",
+      "reason": "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다.",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "a9d45ba3-4adb-4283-91b6-610e01f232ed",
+      "run_id": "aa0562fb-2527-4c1d-ac3c-a50ac0891f31",
+      "object_id": "PIPE-101",
+      "difference_id": "DIFF-fccdba608aa383bc",
+      "reason": "Target 안전·승인 조건은 Engineer/QA 승인 또는 hold point 확인이 필요합니다.",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "b2ae2bea-3d76-42d6-8a54-2bb535b67d14",
+      "run_id": "aa0562fb-2527-4c1d-ac3c-a50ac0891f31",
+      "object_id": "PIPE-101",
+      "difference_id": "aa0562fb-2527-4c1d-ac3c-a50ac0891f31-plugin-checklist",
+      "reason": "NO_CITATION: 검색된 원문 근거가 없습니다.",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "268b5b8f-36ac-4cdb-8343-fe13f656d00f",
+      "run_id": "aa0562fb-2527-4c1d-ac3c-a50ac0891f31",
+      "object_id": "PIPE-101",
+      "difference_id": "PUBLIC-a7bf76d469cc",
+      "reason": "SOURCE_REVIEW:PUB-IMO-AMMONIA-ENCLOSURE:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-IMO-AMMONIA-ENCLOSURE; UNVERIFIED_EFFECTIVE_DATE:PUB-IMO-AMMONIA-ENCLOSURE",
+      "status": "OPEN"
+    },
+    {
+      "review_id": "54e65190-5e44-493d-8dda-cbfa6832d02d",
+      "run_id": "aa0562fb-2527-4c1d-ac3c-a50ac0891f31",
+      "object_id": "PIPE-101",
+      "difference_id": "PUBLIC-185ce5dba2f9",
+      "reason": "SOURCE_REVIEW:PUB-IMO-AMMONIA-DETECTION:CONDITIONAL; CONDITIONAL_APPLICABILITY:PUB-IMO-AMMONIA-DETECTION; UNVERIFIED_EFFECTIVE_DATE:PUB-IMO-AMMONIA-DETECTION",
+      "status": "OPEN"
+    }
+  ],
+  "warnings": [
+    "Offline retrieval uses deterministic concept hashing, not a trained semantic model; similarity is not engineering confidence.",
+    "external:sample_checklist: 팀원 아이디어는 규격 근거가 아닙니다. Evidence 검증 전 확정 Guidance에 사용하지 마세요.",
+    "external:sample_checklist: 검증된 Requirement Card 및 source citation",
+    "external:sample_checklist: external claim quarantined"
+  ],
+  "created_at": "2026-09-07T01:52:58.178759Z",
+  "status": "REVIEW_REQUIRED"
+}
