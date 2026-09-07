@@ -1,0 +1,36 @@
+{
+  "mapping_id": "DEMO-MAPPING-01",
+  "revision": "A",
+  "source_type": "DEMO_MOCK",
+  "approved": true,
+  "effective_date": "2026-09-01",
+  "nominal_sizes": [
+    {
+      "dn": "DN100",
+      "nps": "NPS 4",
+      "equivalence_scope": "NOMINAL_SIZE_ONLY",
+      "excluded_fields": [
+        "schedule",
+        "outer_diameter",
+        "wall_thickness",
+        "material"
+      ],
+      "approved": true,
+      "evidence_ids": [
+        "DEMO-MAPPING-NOMINAL-A"
+      ]
+    }
+  ],
+  "material_mappings": [],
+  "process_mappings": [
+    {
+      "baseline": "GTAW",
+      "target": "TIG",
+      "equivalence_scope": "PROCESS_NAME_ONLY",
+      "approved": true,
+      "evidence_ids": [
+        "DEMO-MAPPING-PROCESS-A"
+      ]
+    }
+  ]
+}
