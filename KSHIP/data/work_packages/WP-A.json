@@ -1,0 +1,603 @@
+{
+  "work_package_id": "WP-A",
+  "title": "Scenario A — Korea Commercial → US Navy MRO",
+  "revision": "R1",
+  "status": "DEMO_DRAFT",
+  "project_context": {
+    "project_id": "DEMO-PROJECT-A",
+    "build_country": "KR",
+    "customer_country": "US",
+    "company": "DEMO Yard A",
+    "customer": "US Navy (DEMO)",
+    "ship_type": "SUPPORT_VESSEL",
+    "fuel": "DIESEL",
+    "cargo": "N/A",
+    "flag": "US",
+    "class_society": "Contract-specific / DEMO",
+    "project_type": "MRO",
+    "contract_or_work_item": "DEMO-WI-17",
+    "owner_spec": "DEMO-NAVY-WI-17",
+    "yard_standard": "DEMO-YARD-A",
+    "reference_date": "2026-09-07"
+  },
+  "baseline_profile_id": "KR-COMMERCIAL",
+  "target_profile_id": "US-NAVY-MRO",
+  "source_documents": [
+    {
+      "document_id": "DEMO-A-PID",
+      "document_type": "PID",
+      "title": "Scenario A P&ID extracted sample",
+      "revision": "A",
+      "source_uri": "data/documents/demo_mock/DEMO-A-PID.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:dd0e2cc2262cb478cb77daa8c139915b9a15f446638ea866b53432143285f3d9",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "document_id": "DEMO-A-ISO",
+      "document_type": "PIPING_ISOMETRIC",
+      "title": "Scenario A Isometric extracted sample",
+      "revision": "A",
+      "source_uri": "data/documents/demo_mock/DEMO-A-ISO.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:66133e52bbd945e6635512a7421c18f80a289f48a19122cb640da9beb4ad6b1e",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "document_id": "DEMO-A-WPS",
+      "document_type": "WPS",
+      "title": "Scenario A Baseline WPS extracted sample",
+      "revision": "A",
+      "source_uri": "data/documents/demo_mock/DEMO-A-WPS.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:0a3b7f9b439aeb2bdab8d626d26dfd00820b053e87de3c76969f09d812aed205",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "document_id": "DEMO-A-BOM",
+      "document_type": "BOM",
+      "title": "Scenario A BOM extracted sample",
+      "revision": "A",
+      "source_uri": "data/documents/demo_mock/DEMO-A-BOM.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:c5b90272bc4b5206ab2bb47af2520e28f24cf39d58eb437713e7348403dc3c5f",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "document_id": "DEMO-YARD-A",
+      "document_type": "SOP",
+      "title": "Baseline DEMO profile procedure",
+      "revision": "A",
+      "source_uri": "data/documents/demo_mock/DEMO-YARD-A.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:2f87dffb2358c0fef7488a289279b9ddd91cd01dd00abe47baaecf01bd6c805c",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "document_id": "DEMO-NAVY-WI-17",
+      "document_type": "SOP",
+      "title": "Target DEMO profile procedure",
+      "revision": "B",
+      "source_uri": "data/documents/demo_mock/DEMO-NAVY-WI-17.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:149cbececc6dabd7c03c753512dea5977efd19e2bed870265f7ec99a9cb61310",
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "ship_objects": [
+    {
+      "object_id": "WELD-301",
+      "object_type": "WELD",
+      "system": "AUXILIARY_SEAWATER",
+      "tag": "WELD-301",
+      "line_id": "LINE-100",
+      "weld_id": "WELD-301",
+      "location": "기관실 / SW-01",
+      "connected_object_ids": [
+        "PIPE-101"
+      ],
+      "material": "DEMO-CS-A",
+      "dimensions": {
+        "nominal_size": "DN100",
+        "schedule": "40",
+        "outer_diameter": {
+          "value": 114.3,
+          "unit": "mm"
+        },
+        "wall_thickness": {
+          "value": 6.02,
+          "unit": "mm"
+        },
+        "thickness": {
+          "value": 6.02,
+          "unit": "mm"
+        }
+      },
+      "design_pressure": {
+        "value": 10.0,
+        "unit": "bar"
+      },
+      "design_temperature": {
+        "value": 40.0,
+        "unit": "degC"
+      },
+      "joint_type": "BUTT",
+      "work_scope_ids": [
+        "SCOPE-A-WELD"
+      ],
+      "source_links": [
+        "DEMO-A-PID",
+        "DEMO-A-ISO",
+        "DEMO-A-BOM"
+      ],
+      "field_provenance": {
+        "object_id": [
+          {
+            "document_id": "DEMO-A-PID",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Object ID",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "material": [
+          {
+            "document_id": "DEMO-A-BOM",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Material",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "dimensions": [
+          {
+            "document_id": "DEMO-A-ISO",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Dimensions",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "location": [
+          {
+            "document_id": "DEMO-A-ISO",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Location",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "design_pressure": [
+          {
+            "document_id": "DEMO-A-PID",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Design pressure",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ]
+      },
+      "entity_link_confidence": 0.99
+    },
+    {
+      "object_id": "PIPE-101",
+      "object_type": "PIPE",
+      "system": "AUXILIARY_SEAWATER",
+      "tag": "PIPE-101",
+      "line_id": "LINE-100",
+      "weld_id": null,
+      "location": "기관실 / SW-01",
+      "connected_object_ids": [
+        "WELD-301"
+      ],
+      "material": "DEMO-CS-A",
+      "dimensions": {
+        "nominal_size": "DN100",
+        "schedule": "40",
+        "outer_diameter": {
+          "value": 114.3,
+          "unit": "mm"
+        },
+        "wall_thickness": {
+          "value": 6.02,
+          "unit": "mm"
+        },
+        "thickness": {
+          "value": 6.02,
+          "unit": "mm"
+        }
+      },
+      "design_pressure": {
+        "value": 10.0,
+        "unit": "bar"
+      },
+      "design_temperature": {
+        "value": 40.0,
+        "unit": "degC"
+      },
+      "joint_type": null,
+      "work_scope_ids": [
+        "SCOPE-A-PIPE"
+      ],
+      "source_links": [
+        "DEMO-A-PID",
+        "DEMO-A-ISO",
+        "DEMO-A-BOM"
+      ],
+      "field_provenance": {
+        "object_id": [
+          {
+            "document_id": "DEMO-A-PID",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Object ID",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "material": [
+          {
+            "document_id": "DEMO-A-BOM",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Material",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "dimensions": [
+          {
+            "document_id": "DEMO-A-ISO",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Dimensions",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "location": [
+          {
+            "document_id": "DEMO-A-ISO",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Location",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "design_pressure": [
+          {
+            "document_id": "DEMO-A-PID",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Design pressure",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ]
+      },
+      "entity_link_confidence": 0.99
+    }
+  ],
+  "object_work_scopes": [
+    {
+      "work_scope_id": "SCOPE-A-WELD",
+      "object_ids": [
+        "WELD-301"
+      ],
+      "task_type": "WELDING",
+      "task_name": "가상 맞대기 용접",
+      "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+      "work_sequence": [
+        "문서 및 격리 상태 확인",
+        "fit-up 및 내부 확인",
+        "작업 수행",
+        "검사 및 기록 인계"
+      ],
+      "welding_process": "GTAW",
+      "wps_id": "DEMO-WPS-KR-COMMERCIAL",
+      "filler_metal": "DEMO-FILLER-A",
+      "shielding_gas": "Ar",
+      "current_range": {
+        "min": 90,
+        "max": 110,
+        "unit": "A"
+      },
+      "voltage_range": {
+        "min": 10,
+        "max": 12,
+        "unit": "V"
+      },
+      "travel_speed_range": {
+        "min": 80,
+        "max": 100,
+        "unit": "mm/min"
+      },
+      "preheat_temperature": {
+        "value": 40.0,
+        "unit": "degC"
+      },
+      "interpass_temperature": {
+        "value": 150.0,
+        "unit": "degC"
+      },
+      "welding_position": "2G",
+      "qualification_requirements": [
+        "DEMO Yard A 승인 조합"
+      ],
+      "inspection_methods": [
+        "VT",
+        "RT"
+      ],
+      "inspection_extent": {
+        "value": 10.0,
+        "unit": "percent"
+      },
+      "acceptance_criteria": [
+        "DEMO Baseline 절차의 승인 확인"
+      ],
+      "safety_requirements": [
+        "격리·작업허가 및 현장 위험성 평가 확인"
+      ],
+      "ppe_requirements": [
+        "선택된 Baseline DEMO SOP PPE 확인"
+      ],
+      "hold_points": [
+        "Yard 내부 fit-up 확인"
+      ],
+      "evidence_requirements": [
+        "작업일지",
+        "검사 성적서"
+      ],
+      "procedure_refs": [
+        "DEMO-A-WPS",
+        "DEMO-YARD-A"
+      ],
+      "field_provenance": {
+        "current_method": [
+          {
+            "document_id": "DEMO-YARD-A",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Procedure",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "inspection_extent": [
+          {
+            "document_id": "DEMO-YARD-A",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Inspection extent",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "welding_process": [
+          {
+            "document_id": "DEMO-A-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "welding_process",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "wps_id": [
+          {
+            "document_id": "DEMO-A-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "wps_id",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "filler_metal": [
+          {
+            "document_id": "DEMO-A-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "filler_metal",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "shielding_gas": [
+          {
+            "document_id": "DEMO-A-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "shielding_gas",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "preheat_temperature": [
+          {
+            "document_id": "DEMO-A-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "preheat_temperature",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "interpass_temperature": [
+          {
+            "document_id": "DEMO-A-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "interpass_temperature",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "welding_position": [
+          {
+            "document_id": "DEMO-A-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "welding_position",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "current_range": [
+          {
+            "document_id": "DEMO-A-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "current_range",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "voltage_range": [
+          {
+            "document_id": "DEMO-A-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "voltage_range",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "travel_speed_range": [
+          {
+            "document_id": "DEMO-A-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "travel_speed_range",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "work_scope_id": "SCOPE-A-PIPE",
+      "object_ids": [
+        "PIPE-101"
+      ],
+      "task_type": "INSTALLATION",
+      "task_name": "가상 배관 설치 및 검사",
+      "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+      "work_sequence": [
+        "문서 및 격리 상태 확인",
+        "fit-up 및 내부 확인",
+        "작업 수행",
+        "검사 및 기록 인계"
+      ],
+      "welding_process": null,
+      "wps_id": null,
+      "filler_metal": null,
+      "shielding_gas": null,
+      "current_range": null,
+      "voltage_range": null,
+      "travel_speed_range": null,
+      "preheat_temperature": null,
+      "interpass_temperature": null,
+      "welding_position": null,
+      "qualification_requirements": [
+        "DEMO Yard A 승인 조합"
+      ],
+      "inspection_methods": [
+        "VT",
+        "RT"
+      ],
+      "inspection_extent": {
+        "value": 10.0,
+        "unit": "percent"
+      },
+      "acceptance_criteria": [
+        "DEMO Baseline 절차의 승인 확인"
+      ],
+      "safety_requirements": [
+        "격리·작업허가 및 현장 위험성 평가 확인"
+      ],
+      "ppe_requirements": [
+        "선택된 Baseline DEMO SOP PPE 확인"
+      ],
+      "hold_points": [
+        "Yard 내부 fit-up 확인"
+      ],
+      "evidence_requirements": [
+        "작업일지",
+        "검사 성적서"
+      ],
+      "procedure_refs": [
+        "DEMO-YARD-A"
+      ],
+      "field_provenance": {
+        "current_method": [
+          {
+            "document_id": "DEMO-YARD-A",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Procedure",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "inspection_extent": [
+          {
+            "document_id": "DEMO-YARD-A",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Inspection extent",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "planned_tasks": [
+    "Object별 Baseline/Target 변경사항 사전 검토",
+    "현장 Engineer/QA 승인 확인"
+  ],
+  "existing_work_sequence": [
+    "문서 확인",
+    "fit-up",
+    "작업 수행",
+    "검사",
+    "내부 QA 기록"
+  ],
+  "inspection_plan": [
+    "Baseline RT 10% (DEMO)",
+    "Target 절차 비교 후 Engineer 승인"
+  ],
+  "safety_requirements": [
+    "DEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.",
+    "승인된 생산 작업지시서가 아님"
+  ],
+  "created_at": "2026-09-07T00:00:00Z",
+  "updated_at": "2026-09-07T00:00:00Z",
+  "extraction_status": "DEMO_PREINTEGRATED",
+  "unresolved_source_conflicts": []
+}

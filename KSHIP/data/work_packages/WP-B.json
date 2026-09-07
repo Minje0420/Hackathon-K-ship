@@ -1,0 +1,756 @@
+{
+  "work_package_id": "WP-B",
+  "title": "Scenario B — LNG → Ammonia extension",
+  "revision": "R1",
+  "status": "DEMO_DRAFT",
+  "project_context": {
+    "project_id": "DEMO-PROJECT-B",
+    "build_country": "KR",
+    "customer_country": "KR",
+    "company": "DEMO Yard A",
+    "customer": "DEMO Owner",
+    "ship_type": "COMMERCIAL",
+    "fuel": "AMMONIA",
+    "cargo": "N/A",
+    "flag": "KR",
+    "class_society": "KR (DEMO profile)",
+    "project_type": "NEW_BUILD",
+    "contract_or_work_item": "DEMO-AMMONIA-01",
+    "owner_spec": "DEMO-AMMONIA-SOP",
+    "yard_standard": "DEMO-LNG-SOP",
+    "reference_date": "2026-09-07"
+  },
+  "baseline_profile_id": "LNG-BASELINE",
+  "target_profile_id": "AMMONIA-TARGET",
+  "source_documents": [
+    {
+      "document_id": "DEMO-B-PID",
+      "document_type": "PID",
+      "title": "Scenario B P&ID extracted sample",
+      "revision": "A",
+      "source_uri": "data/documents/demo_mock/DEMO-B-PID.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:d4eba68057e09c675547d75fe0e8769381270a3834e6f61eb896a38f249333f0",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "document_id": "DEMO-B-ISO",
+      "document_type": "PIPING_ISOMETRIC",
+      "title": "Scenario B Isometric extracted sample",
+      "revision": "A",
+      "source_uri": "data/documents/demo_mock/DEMO-B-ISO.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:ef016424380975769e515575bcd953130de50f7fe50799926e27ac94b7aabb98",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "document_id": "DEMO-B-WPS",
+      "document_type": "WPS",
+      "title": "Scenario B Baseline WPS extracted sample",
+      "revision": "A",
+      "source_uri": "data/documents/demo_mock/DEMO-B-WPS.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:1a54644b2c17741efcfa1faf1c3f335793b1015b3801bddea4fd1bd465a628ba",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "document_id": "DEMO-B-BOM",
+      "document_type": "BOM",
+      "title": "Scenario B BOM extracted sample",
+      "revision": "A",
+      "source_uri": "data/documents/demo_mock/DEMO-B-BOM.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:0c89df21e295083fa3d72fe0d993ba00307a13bda19f7078a2592f6071e9b569",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "document_id": "DEMO-LNG-SOP",
+      "document_type": "SOP",
+      "title": "Baseline DEMO profile procedure",
+      "revision": "A",
+      "source_uri": "data/documents/demo_mock/DEMO-LNG-SOP.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:37e1f1a181321c844ca3005cdcb3363f94912cdad87530e1a6e8e22bad33f6fc",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "document_id": "DEMO-AMMONIA-SOP",
+      "document_type": "SOP",
+      "title": "Target DEMO profile procedure",
+      "revision": "B",
+      "source_uri": "data/documents/demo_mock/DEMO-AMMONIA-SOP.md",
+      "page_or_sheet": "1",
+      "extracted_at": "2026-09-07T00:00:00Z",
+      "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+      "source_type": "DEMO_MOCK",
+      "checksum": "sha256:3812cbd4dcdcdfcd66c9251bb5167a3bc61ad3daf564255ebcc96aadbdb2f5c9",
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "ship_objects": [
+    {
+      "object_id": "WELD-301",
+      "object_type": "WELD",
+      "system": "FUEL_SUPPLY",
+      "tag": "WELD-301",
+      "line_id": "LINE-100",
+      "weld_id": "WELD-301",
+      "location": "폐위 연료준비실 / FUEL-01",
+      "connected_object_ids": [
+        "PIPE-101"
+      ],
+      "material": "DEMO-CS-A",
+      "dimensions": {
+        "nominal_size": "DN100",
+        "schedule": "40",
+        "outer_diameter": {
+          "value": 114.3,
+          "unit": "mm"
+        },
+        "wall_thickness": {
+          "value": 6.02,
+          "unit": "mm"
+        },
+        "thickness": {
+          "value": 6.02,
+          "unit": "mm"
+        }
+      },
+      "design_pressure": {
+        "value": 10.0,
+        "unit": "bar"
+      },
+      "design_temperature": {
+        "value": 40.0,
+        "unit": "degC"
+      },
+      "joint_type": "BUTT",
+      "work_scope_ids": [
+        "SCOPE-B-WELD"
+      ],
+      "source_links": [
+        "DEMO-B-PID",
+        "DEMO-B-ISO",
+        "DEMO-B-BOM"
+      ],
+      "field_provenance": {
+        "object_id": [
+          {
+            "document_id": "DEMO-B-PID",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Object ID",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "material": [
+          {
+            "document_id": "DEMO-B-BOM",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Material",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "dimensions": [
+          {
+            "document_id": "DEMO-B-ISO",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Dimensions",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "location": [
+          {
+            "document_id": "DEMO-B-ISO",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Location",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "design_pressure": [
+          {
+            "document_id": "DEMO-B-PID",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Design pressure",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ]
+      },
+      "entity_link_confidence": 0.99
+    },
+    {
+      "object_id": "PIPE-101",
+      "object_type": "PIPE",
+      "system": "FUEL_SUPPLY",
+      "tag": "PIPE-101",
+      "line_id": "LINE-100",
+      "weld_id": null,
+      "location": "폐위 연료준비실 / FUEL-01",
+      "connected_object_ids": [
+        "WELD-301"
+      ],
+      "material": "DEMO-CS-A",
+      "dimensions": {
+        "nominal_size": "DN100",
+        "schedule": "40",
+        "outer_diameter": {
+          "value": 114.3,
+          "unit": "mm"
+        },
+        "wall_thickness": {
+          "value": 6.02,
+          "unit": "mm"
+        },
+        "thickness": {
+          "value": 6.02,
+          "unit": "mm"
+        }
+      },
+      "design_pressure": {
+        "value": 10.0,
+        "unit": "bar"
+      },
+      "design_temperature": {
+        "value": 40.0,
+        "unit": "degC"
+      },
+      "joint_type": null,
+      "work_scope_ids": [
+        "SCOPE-B-PIPE"
+      ],
+      "source_links": [
+        "DEMO-B-PID",
+        "DEMO-B-ISO",
+        "DEMO-B-BOM"
+      ],
+      "field_provenance": {
+        "object_id": [
+          {
+            "document_id": "DEMO-B-PID",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Object ID",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "material": [
+          {
+            "document_id": "DEMO-B-BOM",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Material",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "dimensions": [
+          {
+            "document_id": "DEMO-B-ISO",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Dimensions",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "location": [
+          {
+            "document_id": "DEMO-B-ISO",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Location",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "design_pressure": [
+          {
+            "document_id": "DEMO-B-PID",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Design pressure",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ]
+      },
+      "entity_link_confidence": 0.99
+    },
+    {
+      "object_id": "DETECTOR-401",
+      "object_type": "DETECTOR",
+      "system": "FUEL_SUPPLY",
+      "tag": "DETECTOR-401",
+      "line_id": null,
+      "weld_id": null,
+      "location": "폐위 연료준비실 / FUEL-01",
+      "connected_object_ids": [
+        "PIPE-101"
+      ],
+      "material": "DEMO-SENSOR-HOUSING",
+      "dimensions": {
+        "detected_gas": "CH4"
+      },
+      "design_pressure": null,
+      "design_temperature": null,
+      "joint_type": null,
+      "work_scope_ids": [
+        "SCOPE-B-DETECTOR"
+      ],
+      "source_links": [
+        "DEMO-B-PID",
+        "DEMO-B-ISO",
+        "DEMO-B-BOM"
+      ],
+      "field_provenance": {
+        "object_id": [
+          {
+            "document_id": "DEMO-B-PID",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Object ID",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "material": [
+          {
+            "document_id": "DEMO-B-BOM",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Material",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "dimensions": [
+          {
+            "document_id": "DEMO-B-ISO",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Dimensions",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "location": [
+          {
+            "document_id": "DEMO-B-ISO",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Location",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "design_pressure": [
+          {
+            "document_id": "DEMO-B-PID",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Design pressure",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ]
+      },
+      "entity_link_confidence": 0.99
+    }
+  ],
+  "object_work_scopes": [
+    {
+      "work_scope_id": "SCOPE-B-WELD",
+      "object_ids": [
+        "WELD-301"
+      ],
+      "task_type": "WELDING",
+      "task_name": "가상 맞대기 용접",
+      "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+      "work_sequence": [
+        "문서 및 격리 상태 확인",
+        "fit-up 및 내부 확인",
+        "작업 수행",
+        "검사 및 기록 인계"
+      ],
+      "welding_process": "GTAW",
+      "wps_id": "DEMO-WPS-LNG-BASELINE",
+      "filler_metal": "DEMO-FILLER-A",
+      "shielding_gas": "Ar",
+      "current_range": {
+        "min": 90,
+        "max": 110,
+        "unit": "A"
+      },
+      "voltage_range": {
+        "min": 10,
+        "max": 12,
+        "unit": "V"
+      },
+      "travel_speed_range": {
+        "min": 80,
+        "max": 100,
+        "unit": "mm/min"
+      },
+      "preheat_temperature": {
+        "value": 40.0,
+        "unit": "degC"
+      },
+      "interpass_temperature": {
+        "value": 150.0,
+        "unit": "degC"
+      },
+      "welding_position": "2G",
+      "qualification_requirements": [
+        "DEMO Yard A 승인 조합"
+      ],
+      "inspection_methods": [
+        "VT",
+        "RT"
+      ],
+      "inspection_extent": {
+        "value": 10.0,
+        "unit": "percent"
+      },
+      "acceptance_criteria": [
+        "DEMO Baseline 절차의 승인 확인"
+      ],
+      "safety_requirements": [
+        "격리·작업허가 및 현장 위험성 평가 확인"
+      ],
+      "ppe_requirements": [
+        "선택된 Baseline DEMO SOP PPE 확인"
+      ],
+      "hold_points": [
+        "Yard 내부 fit-up 확인"
+      ],
+      "evidence_requirements": [
+        "작업일지",
+        "검사 성적서"
+      ],
+      "procedure_refs": [
+        "DEMO-B-WPS",
+        "DEMO-LNG-SOP"
+      ],
+      "field_provenance": {
+        "current_method": [
+          {
+            "document_id": "DEMO-LNG-SOP",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Procedure",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "inspection_extent": [
+          {
+            "document_id": "DEMO-LNG-SOP",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Inspection extent",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "welding_process": [
+          {
+            "document_id": "DEMO-B-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "welding_process",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "wps_id": [
+          {
+            "document_id": "DEMO-B-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "wps_id",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "filler_metal": [
+          {
+            "document_id": "DEMO-B-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "filler_metal",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "shielding_gas": [
+          {
+            "document_id": "DEMO-B-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "shielding_gas",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "preheat_temperature": [
+          {
+            "document_id": "DEMO-B-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "preheat_temperature",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "interpass_temperature": [
+          {
+            "document_id": "DEMO-B-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "interpass_temperature",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "welding_position": [
+          {
+            "document_id": "DEMO-B-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "welding_position",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "current_range": [
+          {
+            "document_id": "DEMO-B-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "current_range",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "voltage_range": [
+          {
+            "document_id": "DEMO-B-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "voltage_range",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "travel_speed_range": [
+          {
+            "document_id": "DEMO-B-WPS",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "travel_speed_range",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "work_scope_id": "SCOPE-B-PIPE",
+      "object_ids": [
+        "PIPE-101"
+      ],
+      "task_type": "INSTALLATION",
+      "task_name": "가상 배관 설치 및 검사",
+      "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+      "work_sequence": [
+        "문서 및 격리 상태 확인",
+        "fit-up 및 내부 확인",
+        "작업 수행",
+        "검사 및 기록 인계"
+      ],
+      "welding_process": null,
+      "wps_id": null,
+      "filler_metal": null,
+      "shielding_gas": null,
+      "current_range": null,
+      "voltage_range": null,
+      "travel_speed_range": null,
+      "preheat_temperature": null,
+      "interpass_temperature": null,
+      "welding_position": null,
+      "qualification_requirements": [
+        "DEMO Yard A 승인 조합"
+      ],
+      "inspection_methods": [
+        "VT",
+        "RT"
+      ],
+      "inspection_extent": {
+        "value": 10.0,
+        "unit": "percent"
+      },
+      "acceptance_criteria": [
+        "DEMO Baseline 절차의 승인 확인"
+      ],
+      "safety_requirements": [
+        "격리·작업허가 및 현장 위험성 평가 확인"
+      ],
+      "ppe_requirements": [
+        "선택된 Baseline DEMO SOP PPE 확인"
+      ],
+      "hold_points": [
+        "Yard 내부 fit-up 확인"
+      ],
+      "evidence_requirements": [
+        "작업일지",
+        "검사 성적서"
+      ],
+      "procedure_refs": [
+        "DEMO-LNG-SOP"
+      ],
+      "field_provenance": {
+        "current_method": [
+          {
+            "document_id": "DEMO-LNG-SOP",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Procedure",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "inspection_extent": [
+          {
+            "document_id": "DEMO-LNG-SOP",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Inspection extent",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "work_scope_id": "SCOPE-B-DETECTOR",
+      "object_ids": [
+        "DETECTOR-401"
+      ],
+      "task_type": "COMMISSIONING",
+      "task_name": "가상 검지기 기능 시험",
+      "current_method": "기존 Yard 승인 DEMO Baseline 절차",
+      "work_sequence": [
+        "문서 및 격리 상태 확인",
+        "fit-up 및 내부 확인",
+        "작업 수행",
+        "검사 및 기록 인계"
+      ],
+      "welding_process": null,
+      "wps_id": null,
+      "filler_metal": null,
+      "shielding_gas": null,
+      "current_range": null,
+      "voltage_range": null,
+      "travel_speed_range": null,
+      "preheat_temperature": null,
+      "interpass_temperature": null,
+      "welding_position": null,
+      "qualification_requirements": [
+        "DEMO Yard A 승인 조합"
+      ],
+      "inspection_methods": [
+        "FUNCTION_TEST"
+      ],
+      "inspection_extent": null,
+      "acceptance_criteria": [
+        "DEMO Baseline 절차의 승인 확인"
+      ],
+      "safety_requirements": [
+        "격리·작업허가 및 현장 위험성 평가 확인"
+      ],
+      "ppe_requirements": [
+        "선택된 Baseline DEMO SOP PPE 확인"
+      ],
+      "hold_points": [
+        "Yard 내부 fit-up 확인"
+      ],
+      "evidence_requirements": [
+        "작업일지",
+        "검사 성적서"
+      ],
+      "procedure_refs": [
+        "DEMO-LNG-SOP"
+      ],
+      "field_provenance": {
+        "current_method": [
+          {
+            "document_id": "DEMO-LNG-SOP",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Procedure",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ],
+        "inspection_extent": [
+          {
+            "document_id": "DEMO-LNG-SOP",
+            "page_or_sheet": "1",
+            "table": "DEMO extracted table",
+            "field": "Inspection extent",
+            "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+            "confidence": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "planned_tasks": [
+    "Object별 Baseline/Target 변경사항 사전 검토",
+    "현장 Engineer/QA 승인 확인"
+  ],
+  "existing_work_sequence": [
+    "문서 확인",
+    "fit-up",
+    "작업 수행",
+    "검사",
+    "내부 QA 기록"
+  ],
+  "inspection_plan": [
+    "Baseline RT 10% (DEMO)",
+    "Target 절차 비교 후 Engineer 승인"
+  ],
+  "safety_requirements": [
+    "DEMO_MOCK — 해커톤 시연을 위한 가상 문서. 실제 법규·NAVSEA·선급 규칙·승인 WPS가 아니며 생산 작업에 적용할 수 없습니다.",
+    "승인된 생산 작업지시서가 아님"
+  ],
+  "created_at": "2026-09-07T00:00:00Z",
+  "updated_at": "2026-09-07T00:00:00Z",
+  "extraction_status": "DEMO_PREINTEGRATED",
+  "unresolved_source_conflicts": []
+}
