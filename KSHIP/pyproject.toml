@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=75,<83"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kship"
+version = "0.1.0"
+description = "Evidence-first engineering profile differences for shipyard work packages"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "pydantic>=2.11,<3", "fastapi>=0.115,<1", "uvicorn>=0.34,<1",
+  "streamlit>=1.45,<2", "llama-index-core>=0.12,<0.15",
+  "langgraph>=1.0,<2", "pint>=0.24,<0.26", "openai>=2,<3",
+  "httpx>=0.28,<1", "pypdf>=5,<7", "python-dotenv>=1,<2"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pytest-asyncio>=1,<2"]
+pdf = ["docling>=2,<3"]
+semantic = ["llama-index-embeddings-huggingface>=0.6,<0.7"]
+
+[tool.setuptools.packages.find]
+include = ["kship*", "input_adapters*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = ["online: opt-in real provider request"]
