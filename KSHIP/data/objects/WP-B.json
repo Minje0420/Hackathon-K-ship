@@ -1,0 +1,280 @@
+[
+  {
+    "object_id": "WELD-301",
+    "object_type": "WELD",
+    "system": "FUEL_SUPPLY",
+    "tag": "WELD-301",
+    "line_id": "LINE-100",
+    "weld_id": "WELD-301",
+    "location": "폐위 연료준비실 / FUEL-01",
+    "connected_object_ids": [
+      "PIPE-101"
+    ],
+    "material": "DEMO-CS-A",
+    "dimensions": {
+      "nominal_size": "DN100",
+      "schedule": "40",
+      "outer_diameter": {
+        "value": 114.3,
+        "unit": "mm"
+      },
+      "wall_thickness": {
+        "value": 6.02,
+        "unit": "mm"
+      },
+      "thickness": {
+        "value": 6.02,
+        "unit": "mm"
+      }
+    },
+    "design_pressure": {
+      "value": 10,
+      "unit": "bar"
+    },
+    "design_temperature": {
+      "value": 40,
+      "unit": "degC"
+    },
+    "joint_type": "BUTT",
+    "work_scope_ids": [
+      "SCOPE-B-WELD"
+    ],
+    "source_links": [
+      "DEMO-B-PID",
+      "DEMO-B-ISO",
+      "DEMO-B-BOM"
+    ],
+    "field_provenance": {
+      "object_id": [
+        {
+          "document_id": "DEMO-B-PID",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Object ID",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "material": [
+        {
+          "document_id": "DEMO-B-BOM",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Material",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "dimensions": [
+        {
+          "document_id": "DEMO-B-ISO",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Dimensions",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "location": [
+        {
+          "document_id": "DEMO-B-ISO",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Location",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "design_pressure": [
+        {
+          "document_id": "DEMO-B-PID",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Design pressure",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "entity_link_confidence": 0.99
+  },
+  {
+    "object_id": "PIPE-101",
+    "object_type": "PIPE",
+    "system": "FUEL_SUPPLY",
+    "tag": "PIPE-101",
+    "line_id": "LINE-100",
+    "weld_id": null,
+    "location": "폐위 연료준비실 / FUEL-01",
+    "connected_object_ids": [
+      "WELD-301"
+    ],
+    "material": "DEMO-CS-A",
+    "dimensions": {
+      "nominal_size": "DN100",
+      "schedule": "40",
+      "outer_diameter": {
+        "value": 114.3,
+        "unit": "mm"
+      },
+      "wall_thickness": {
+        "value": 6.02,
+        "unit": "mm"
+      },
+      "thickness": {
+        "value": 6.02,
+        "unit": "mm"
+      }
+    },
+    "design_pressure": {
+      "value": 10,
+      "unit": "bar"
+    },
+    "design_temperature": {
+      "value": 40,
+      "unit": "degC"
+    },
+    "joint_type": null,
+    "work_scope_ids": [
+      "SCOPE-B-PIPE"
+    ],
+    "source_links": [
+      "DEMO-B-PID",
+      "DEMO-B-ISO",
+      "DEMO-B-BOM"
+    ],
+    "field_provenance": {
+      "object_id": [
+        {
+          "document_id": "DEMO-B-PID",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Object ID",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "material": [
+        {
+          "document_id": "DEMO-B-BOM",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Material",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "dimensions": [
+        {
+          "document_id": "DEMO-B-ISO",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Dimensions",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "location": [
+        {
+          "document_id": "DEMO-B-ISO",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Location",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "design_pressure": [
+        {
+          "document_id": "DEMO-B-PID",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Design pressure",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "entity_link_confidence": 0.99
+  },
+  {
+    "object_id": "DETECTOR-401",
+    "object_type": "DETECTOR",
+    "system": "FUEL_SUPPLY",
+    "tag": "DETECTOR-401",
+    "line_id": null,
+    "weld_id": null,
+    "location": "폐위 연료준비실 / FUEL-01",
+    "connected_object_ids": [
+      "PIPE-101"
+    ],
+    "material": "DEMO-SENSOR-HOUSING",
+    "dimensions": {
+      "detected_gas": "CH4"
+    },
+    "design_pressure": null,
+    "design_temperature": null,
+    "joint_type": null,
+    "work_scope_ids": [
+      "SCOPE-B-DETECTOR"
+    ],
+    "source_links": [
+      "DEMO-B-PID",
+      "DEMO-B-ISO",
+      "DEMO-B-BOM"
+    ],
+    "field_provenance": {
+      "object_id": [
+        {
+          "document_id": "DEMO-B-PID",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Object ID",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "material": [
+        {
+          "document_id": "DEMO-B-BOM",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Material",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "dimensions": [
+        {
+          "document_id": "DEMO-B-ISO",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Dimensions",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "location": [
+        {
+          "document_id": "DEMO-B-ISO",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Location",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ],
+      "design_pressure": [
+        {
+          "document_id": "DEMO-B-PID",
+          "page_or_sheet": "1",
+          "table": "DEMO extracted table",
+          "field": "Design pressure",
+          "extraction_method": "HUMAN_AUTHORED_PREINTEGRATED_DEMO",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "entity_link_confidence": 0.99
+  }
+]
